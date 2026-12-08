@@ -49,3 +49,13 @@ Prices read: 2026-12-08. Abroad costs read 2026-12-08, ECB rates of 2026-12-07; 
 - Days to door = the supplier's own production estimate (Printful's fulfillment times by method, or the Printify print provider's estimate) plus its stated US standard shipping time, in business days. Other suppliers publish no comparable pair and are left blank.
 - Abroad: the cheapest Printify print provider or Gelato option delivered to the UK, Germany (EU), Canada and Australia (in the UK also Inkthreadable, on the blanks it prints), excluding VAT, converted at the European Central Bank reference rate.
 - Price for 30% on Etsy: the lowest list price that keeps 30% of it as profit after Etsy's listing, transaction and payment fees, at the cheapest US delivered cost, with free shipping for the buyer.
+
+## Free 2027 Interactive POD Seller Tools (Live Catalog Data)
+
+- **Etsy & Shopify 2027 Fee, Ad-ROAS & Net-Profit Calculator:** https://bestprintondemand.co/tools/profit-calculator (exact 2027 Etsy 6.5% + 3%+$0.25 + optional 15% Offsite Ads, Shopify Basic, and Break-Even ROAS across Printify, Gelato, Printful, Inkthreadable, Tapstitch, and CustomCat)
+- **POD Catalog Margin Switcher (/switch):** https://bestprintondemand.co/switch (calculate annual USD/EUR/GBP savings moving 20-500+ monthly orders off Printful, Redbubble, Spring, Gooten, Teelaunch, or SPOD)
+- **Free 300 DPI Print-File Checker:** https://bestprintondemand.co/tools/dpi-checker (100% client-side PNG/JPG preflight for 300 DPI crispness and DTG alpha halo detection)
+- **Exact 300 DPI Print-Area & Pixel Cheat Sheet:** https://bestprintondemand.co/tools/print-areas (copy-ready templates for Bella+Canvas 3001, Gildan 18000/18500, Comfort Colors 1717, Stanley/Stella, 11oz/15oz mugs, posters, canvas, and AOP hoodies)
+- **30-Second POD Supplier & Launch-Stack Matcher:** https://bestprintondemand.co/matcher
+- **Localized European Hubs (EUR + VAT/GPSR):** [Germany (DE)](https://bestprintondemand.co/de) · [France (FR)](https://bestprintondemand.co/fr) · [Spain (ES)](https://bestprintondemand.co/es)
+
