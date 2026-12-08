@@ -5,6 +5,8 @@ What one print-on-demand item costs printed and delivered to a US customer at ea
 - **Live page:** https://bestprintondemand.co/print-on-demand-benchmark-2027
 - **Files here:** [`benchmark.json`](benchmark.json), [`benchmark.csv`](benchmark.csv), [`benchmark.md`](benchmark.md) (the full tables, one per product type)
 - **Updated:** daily from the live site, which reads supplier prices hourly
+- **Exact blank models (33 blanks):** https://bestprintondemand.co/blanks (Comfort Colors 1717, Bella+Canvas 3001, Gildan 18500, Gildan 5000, Gildan 64000, Stanley/Stella SATU007 and 27 more; included in `benchmark.json` under `blanks` and in `benchmark.md`)
+- **Head-to-head supplier pages:** [Printful vs Printify](https://bestprintondemand.co/compare/printful-vs-printify), [Inkthreadable vs Printify vs Gelato (UK)](https://bestprintondemand.co/inkthreadable-vs-printify-vs-gelato), [Sellfy vs Printify vs Printful](https://bestprintondemand.co/sellfy-vs-printify-vs-printful)
 - **Every offer behind it** (all products and suppliers): https://bestprintondemand.co/data.json
 - **License:** [CC BY 4.0](LICENSE). Use it anywhere with a link to the live page. Cite as "BestPrintOnDemand, 2027 Print-on-Demand Price and Delivery Benchmark".
 
