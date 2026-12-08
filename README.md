@@ -59,3 +59,9 @@ Prices read: 2026-12-08. Abroad costs read 2026-12-08, ECB rates of 2026-12-07; 
 - **30-Second POD Supplier & Launch-Stack Matcher:** https://bestprintondemand.co/matcher
 - **Localized European Hubs (EUR + VAT/GPSR):** [Germany (DE)](https://bestprintondemand.co/de) · [France (FR)](https://bestprintondemand.co/fr) · [Spain (ES)](https://bestprintondemand.co/es)
 
+## 2027 Seller Tools & 39 Niche Launch Blueprints
+- [Full Technical Walkthrough (2027 Tools & Blueprints)](docs/2027-pod-tools-and-blueprints-walkthrough.md)
+- [39 Q1 2027 Micro-Niche POD Launch Blueprints](https://bestprintondemand.co/blueprints)
+- [Etsy & Shopify 2027 Fee, Ad-ROAS & Profit Calculator](https://bestprintondemand.co/tools/profit-calculator)
+- [300 DPI Print-Area Cheat Sheet](https://bestprintondemand.co/tools/print-areas)
+- [POD Catalog Margin Switcher](https://bestprintondemand.co/switch)
