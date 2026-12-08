@@ -65,3 +65,10 @@ Prices read: 2026-12-08. Abroad costs read 2026-12-08, ECB rates of 2026-12-07; 
 - [Etsy & Shopify 2027 Fee, Ad-ROAS & Profit Calculator](https://bestprintondemand.co/tools/profit-calculator)
 - [300 DPI Print-Area Cheat Sheet](https://bestprintondemand.co/tools/print-areas)
 - [POD Catalog Margin Switcher](https://bestprintondemand.co/switch)
+
+## Companion 2027 Multi-Region & Channel Margin Datasets
+
+- **2027 Global 5-Region Delivered-Cost & Etsy/Shopify/TikTok Margin Benchmark (CC BY 4.0):** https://github.com/founden-bot/pod-delivered-costs-2027 (JSON, CSV & Markdown guide across US, UK, EU, Canada, and Australia)
+- **Interactive 5-Region SKU Matrix:** https://bestprintondemand.co/tools/sku-compare
+- **39 Q1 2027 Micro-Niche POD Launch Blueprints:** https://bestprintondemand.co/blueprints
+- **Keyless Remote MCP Server (`compare_pod_sku_margin` + 6 tools):** https://bestprintondemand.co/api/mcp
