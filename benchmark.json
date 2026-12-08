@@ -1,0 +1,1808 @@
+{
+  "name": "2027 Print-on-Demand Price and Delivery Benchmark",
+  "description": "For each print-on-demand product type sellers search: what one item costs printed and delivered to a US customer at every supplier pricing the same blank and print, business days to the door, the cheapest delivered cost to UK, EU, Canadian and Australian buyers, and the list price that keeps 30% after Etsy's fees.",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "attribution": "BestPrintOnDemand (https://bestprintondemand.co/print-on-demand-benchmark-2027)",
+  "url": "https://bestprintondemand.co/print-on-demand-benchmark-2027",
+  "downloads": {
+    "json": "https://bestprintondemand.co/pod-benchmark-2027.json",
+    "csv": "https://bestprintondemand.co/pod-benchmark-2027.csv",
+    "markdown": "https://bestprintondemand.co/pod-benchmark-2027.md"
+  },
+  "repository": "https://github.com/founden-bot/print-on-demand-benchmark-2027",
+  "fullDataset": "https://bestprintondemand.co/data.json",
+  "dateModified": "2026-12-08T14:24:13.844Z",
+  "currency": "USD unless a market row names its own",
+  "method": [
+    "US prices: each product type's reference product as the site's product page compares it; only suppliers pricing the same blank and print method on a fully sourced total are compared (like for like). Delivered = the supplier's price for one item with one print plus its first-item US standard shipping, holiday surcharge included while it runs, before tax.",
+    "Prices are read hourly from Printful's and Printify's public catalogs, Gelato's quote API and Tapstitch's catalog; others are checked by hand on the supplier's own page, each with its source URL and read date.",
+    "Days to door = the supplier's own production estimate (Printful's fulfillment times by method, or the Printify print provider's estimate) plus its stated US standard shipping time, in business days. Other suppliers publish no comparable pair and are left blank.",
+    "Abroad: the cheapest Printify print provider or Gelato option delivered to the UK, Germany (EU), Canada and Australia (in the UK also Inkthreadable, on the blanks it prints), excluding VAT, converted at the European Central Bank reference rate.",
+    "Price for 30% on Etsy: the lowest list price that keeps 30% of it as profit after Etsy's listing, transaction and payment fees, at the cheapest US delivered cost, with free shipping for the buyer."
+  ],
+  "abroad": "Abroad costs read 2026-12-08, ECB rates of 2026-12-07; markets: UK, Canada, Australia, Europe.",
+  "productTypes": 25,
+  "rows": [
+    {
+      "type": "T-Shirts",
+      "productKey": "unisex-tee",
+      "productPath": "/products/unisex-tee",
+      "basis": "Bella+Canvas 3001, DTG",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Gelato",
+        "deliveredUsd": 16.08
+      },
+      "suppliers": [
+        {
+          "supplier": "Gelato",
+          "supplierSlug": "gelato",
+          "baseUsd": 10.69,
+          "shippingUsd": 5.39,
+          "deliveredUsd": 16.08,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-12-08T11:24:14.346Z",
+          "sourceUrl": "https://www.gelato.com/custom/bestsellers/premium-unisex-crewneck-tshirt-bella-canvas-3001"
+        },
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 11.29,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 16.64,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-08T00:24:03.687Z",
+          "sourceUrl": "https://printify.com/app/products/12/bellacanvas/unisex-jersey-short-sleeve-tee"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 11.92,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 17.27,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-08T07:24:08.816Z",
+          "sourceUrl": "https://api.printful.com/products/71"
+        },
+        {
+          "supplier": "Apliiq",
+          "supplierSlug": "apliiq",
+          "baseUsd": 15.59,
+          "shippingUsd": 5.96,
+          "deliveredUsd": 21.55,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-09",
+          "sourceUrl": "https://www.apliiq.com/brand/bella-canvas"
+        },
+        {
+          "supplier": "Two Fifteen",
+          "supplierSlug": "two-fifteen",
+          "baseUsd": 10.23,
+          "shippingUsd": 12.32,
+          "deliveredUsd": 22.55,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-09",
+          "sourceUrl": "https://www.twofifteen.co.uk/bella-canvas-3001-unisex-jersey-short-sleeve-tee"
+        },
+        {
+          "supplier": "Inkthreadable",
+          "supplierSlug": "inkthreadable",
+          "baseUsd": 10.23,
+          "shippingUsd": 13.76,
+          "deliveredUsd": 23.99,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-09",
+          "sourceUrl": "https://www.inkthreadable.co.uk/canvas-unisex-crew-neck-t-shirt"
+        }
+      ],
+      "medianDeliveredUsd": 19.41,
+      "spreadUsd": 7.91,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 27.33,
+      "markets": [
+        {
+          "market": "uk",
+          "currency": "GBP",
+          "delivered": 10.12,
+          "deliveredUsd": 13.14,
+          "by": "Inkthreadable",
+          "madeLocally": true,
+          "path": "/uk-print-on-demand/t-shirts",
+          "url": "https://bestprintondemand.co/uk-print-on-demand/t-shirts"
+        },
+        {
+          "market": "canada",
+          "currency": "CAD",
+          "delivered": 29.83,
+          "deliveredUsd": 20.98,
+          "by": "Printify (Printify Choice)",
+          "madeLocally": true,
+          "path": "/canada-print-on-demand/t-shirts",
+          "url": "https://bestprintondemand.co/canada-print-on-demand/t-shirts"
+        },
+        {
+          "market": "australia",
+          "currency": "AUD",
+          "delivered": 32.99,
+          "deliveredUsd": 21.75,
+          "by": "Printify (The Print Bar)",
+          "madeLocally": true,
+          "path": "/australia-print-on-demand/t-shirts",
+          "url": "https://bestprintondemand.co/australia-print-on-demand/t-shirts"
+        },
+        {
+          "market": "eu",
+          "currency": "EUR",
+          "delivered": 16.21,
+          "deliveredUsd": 17.61,
+          "by": "Printify (Atelier Katanga)",
+          "madeLocally": true,
+          "path": "/europe-print-on-demand/t-shirts",
+          "url": "https://bestprintondemand.co/europe-print-on-demand/t-shirts"
+        }
+      ],
+      "productUrl": "https://bestprintondemand.co/products/unisex-tee"
+    },
+    {
+      "type": "Stickers",
+      "productKey": "kiss-cut-sticker",
+      "productPath": "/products/kiss-cut-sticker",
+      "basis": "print and cut",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printify",
+        "deliveredUsd": 6.57
+      },
+      "suppliers": [
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 1.58,
+          "shippingUsd": 4.99,
+          "deliveredUsd": 6.57,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-08T10:24:13.904Z",
+          "sourceUrl": "https://printify.com/app/products/400/generic-brand/kiss-cut-stickers"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 2.25,
+          "shippingUsd": 4.89,
+          "deliveredUsd": 7.14,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-08T04:24:04.207Z",
+          "sourceUrl": "https://api.printful.com/products/358"
+        }
+      ],
+      "medianDeliveredUsd": 6.86,
+      "spreadUsd": 0.57,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 11.61,
+      "markets": [],
+      "productUrl": "https://bestprintondemand.co/products/kiss-cut-sticker"
+    },
+    {
+      "type": "Hats",
+      "productKey": "dad-hat",
+      "productPath": "/products/dad-hat",
+      "basis": "embroidery",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Gelato",
+        "deliveredUsd": 18.69
+      },
+      "suppliers": [
+        {
+          "supplier": "Gelato",
+          "supplierSlug": "gelato",
+          "baseUsd": 14.3,
+          "shippingUsd": 4.39,
+          "deliveredUsd": 18.69,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-12-08T12:24:13.875Z",
+          "sourceUrl": "https://www.gelato.com/custom/hats/dad-hats/adult-low-profile-cotton-twill-dad-cap-yupoong-6245cm"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 14.94,
+          "shippingUsd": 5.09,
+          "deliveredUsd": 20.03,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 7,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-08T02:24:03.855Z",
+          "sourceUrl": "https://api.printful.com/products/206"
+        },
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 21.07,
+          "shippingUsd": 5.39,
+          "deliveredUsd": 26.46,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 8,
+            "max": 13
+          },
+          "priceReadAt": "2026-12-08T08:24:14.166Z",
+          "sourceUrl": "https://printify.com/app/products/1447/yupoong/classic-dad-cap"
+        }
+      ],
+      "medianDeliveredUsd": 20.03,
+      "spreadUsd": 7.77,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 7,
+        "max": 10
+      },
+      "etsyPriceFor30PctUsd": 31.64,
+      "markets": [
+        {
+          "market": "uk",
+          "currency": "GBP",
+          "delivered": 19.98,
+          "deliveredUsd": 25.95,
+          "by": "Printify (Printful)",
+          "madeLocally": true,
+          "path": "/uk-print-on-demand/hats",
+          "url": "https://bestprintondemand.co/uk-print-on-demand/hats"
+        },
+        {
+          "market": "canada",
+          "currency": "CAD",
+          "delivered": 30.88,
+          "deliveredUsd": 21.72,
+          "by": "Gelato",
+          "madeLocally": true,
+          "path": "/canada-print-on-demand/hats",
+          "url": "https://bestprintondemand.co/canada-print-on-demand/hats"
+        },
+        {
+          "market": "australia",
+          "currency": "AUD",
+          "delivered": 47.72,
+          "deliveredUsd": 31.46,
+          "by": "Printify (Fulfill Engine)",
+          "madeLocally": false,
+          "path": "/australia-print-on-demand/hats",
+          "url": "https://bestprintondemand.co/australia-print-on-demand/hats"
+        },
+        {
+          "market": "eu",
+          "currency": "EUR",
+          "delivered": 24.07,
+          "deliveredUsd": 26.15,
+          "by": "Printify (Printful)",
+          "madeLocally": true,
+          "path": "/europe-print-on-demand/hats",
+          "url": "https://bestprintondemand.co/europe-print-on-demand/hats"
+        }
+      ],
+      "productUrl": "https://bestprintondemand.co/products/dad-hat"
+    },
+    {
+      "type": "Phone Cases",
+      "productKey": "phone-case",
+      "productPath": "/products/phone-case",
+      "basis": "sublimation",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Gelato",
+        "deliveredUsd": 15.19
+      },
+      "suppliers": [
+        {
+          "supplier": "Gelato",
+          "supplierSlug": "gelato",
+          "baseUsd": 10.4,
+          "shippingUsd": 4.79,
+          "deliveredUsd": 15.19,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-12-08T12:24:13.875Z",
+          "sourceUrl": "https://www.gelato.com/custom/phone-cases/tough-case"
+        },
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 11.48,
+          "shippingUsd": 5.39,
+          "deliveredUsd": 16.87,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-08T14:24:13.844Z",
+          "sourceUrl": "https://printify.com/app/products/421/generic-brand/tough-cases"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 14.23,
+          "shippingUsd": 5.59,
+          "deliveredUsd": 19.82,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-08T05:24:03.894Z",
+          "sourceUrl": "https://api.printful.com/products/601"
+        }
+      ],
+      "medianDeliveredUsd": 16.87,
+      "spreadUsd": 4.63,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 25.86,
+      "markets": [
+        {
+          "market": "uk",
+          "currency": "GBP",
+          "delivered": 13.91,
+          "deliveredUsd": 18.06,
+          "by": "Printify (WOYC)",
+          "madeLocally": true,
+          "path": "/uk-print-on-demand/phone-cases",
+          "url": "https://bestprintondemand.co/uk-print-on-demand/phone-cases"
+        },
+        {
+          "market": "canada",
+          "currency": "CAD",
+          "delivered": 29.67,
+          "deliveredUsd": 20.87,
+          "by": "Printify (Printify Choice)",
+          "madeLocally": false,
+          "path": "/canada-print-on-demand/phone-cases",
+          "url": "https://bestprintondemand.co/canada-print-on-demand/phone-cases"
+        },
+        {
+          "market": "australia",
+          "currency": "AUD",
+          "delivered": 37.11,
+          "deliveredUsd": 24.46,
+          "by": "Printify (WOYC)",
+          "madeLocally": true,
+          "path": "/australia-print-on-demand/phone-cases",
+          "url": "https://bestprintondemand.co/australia-print-on-demand/phone-cases"
+        },
+        {
+          "market": "eu",
+          "currency": "EUR",
+          "delivered": 17.47,
+          "deliveredUsd": 18.98,
+          "by": "Gelato",
+          "madeLocally": true,
+          "path": "/europe-print-on-demand/phone-cases",
+          "url": "https://bestprintondemand.co/europe-print-on-demand/phone-cases"
+        }
+      ],
+      "productUrl": "https://bestprintondemand.co/products/phone-case"
+    },
+    {
+      "type": "Posters",
+      "productKey": "poster-matte",
+      "productPath": "/products/poster-matte",
+      "basis": "giclée print",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Gelato",
+        "deliveredUsd": 11.75
+      },
+      "suppliers": [
+        {
+          "supplier": "Gelato",
+          "supplierSlug": "gelato",
+          "baseUsd": 6.45,
+          "shippingUsd": 5.3,
+          "deliveredUsd": 11.75,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-12-08T11:24:14.346Z",
+          "sourceUrl": "https://www.gelato.com/custom/wall-art/posters/premium-matte-paper-poster"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 7.03,
+          "shippingUsd": 5.39,
+          "deliveredUsd": 12.42,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-08T05:24:03.894Z",
+          "sourceUrl": "https://api.printful.com/products/1"
+        },
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 5.15,
+          "shippingUsd": 7.79,
+          "deliveredUsd": 12.94,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-08T10:24:13.904Z",
+          "sourceUrl": "https://printify.com/app/products/282/generic-brand/matte-vertical-posters"
+        }
+      ],
+      "medianDeliveredUsd": 12.42,
+      "spreadUsd": 1.19,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 20.17,
+      "markets": [
+        {
+          "market": "uk",
+          "currency": "GBP",
+          "delivered": 10.37,
+          "deliveredUsd": 13.46,
+          "by": "Gelato",
+          "madeLocally": true,
+          "path": "/uk-print-on-demand/posters",
+          "url": "https://bestprintondemand.co/uk-print-on-demand/posters"
+        },
+        {
+          "market": "canada",
+          "currency": "CAD",
+          "delivered": 22.16,
+          "deliveredUsd": 15.59,
+          "by": "Gelato",
+          "madeLocally": true,
+          "path": "/canada-print-on-demand/posters",
+          "url": "https://bestprintondemand.co/canada-print-on-demand/posters"
+        },
+        {
+          "market": "australia",
+          "currency": "AUD",
+          "delivered": 22.74,
+          "deliveredUsd": 14.99,
+          "by": "Gelato",
+          "madeLocally": true,
+          "path": "/australia-print-on-demand/posters",
+          "url": "https://bestprintondemand.co/australia-print-on-demand/posters"
+        }
+      ],
+      "productUrl": "https://bestprintondemand.co/products/poster-matte"
+    },
+    {
+      "type": "Hoodies",
+      "productKey": "pullover-hoodie",
+      "productPath": "/products/pullover-hoodie",
+      "basis": "Gildan 18500, DTG",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printify",
+        "deliveredUsd": 29.05
+      },
+      "suppliers": [
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 19.86,
+          "shippingUsd": 9.19,
+          "deliveredUsd": 29.05,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-08T02:24:03.855Z",
+          "sourceUrl": "https://printify.com/app/products/77/gildan/unisex-heavy-blend-hooded-sweatshirt"
+        },
+        {
+          "supplier": "Gelato",
+          "supplierSlug": "gelato",
+          "baseUsd": 21.59,
+          "shippingUsd": 7.79,
+          "deliveredUsd": 29.38,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-12-08T12:24:13.875Z",
+          "sourceUrl": "https://www.gelato.com/custom/mens-clothing/hoodies/classic-unisex-pullover-hoodie-gildan-18500"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 22.63,
+          "shippingUsd": 9.19,
+          "deliveredUsd": 31.82,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-08T05:24:03.894Z",
+          "sourceUrl": "https://api.printful.com/products/146"
+        },
+        {
+          "supplier": "Apliiq",
+          "supplierSlug": "apliiq",
+          "baseUsd": 23.99,
+          "shippingUsd": 11.8,
+          "deliveredUsd": 35.79,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-09",
+          "sourceUrl": "https://www.apliiq.com/brand/gildan"
+        }
+      ],
+      "medianDeliveredUsd": 30.6,
+      "spreadUsd": 6.74,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 48.77,
+      "markets": [
+        {
+          "market": "uk",
+          "currency": "GBP",
+          "delivered": 20.91,
+          "deliveredUsd": 27.15,
+          "by": "Printify (Printful)",
+          "madeLocally": true,
+          "path": "/uk-print-on-demand/hoodies",
+          "url": "https://bestprintondemand.co/uk-print-on-demand/hoodies"
+        },
+        {
+          "market": "canada",
+          "currency": "CAD",
+          "delivered": 43.75,
+          "deliveredUsd": 30.77,
+          "by": "Gelato",
+          "madeLocally": true,
+          "path": "/canada-print-on-demand/hoodies",
+          "url": "https://bestprintondemand.co/canada-print-on-demand/hoodies"
+        },
+        {
+          "market": "australia",
+          "currency": "AUD",
+          "delivered": 49.47,
+          "deliveredUsd": 32.61,
+          "by": "Gelato",
+          "madeLocally": true,
+          "path": "/australia-print-on-demand/hoodies",
+          "url": "https://bestprintondemand.co/australia-print-on-demand/hoodies"
+        },
+        {
+          "market": "eu",
+          "currency": "EUR",
+          "delivered": 24.99,
+          "deliveredUsd": 27.15,
+          "by": "Printify (Printful)",
+          "madeLocally": true,
+          "path": "/europe-print-on-demand/hoodies",
+          "url": "https://bestprintondemand.co/europe-print-on-demand/hoodies"
+        }
+      ],
+      "productUrl": "https://bestprintondemand.co/products/pullover-hoodie"
+    },
+    {
+      "type": "Mugs",
+      "productKey": "mug-11oz",
+      "productPath": "/products/mug-11oz",
+      "basis": "sublimation",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Teelaunch",
+        "deliveredUsd": 9.14
+      },
+      "suppliers": [
+        {
+          "supplier": "Teelaunch",
+          "supplierSlug": "teelaunch",
+          "baseUsd": 3.65,
+          "shippingUsd": 5.49,
+          "deliveredUsd": 9.14,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-09",
+          "sourceUrl": "https://teelaunch.com/products/full-wrap-11oz-white-mug/"
+        },
+        {
+          "supplier": "CustomCat",
+          "supplierSlug": "customcat",
+          "baseUsd": 6.82,
+          "shippingUsd": 5.39,
+          "deliveredUsd": 12.21,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-09",
+          "sourceUrl": "https://customcat.com/products/custom-housewares/drinkware/xp8434-11-oz-white-mug-orca-coatings/"
+        },
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 5.02,
+          "shippingUsd": 7.69,
+          "deliveredUsd": 12.71,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-08T08:24:14.166Z",
+          "sourceUrl": "https://printify.com/app/products/478/generic-brand/ceramic-mug-11oz-15oz"
+        },
+        {
+          "supplier": "Gelato",
+          "supplierSlug": "gelato",
+          "baseUsd": 6.26,
+          "shippingUsd": 6.89,
+          "deliveredUsd": 13.15,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-12-08T11:24:14.346Z",
+          "sourceUrl": "https://www.gelato.com/custom/mugs/white-11oz-ceramic-mug"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 6.07,
+          "shippingUsd": 7.09,
+          "deliveredUsd": 13.16,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-08T04:24:04.207Z",
+          "sourceUrl": "https://api.printful.com/products/19"
+        }
+      ],
+      "medianDeliveredUsd": 12.71,
+      "spreadUsd": 4.02,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 15.86,
+      "markets": [
+        {
+          "market": "uk",
+          "currency": "GBP",
+          "delivered": 6.89,
+          "deliveredUsd": 8.95,
+          "by": "Inkthreadable",
+          "madeLocally": true,
+          "path": "/uk-print-on-demand/mugs",
+          "url": "https://bestprintondemand.co/uk-print-on-demand/mugs"
+        },
+        {
+          "market": "canada",
+          "currency": "CAD",
+          "delivered": 20.7,
+          "deliveredUsd": 14.56,
+          "by": "Gelato",
+          "madeLocally": true,
+          "path": "/canada-print-on-demand/mugs",
+          "url": "https://bestprintondemand.co/canada-print-on-demand/mugs"
+        },
+        {
+          "market": "australia",
+          "currency": "AUD",
+          "delivered": 26.24,
+          "deliveredUsd": 17.3,
+          "by": "Gelato",
+          "madeLocally": true,
+          "path": "/australia-print-on-demand/mugs",
+          "url": "https://bestprintondemand.co/australia-print-on-demand/mugs"
+        },
+        {
+          "market": "eu",
+          "currency": "EUR",
+          "delivered": 9.93,
+          "deliveredUsd": 10.79,
+          "by": "Gelato",
+          "madeLocally": true,
+          "path": "/europe-print-on-demand/mugs",
+          "url": "https://bestprintondemand.co/europe-print-on-demand/mugs"
+        }
+      ],
+      "productUrl": "https://bestprintondemand.co/products/mug-11oz"
+    },
+    {
+      "type": "Socks",
+      "productKey": "socks",
+      "productPath": "/products/socks",
+      "basis": "sublimation",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printful",
+        "deliveredUsd": 12.23
+      },
+      "suppliers": [
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 7.14,
+          "shippingUsd": 5.09,
+          "deliveredUsd": 12.23,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-08T06:24:03.756Z",
+          "sourceUrl": "https://api.printful.com/products/882"
+        },
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 7.39,
+          "shippingUsd": 5.39,
+          "deliveredUsd": 12.78,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-08T14:24:13.844Z",
+          "sourceUrl": "https://printify.com/app/products/376/generic-brand/sublimation-socks"
+        }
+      ],
+      "medianDeliveredUsd": 12.51,
+      "spreadUsd": 0.55,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 20.96,
+      "markets": [],
+      "productUrl": "https://bestprintondemand.co/products/socks"
+    },
+    {
+      "type": "Tote Bags",
+      "productKey": "tote-bag",
+      "productPath": "/products/tote-bag",
+      "basis": "DTG",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printify",
+        "deliveredUsd": 15.02
+      },
+      "suppliers": [
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 9.67,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 15.02,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-07T20:24:13.881Z",
+          "sourceUrl": "https://printify.com/app/products/1313/liberty-bags/cotton-canvas-tote-bag"
+        },
+        {
+          "supplier": "Gelato",
+          "supplierSlug": "gelato",
+          "baseUsd": 11.36,
+          "shippingUsd": 4.06,
+          "deliveredUsd": 15.42,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-12-08T13:24:13.523Z",
+          "sourceUrl": "https://www.gelato.com/custom/tote-bags/classic-tote-bag"
+        }
+      ],
+      "medianDeliveredUsd": 15.22,
+      "spreadUsd": 0.4,
+      "fastestDaysToDoor": {
+        "supplier": "Printify",
+        "min": 4,
+        "max": 10
+      },
+      "etsyPriceFor30PctUsd": 25.58,
+      "markets": [
+        {
+          "market": "uk",
+          "currency": "GBP",
+          "delivered": 14.33,
+          "deliveredUsd": 18.61,
+          "by": "Gelato",
+          "madeLocally": true,
+          "path": "/uk-print-on-demand/tote-bags",
+          "url": "https://bestprintondemand.co/uk-print-on-demand/tote-bags"
+        },
+        {
+          "market": "canada",
+          "currency": "CAD",
+          "delivered": 25.01,
+          "deliveredUsd": 17.59,
+          "by": "Gelato",
+          "madeLocally": true,
+          "path": "/canada-print-on-demand/tote-bags",
+          "url": "https://bestprintondemand.co/canada-print-on-demand/tote-bags"
+        },
+        {
+          "market": "australia",
+          "currency": "AUD",
+          "delivered": 28.02,
+          "deliveredUsd": 18.47,
+          "by": "Gelato",
+          "madeLocally": true,
+          "path": "/australia-print-on-demand/tote-bags",
+          "url": "https://bestprintondemand.co/australia-print-on-demand/tote-bags"
+        },
+        {
+          "market": "eu",
+          "currency": "EUR",
+          "delivered": 17.4,
+          "deliveredUsd": 18.9,
+          "by": "Gelato",
+          "madeLocally": true,
+          "path": "/europe-print-on-demand/tote-bags",
+          "url": "https://bestprintondemand.co/europe-print-on-demand/tote-bags"
+        }
+      ],
+      "productUrl": "https://bestprintondemand.co/products/tote-bag"
+    },
+    {
+      "type": "Canvas",
+      "productKey": "canvas",
+      "productPath": "/products/canvas",
+      "basis": "giclée print",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printful",
+        "deliveredUsd": 20.91
+      },
+      "suppliers": [
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 13.72,
+          "shippingUsd": 7.19,
+          "deliveredUsd": 20.91,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-08T01:24:04.244Z",
+          "sourceUrl": "https://api.printful.com/products/3"
+        },
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 10.63,
+          "shippingUsd": 11.29,
+          "deliveredUsd": 21.92,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 6,
+            "max": 11
+          },
+          "priceReadAt": "2026-12-08T14:24:13.844Z",
+          "sourceUrl": "https://printify.com/app/products/1159/generic-brand/matte-canvas-stretched-125"
+        }
+      ],
+      "medianDeliveredUsd": 21.42,
+      "spreadUsd": 1.01,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 35.31,
+      "markets": [
+        {
+          "market": "uk",
+          "currency": "GBP",
+          "delivered": 14.79,
+          "deliveredUsd": 19.21,
+          "by": "Printify (Printify Choice)",
+          "madeLocally": false,
+          "path": "/uk-print-on-demand/canvas-prints",
+          "url": "https://bestprintondemand.co/uk-print-on-demand/canvas-prints"
+        },
+        {
+          "market": "canada",
+          "currency": "CAD",
+          "delivered": 37.69,
+          "deliveredUsd": 26.51,
+          "by": "Printify (Printify Choice)",
+          "madeLocally": false,
+          "path": "/canada-print-on-demand/canvas-prints",
+          "url": "https://bestprintondemand.co/canada-print-on-demand/canvas-prints"
+        },
+        {
+          "market": "australia",
+          "currency": "AUD",
+          "delivered": 44.16,
+          "deliveredUsd": 29.11,
+          "by": "Printify (Printify Choice)",
+          "madeLocally": false,
+          "path": "/australia-print-on-demand/canvas-prints",
+          "url": "https://bestprintondemand.co/australia-print-on-demand/canvas-prints"
+        },
+        {
+          "market": "eu",
+          "currency": "EUR",
+          "delivered": 17.4,
+          "deliveredUsd": 18.91,
+          "by": "Printify (Printify Choice)",
+          "madeLocally": false,
+          "path": "/europe-print-on-demand/canvas-prints",
+          "url": "https://bestprintondemand.co/europe-print-on-demand/canvas-prints"
+        }
+      ],
+      "productUrl": "https://bestprintondemand.co/products/canvas"
+    },
+    {
+      "type": "Leggings",
+      "productKey": "leggings",
+      "productPath": "/products/leggings",
+      "basis": "cut-and-sew all-over print",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printful",
+        "deliveredUsd": 28.97
+      },
+      "suppliers": [
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 23.88,
+          "shippingUsd": 5.09,
+          "deliveredUsd": 28.97,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-08T10:24:13.904Z",
+          "sourceUrl": "https://api.printful.com/products/189"
+        },
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 36.74,
+          "shippingUsd": 6.49,
+          "deliveredUsd": 43.23,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-08T06:24:03.756Z",
+          "sourceUrl": "https://printify.com/app/products/509/generic-brand/womens-casual-spandex-leggings-aop"
+        }
+      ],
+      "medianDeliveredUsd": 36.1,
+      "spreadUsd": 14.26,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 48.63,
+      "markets": [
+        {
+          "market": "uk",
+          "currency": "GBP",
+          "delivered": 32.68,
+          "deliveredUsd": 42.43,
+          "by": "Printify (Printify Choice)",
+          "madeLocally": false,
+          "path": "/uk-print-on-demand/leggings",
+          "url": "https://bestprintondemand.co/uk-print-on-demand/leggings"
+        },
+        {
+          "market": "australia",
+          "currency": "AUD",
+          "delivered": 75.29,
+          "deliveredUsd": 49.63,
+          "by": "Printify (Printify Choice)",
+          "madeLocally": false,
+          "path": "/australia-print-on-demand/leggings",
+          "url": "https://bestprintondemand.co/australia-print-on-demand/leggings"
+        }
+      ],
+      "productUrl": "https://bestprintondemand.co/products/leggings"
+    },
+    {
+      "type": "Ornaments",
+      "productKey": "ceramic-ornament",
+      "productPath": "/products/ceramic-ornament",
+      "basis": "sublimation",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printful",
+        "deliveredUsd": 12.04
+      },
+      "suppliers": [
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 6.15,
+          "shippingUsd": 5.89,
+          "deliveredUsd": 12.04,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-08T14:24:13.844Z",
+          "sourceUrl": "https://api.printful.com/products/881"
+        },
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 6.31,
+          "shippingUsd": 6.29,
+          "deliveredUsd": 12.6,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-07T22:24:03.599Z",
+          "sourceUrl": "https://printify.com/app/products/531/generic-brand/ceramic-ornament-4-shapes"
+        }
+      ],
+      "medianDeliveredUsd": 12.32,
+      "spreadUsd": 0.56,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 20.65,
+      "markets": [],
+      "productUrl": "https://bestprintondemand.co/products/ceramic-ornament"
+    },
+    {
+      "type": "Wrapping Paper",
+      "productKey": "wrapping-paper",
+      "productPath": "/products/wrapping-paper",
+      "basis": "print",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printify",
+        "deliveredUsd": 21.95
+      },
+      "suppliers": [
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 8.06,
+          "shippingUsd": 13.89,
+          "deliveredUsd": 21.95,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-08T00:24:03.687Z",
+          "sourceUrl": "https://printify.com/app/products/1367/generic-brand/wrapping-papers"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 8.37,
+          "shippingUsd": 14.39,
+          "deliveredUsd": 22.76,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-07T20:24:13.881Z",
+          "sourceUrl": "https://api.printful.com/products/911"
+        }
+      ],
+      "medianDeliveredUsd": 22.36,
+      "spreadUsd": 0.81,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 37.03,
+      "markets": [],
+      "productUrl": "https://bestprintondemand.co/products/wrapping-paper"
+    },
+    {
+      "type": "Christmas Stockings",
+      "productKey": "christmas-stocking",
+      "productPath": "/products/christmas-stocking",
+      "basis": "sublimation",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printful",
+        "deliveredUsd": 25.36
+      },
+      "suppliers": [
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 17.17,
+          "shippingUsd": 8.19,
+          "deliveredUsd": 25.36,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-08T14:24:13.844Z",
+          "sourceUrl": "https://api.printful.com/products/1428"
+        },
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 17.13,
+          "shippingUsd": 9.19,
+          "deliveredUsd": 26.32,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-07T23:24:04.323Z",
+          "sourceUrl": "https://printify.com/app/products/734/generic-brand/christmas-stocking"
+        }
+      ],
+      "medianDeliveredUsd": 25.84,
+      "spreadUsd": 0.96,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 42.67,
+      "markets": [],
+      "productUrl": "https://bestprintondemand.co/products/christmas-stocking"
+    },
+    {
+      "type": "Christmas Tree Skirts",
+      "productKey": "christmas-tree-skirt",
+      "productPath": "/products/christmas-tree-skirt",
+      "basis": "sublimation",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printify",
+        "deliveredUsd": 51.6
+      },
+      "suppliers": [
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 43.91,
+          "shippingUsd": 7.69,
+          "deliveredUsd": 51.6,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-07T23:24:04.323Z",
+          "sourceUrl": "https://printify.com/app/products/381/generic-brand/christmas-tree-skirts"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 43.95,
+          "shippingUsd": 8.19,
+          "deliveredUsd": 52.14,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-07T20:24:13.881Z",
+          "sourceUrl": "https://api.printful.com/products/1427"
+        }
+      ],
+      "medianDeliveredUsd": 51.87,
+      "spreadUsd": 0.54,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 86.04,
+      "markets": [],
+      "productUrl": "https://bestprintondemand.co/products/christmas-tree-skirt"
+    },
+    {
+      "type": "Gift Bags",
+      "productKey": "paper-gift-bag",
+      "productPath": "/products/paper-gift-bag",
+      "basis": "print",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printify",
+        "deliveredUsd": 11.74
+      },
+      "suppliers": [
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 5.35,
+          "shippingUsd": 6.39,
+          "deliveredUsd": 11.74,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-08T00:24:03.687Z",
+          "sourceUrl": "https://printify.com/app/products/2729/generic-brand/paper-gift-bag"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 5.38,
+          "shippingUsd": 6.39,
+          "deliveredUsd": 11.77,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-07T20:24:13.881Z",
+          "sourceUrl": "https://api.printful.com/products/1466"
+        }
+      ],
+      "medianDeliveredUsd": 11.76,
+      "spreadUsd": 0.03,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 20.15,
+      "markets": [],
+      "productUrl": "https://bestprintondemand.co/products/paper-gift-bag"
+    },
+    {
+      "type": "Christmas Sweaters",
+      "productKey": "aop-sweatshirt",
+      "productPath": "/products/aop-sweatshirt",
+      "basis": "cut-and-sew all-over print",
+      "claim": "only",
+      "cheapest": {
+        "supplier": "Printful",
+        "deliveredUsd": 44.01
+      },
+      "suppliers": [
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 35.32,
+          "shippingUsd": 8.69,
+          "deliveredUsd": 44.01,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-08T11:24:14.346Z",
+          "sourceUrl": "https://api.printful.com/products/320"
+        }
+      ],
+      "medianDeliveredUsd": 44.01,
+      "spreadUsd": 0,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 73.49,
+      "markets": [],
+      "productUrl": "https://bestprintondemand.co/products/aop-sweatshirt"
+    },
+    {
+      "type": "Blankets",
+      "productKey": "blanket",
+      "productPath": "/products/blanket",
+      "basis": "sublimation",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printify",
+        "deliveredUsd": 32.21
+      },
+      "suppliers": [
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 11.82,
+          "shippingUsd": 20.39,
+          "deliveredUsd": 32.21,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 6,
+            "max": 11
+          },
+          "priceReadAt": "2026-12-08T12:24:13.875Z",
+          "sourceUrl": "https://printify.com/app/products/1642/generic-brand/velveteen-plush-blankets"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 29.36,
+          "shippingUsd": 8.69,
+          "deliveredUsd": 38.05,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-08T01:24:04.244Z",
+          "sourceUrl": "https://api.printful.com/products/395"
+        }
+      ],
+      "medianDeliveredUsd": 35.13,
+      "spreadUsd": 5.84,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 53.99,
+      "markets": [],
+      "productUrl": "https://bestprintondemand.co/products/blanket"
+    },
+    {
+      "type": "Sherpa Blankets",
+      "productKey": "sherpa-blanket",
+      "productPath": "/products/sherpa-blanket",
+      "basis": "sublimation",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printify",
+        "deliveredUsd": 41.68
+      },
+      "suppliers": [
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 30.89,
+          "shippingUsd": 10.79,
+          "deliveredUsd": 41.68,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-08T11:24:14.346Z",
+          "sourceUrl": "https://printify.com/app/products/1120/generic-brand/sherpa-blanket"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 35.76,
+          "shippingUsd": 14.39,
+          "deliveredUsd": 50.15,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-08T01:24:04.244Z",
+          "sourceUrl": "https://api.printful.com/products/711"
+        }
+      ],
+      "medianDeliveredUsd": 45.92,
+      "spreadUsd": 8.47,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 69.64,
+      "markets": [],
+      "productUrl": "https://bestprintondemand.co/products/sherpa-blanket"
+    },
+    {
+      "type": "Fleece Blankets",
+      "productKey": "fleece-blanket",
+      "productPath": "/products/fleece-blanket",
+      "basis": "sublimation",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printify",
+        "deliveredUsd": 35.37
+      },
+      "suppliers": [
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 24.58,
+          "shippingUsd": 10.79,
+          "deliveredUsd": 35.37,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-08T12:24:13.875Z",
+          "sourceUrl": "https://printify.com/app/products/1328/generic-brand/arctic-fleece-blanket"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 27.8,
+          "shippingUsd": 8.69,
+          "deliveredUsd": 36.49,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-08T01:24:04.244Z",
+          "sourceUrl": "https://api.printful.com/products/1426"
+        }
+      ],
+      "medianDeliveredUsd": 35.93,
+      "spreadUsd": 1.12,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 59.21,
+      "markets": [],
+      "productUrl": "https://bestprintondemand.co/products/fleece-blanket"
+    },
+    {
+      "type": "Calendars",
+      "productKey": "wall-calendar",
+      "productPath": "/products/wall-calendar",
+      "basis": "print",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printify",
+        "deliveredUsd": 19.36
+      },
+      "suppliers": [
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 11.87,
+          "shippingUsd": 7.49,
+          "deliveredUsd": 19.36,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-08T12:24:13.875Z",
+          "sourceUrl": "https://printify.com/app/products/1253/generic-brand/calendar-2026"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 11.67,
+          "shippingUsd": 9.19,
+          "deliveredUsd": 20.86,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-07T23:24:04.323Z",
+          "sourceUrl": "https://api.printful.com/products/1656"
+        }
+      ],
+      "medianDeliveredUsd": 20.11,
+      "spreadUsd": 1.5,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 32.75,
+      "markets": [],
+      "productUrl": "https://bestprintondemand.co/products/wall-calendar"
+    },
+    {
+      "type": "Desk Calendars",
+      "productKey": "desk-calendar",
+      "productPath": "/products/desk-calendar",
+      "basis": "print",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printful",
+        "deliveredUsd": 14.75
+      },
+      "suppliers": [
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 6.56,
+          "shippingUsd": 8.19,
+          "deliveredUsd": 14.75,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-07T23:24:04.323Z",
+          "sourceUrl": "https://api.printful.com/products/947"
+        },
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 6.88,
+          "shippingUsd": 8.19,
+          "deliveredUsd": 15.07,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-08T12:24:13.875Z",
+          "sourceUrl": "https://printify.com/app/products/1170/generic-brand/desktop-calendar"
+        }
+      ],
+      "medianDeliveredUsd": 14.91,
+      "spreadUsd": 0.32,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 25.13,
+      "markets": [],
+      "productUrl": "https://bestprintondemand.co/products/desk-calendar"
+    },
+    {
+      "type": "Christmas Cards",
+      "productKey": "greeting-card",
+      "productPath": "/products/greeting-card",
+      "basis": "print",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printful",
+        "deliveredUsd": 7.44
+      },
+      "suppliers": [
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 2.55,
+          "shippingUsd": 4.89,
+          "deliveredUsd": 7.44,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-07T23:24:04.323Z",
+          "sourceUrl": "https://api.printful.com/products/568"
+        },
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 4.32,
+          "shippingUsd": 6.39,
+          "deliveredUsd": 10.71,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-08T00:24:03.687Z",
+          "sourceUrl": "https://printify.com/app/products/1094/generic-brand/greeting-cards-1-10-30-and-50pcs"
+        }
+      ],
+      "medianDeliveredUsd": 9.08,
+      "spreadUsd": 3.27,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 13.05,
+      "markets": [],
+      "productUrl": "https://bestprintondemand.co/products/greeting-card"
+    },
+    {
+      "type": "Framed Posters",
+      "productKey": "framed-poster",
+      "productPath": "/products/framed-poster",
+      "basis": "framed print",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printful",
+        "deliveredUsd": 43.49
+      },
+      "suppliers": [
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 32.2,
+          "shippingUsd": 11.29,
+          "deliveredUsd": 43.49,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-08T03:24:04.343Z",
+          "sourceUrl": "https://api.printful.com/products/172"
+        },
+        {
+          "supplier": "Gelato",
+          "supplierSlug": "gelato",
+          "baseUsd": 32.04,
+          "shippingUsd": 14.3,
+          "deliveredUsd": 46.34,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-12-08T13:24:13.523Z",
+          "sourceUrl": "https://www.gelato.com/custom/wall-art/wooden-framed-posters/premium-matte-paper-wooden-framed-poster"
+        },
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 35.89,
+          "shippingUsd": 12.89,
+          "deliveredUsd": 48.78,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-08T11:24:14.346Z",
+          "sourceUrl": "https://printify.com/app/products/540/generic-brand/framed-vertical-poster"
+        }
+      ],
+      "medianDeliveredUsd": 46.34,
+      "spreadUsd": 5.29,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 72.63,
+      "markets": [
+        {
+          "market": "uk",
+          "currency": "GBP",
+          "delivered": 25.59,
+          "deliveredUsd": 33.23,
+          "by": "Gelato",
+          "madeLocally": true,
+          "path": "/uk-print-on-demand/framed-posters",
+          "url": "https://bestprintondemand.co/uk-print-on-demand/framed-posters"
+        },
+        {
+          "market": "canada",
+          "currency": "CAD",
+          "delivered": 73.16,
+          "deliveredUsd": 51.46,
+          "by": "Gelato",
+          "madeLocally": true,
+          "path": "/canada-print-on-demand/framed-posters",
+          "url": "https://bestprintondemand.co/canada-print-on-demand/framed-posters"
+        },
+        {
+          "market": "australia",
+          "currency": "AUD",
+          "delivered": 72.53,
+          "deliveredUsd": 47.81,
+          "by": "Gelato",
+          "madeLocally": true,
+          "path": "/australia-print-on-demand/framed-posters",
+          "url": "https://bestprintondemand.co/australia-print-on-demand/framed-posters"
+        },
+        {
+          "market": "eu",
+          "currency": "EUR",
+          "delivered": 32.69,
+          "deliveredUsd": 35.52,
+          "by": "Gelato",
+          "madeLocally": true,
+          "path": "/europe-print-on-demand/framed-posters",
+          "url": "https://bestprintondemand.co/europe-print-on-demand/framed-posters"
+        }
+      ],
+      "productUrl": "https://bestprintondemand.co/products/framed-poster"
+    },
+    {
+      "type": "Spiral Notebooks",
+      "productKey": "spiral-notebook",
+      "productPath": "/products/spiral-notebook",
+      "basis": "print",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printful",
+        "deliveredUsd": 17.52
+      },
+      "suppliers": [
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 12.43,
+          "shippingUsd": 5.09,
+          "deliveredUsd": 17.52,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-08T06:24:03.756Z",
+          "sourceUrl": "https://api.printful.com/products/474"
+        },
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 14.65,
+          "shippingUsd": 12.99,
+          "deliveredUsd": 27.64,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-07T21:24:08.597Z",
+          "sourceUrl": "https://printify.com/app/products/5634/generic-brand/spiral-notebook-dotted"
+        }
+      ],
+      "medianDeliveredUsd": 22.58,
+      "spreadUsd": 10.12,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 29.71,
+      "markets": [],
+      "productUrl": "https://bestprintondemand.co/products/spiral-notebook"
+    }
+  ]
+}
