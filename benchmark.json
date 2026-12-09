@@ -1,6 +1,6 @@
 {
   "name": "2027 Print-on-Demand Price and Delivery Benchmark",
-  "description": "For each print-on-demand product type sellers search: what one item costs printed and delivered to a US customer at every supplier pricing the same blank and print, business days to the door, the cheapest delivered cost to UK, EU, Canadian and Australian buyers, and the list price that keeps 30% after Etsy's fees.",
+  "description": "For each print-on-demand product type and exact blank model sellers search: what one item costs printed and delivered to a US customer at every supplier pricing the same blank and print, business days to the door, the cheapest delivered cost to UK, EU, Canadian and Australian buyers, and the list price that keeps 30% after Etsy's fees.",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "attribution": "BestPrintOnDemand (https://bestprintondemand.co/print-on-demand-benchmark-2027)",
   "url": "https://bestprintondemand.co/print-on-demand-benchmark-2027",
@@ -11,7 +11,7 @@
   },
   "repository": "https://github.com/founden-bot/print-on-demand-benchmark-2027",
   "fullDataset": "https://bestprintondemand.co/data.json",
-  "dateModified": "2026-12-08T14:24:13.844Z",
+  "dateModified": "2026-12-09T20:24:04.040Z",
   "currency": "USD unless a market row names its own",
   "method": [
     "US prices: each product type's reference product as the site's product page compares it; only suppliers pricing the same blank and print method on a fully sourced total are compared (like for like). Delivered = the supplier's price for one item with one print plus its first-item US standard shipping, holiday surcharge included while it runs, before tax.",
@@ -22,6 +22,7 @@
   ],
   "abroad": "Abroad costs read 2026-12-08, ECB rates of 2026-12-07; markets: UK, Canada, Australia, Europe.",
   "productTypes": 25,
+  "blankModels": 33,
   "rows": [
     {
       "type": "T-Shirts",
@@ -42,7 +43,7 @@
           "deliveredUsd": 16.08,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-08T11:24:14.346Z",
+          "priceReadAt": "2026-12-09T16:24:04.684Z",
           "sourceUrl": "https://www.gelato.com/custom/bestsellers/premium-unisex-crewneck-tshirt-bella-canvas-3001"
         },
         {
@@ -56,7 +57,7 @@
             "min": 4,
             "max": 10
           },
-          "priceReadAt": "2026-12-08T00:24:03.687Z",
+          "priceReadAt": "2026-12-09T15:24:03.564Z",
           "sourceUrl": "https://printify.com/app/products/12/bellacanvas/unisex-jersey-short-sleeve-tee"
         },
         {
@@ -70,7 +71,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-08T07:24:08.816Z",
+          "priceReadAt": "2026-12-09T02:24:06.861Z",
           "sourceUrl": "https://api.printful.com/products/71"
         },
         {
@@ -181,26 +182,26 @@
             "min": 4,
             "max": 10
           },
-          "priceReadAt": "2026-12-08T10:24:13.904Z",
+          "priceReadAt": "2026-12-09T05:24:14.040Z",
           "sourceUrl": "https://printify.com/app/products/400/generic-brand/kiss-cut-stickers"
         },
         {
           "supplier": "Printful",
           "supplierSlug": "printful",
-          "baseUsd": 2.25,
+          "baseUsd": 2.34,
           "shippingUsd": 4.89,
-          "deliveredUsd": 7.14,
+          "deliveredUsd": 7.23,
           "shippingEstimated": false,
           "daysToDoor": {
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-08T04:24:04.207Z",
+          "priceReadAt": "2026-12-09T18:24:04.826Z",
           "sourceUrl": "https://api.printful.com/products/358"
         }
       ],
-      "medianDeliveredUsd": 6.86,
-      "spreadUsd": 0.57,
+      "medianDeliveredUsd": 6.9,
+      "spreadUsd": 0.66,
       "fastestDaysToDoor": {
         "supplier": "Printful",
         "min": 5,
@@ -229,7 +230,7 @@
           "deliveredUsd": 18.69,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-08T12:24:13.875Z",
+          "priceReadAt": "2026-12-09T16:24:04.684Z",
           "sourceUrl": "https://www.gelato.com/custom/hats/dad-hats/adult-low-profile-cotton-twill-dad-cap-yupoong-6245cm"
         },
         {
@@ -243,7 +244,7 @@
             "min": 7,
             "max": 10
           },
-          "priceReadAt": "2026-12-08T02:24:03.855Z",
+          "priceReadAt": "2026-12-09T17:24:03.863Z",
           "sourceUrl": "https://api.printful.com/products/206"
         },
         {
@@ -257,7 +258,7 @@
             "min": 8,
             "max": 13
           },
-          "priceReadAt": "2026-12-08T08:24:14.166Z",
+          "priceReadAt": "2026-12-09T03:24:13.849Z",
           "sourceUrl": "https://printify.com/app/products/1447/yupoong/classic-dad-cap"
         }
       ],
@@ -332,7 +333,7 @@
           "deliveredUsd": 15.19,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-08T12:24:13.875Z",
+          "priceReadAt": "2026-12-09T16:24:04.684Z",
           "sourceUrl": "https://www.gelato.com/custom/phone-cases/tough-case"
         },
         {
@@ -346,7 +347,7 @@
             "min": 4,
             "max": 10
           },
-          "priceReadAt": "2026-12-08T14:24:13.844Z",
+          "priceReadAt": "2026-12-09T10:24:13.268Z",
           "sourceUrl": "https://printify.com/app/products/421/generic-brand/tough-cases"
         },
         {
@@ -360,7 +361,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-08T05:24:03.894Z",
+          "priceReadAt": "2026-12-09T19:24:04.183Z",
           "sourceUrl": "https://api.printful.com/products/601"
         }
       ],
@@ -435,7 +436,7 @@
           "deliveredUsd": 11.75,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-08T11:24:14.346Z",
+          "priceReadAt": "2026-12-09T15:24:03.564Z",
           "sourceUrl": "https://www.gelato.com/custom/wall-art/posters/premium-matte-paper-poster"
         },
         {
@@ -449,7 +450,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-08T05:24:03.894Z",
+          "priceReadAt": "2026-12-09T20:24:04.040Z",
           "sourceUrl": "https://api.printful.com/products/1"
         },
         {
@@ -463,7 +464,7 @@
             "min": 4,
             "max": 10
           },
-          "priceReadAt": "2026-12-08T10:24:13.904Z",
+          "priceReadAt": "2026-12-09T10:24:13.268Z",
           "sourceUrl": "https://printify.com/app/products/282/generic-brand/matte-vertical-posters"
         }
       ],
@@ -531,7 +532,7 @@
             "min": 4,
             "max": 10
           },
-          "priceReadAt": "2026-12-08T02:24:03.855Z",
+          "priceReadAt": "2026-12-09T16:24:04.684Z",
           "sourceUrl": "https://printify.com/app/products/77/gildan/unisex-heavy-blend-hooded-sweatshirt"
         },
         {
@@ -542,7 +543,7 @@
           "deliveredUsd": 29.38,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-08T12:24:13.875Z",
+          "priceReadAt": "2026-12-09T16:24:04.684Z",
           "sourceUrl": "https://www.gelato.com/custom/mens-clothing/hoodies/classic-unisex-pullover-hoodie-gildan-18500"
         },
         {
@@ -556,7 +557,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-08T05:24:03.894Z",
+          "priceReadAt": "2026-12-09T20:24:04.040Z",
           "sourceUrl": "https://api.printful.com/products/146"
         },
         {
@@ -667,7 +668,7 @@
             "min": 4,
             "max": 10
           },
-          "priceReadAt": "2026-12-08T08:24:14.166Z",
+          "priceReadAt": "2026-12-09T03:24:13.849Z",
           "sourceUrl": "https://printify.com/app/products/478/generic-brand/ceramic-mug-11oz-15oz"
         },
         {
@@ -678,7 +679,7 @@
           "deliveredUsd": 13.15,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-08T11:24:14.346Z",
+          "priceReadAt": "2026-12-09T15:24:03.564Z",
           "sourceUrl": "https://www.gelato.com/custom/mugs/white-11oz-ceramic-mug"
         },
         {
@@ -692,7 +693,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-08T04:24:04.207Z",
+          "priceReadAt": "2026-12-09T19:24:04.183Z",
           "sourceUrl": "https://api.printful.com/products/19"
         }
       ],
@@ -770,7 +771,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-08T06:24:03.756Z",
+          "priceReadAt": "2026-12-09T20:24:04.040Z",
           "sourceUrl": "https://api.printful.com/products/882"
         },
         {
@@ -784,7 +785,7 @@
             "min": 4,
             "max": 10
           },
-          "priceReadAt": "2026-12-08T14:24:13.844Z",
+          "priceReadAt": "2026-12-09T10:24:13.268Z",
           "sourceUrl": "https://printify.com/app/products/376/generic-brand/sublimation-socks"
         }
       ],
@@ -821,7 +822,7 @@
             "min": 4,
             "max": 10
           },
-          "priceReadAt": "2026-12-07T20:24:13.881Z",
+          "priceReadAt": "2026-12-09T10:24:13.268Z",
           "sourceUrl": "https://printify.com/app/products/1313/liberty-bags/cotton-canvas-tote-bag"
         },
         {
@@ -832,7 +833,7 @@
           "deliveredUsd": 15.42,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-08T13:24:13.523Z",
+          "priceReadAt": "2026-12-09T17:24:03.863Z",
           "sourceUrl": "https://www.gelato.com/custom/tote-bags/classic-tote-bag"
         }
       ],
@@ -910,7 +911,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-08T01:24:04.244Z",
+          "priceReadAt": "2026-12-09T16:24:04.684Z",
           "sourceUrl": "https://api.printful.com/products/3"
         },
         {
@@ -924,7 +925,7 @@
             "min": 6,
             "max": 11
           },
-          "priceReadAt": "2026-12-08T14:24:13.844Z",
+          "priceReadAt": "2026-12-09T10:24:13.268Z",
           "sourceUrl": "https://printify.com/app/products/1159/generic-brand/matte-canvas-stretched-125"
         }
       ],
@@ -1002,7 +1003,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-08T10:24:13.904Z",
+          "priceReadAt": "2026-12-09T05:24:14.040Z",
           "sourceUrl": "https://api.printful.com/products/189"
         },
         {
@@ -1016,7 +1017,7 @@
             "min": 4,
             "max": 10
           },
-          "priceReadAt": "2026-12-08T06:24:03.756Z",
+          "priceReadAt": "2026-12-09T20:24:04.040Z",
           "sourceUrl": "https://printify.com/app/products/509/generic-brand/womens-casual-spandex-leggings-aop"
         }
       ],
@@ -1074,7 +1075,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-08T14:24:13.844Z",
+          "priceReadAt": "2026-12-09T10:24:13.268Z",
           "sourceUrl": "https://api.printful.com/products/881"
         },
         {
@@ -1088,7 +1089,7 @@
             "min": 4,
             "max": 10
           },
-          "priceReadAt": "2026-12-07T22:24:03.599Z",
+          "priceReadAt": "2026-12-09T13:24:03.571Z",
           "sourceUrl": "https://printify.com/app/products/531/generic-brand/ceramic-ornament-4-shapes"
         }
       ],
@@ -1125,7 +1126,7 @@
             "min": 4,
             "max": 10
           },
-          "priceReadAt": "2026-12-08T00:24:03.687Z",
+          "priceReadAt": "2026-12-09T14:24:04.537Z",
           "sourceUrl": "https://printify.com/app/products/1367/generic-brand/wrapping-papers"
         },
         {
@@ -1139,7 +1140,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-07T20:24:13.881Z",
+          "priceReadAt": "2026-12-09T11:24:04.064Z",
           "sourceUrl": "https://api.printful.com/products/911"
         }
       ],
@@ -1176,7 +1177,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-08T14:24:13.844Z",
+          "priceReadAt": "2026-12-09T10:24:13.268Z",
           "sourceUrl": "https://api.printful.com/products/1428"
         },
         {
@@ -1190,7 +1191,7 @@
             "min": 4,
             "max": 10
           },
-          "priceReadAt": "2026-12-07T23:24:04.323Z",
+          "priceReadAt": "2026-12-09T14:24:04.537Z",
           "sourceUrl": "https://printify.com/app/products/734/generic-brand/christmas-stocking"
         }
       ],
@@ -1227,7 +1228,7 @@
             "min": 4,
             "max": 10
           },
-          "priceReadAt": "2026-12-07T23:24:04.323Z",
+          "priceReadAt": "2026-12-09T14:24:04.537Z",
           "sourceUrl": "https://printify.com/app/products/381/generic-brand/christmas-tree-skirts"
         },
         {
@@ -1241,7 +1242,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-07T20:24:13.881Z",
+          "priceReadAt": "2026-12-09T10:24:13.268Z",
           "sourceUrl": "https://api.printful.com/products/1427"
         }
       ],
@@ -1278,7 +1279,7 @@
             "min": 4,
             "max": 10
           },
-          "priceReadAt": "2026-12-08T00:24:03.687Z",
+          "priceReadAt": "2026-12-09T14:24:04.537Z",
           "sourceUrl": "https://printify.com/app/products/2729/generic-brand/paper-gift-bag"
         },
         {
@@ -1292,7 +1293,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-07T20:24:13.881Z",
+          "priceReadAt": "2026-12-09T11:24:04.064Z",
           "sourceUrl": "https://api.printful.com/products/1466"
         }
       ],
@@ -1329,7 +1330,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-08T11:24:14.346Z",
+          "priceReadAt": "2026-12-09T07:24:14.281Z",
           "sourceUrl": "https://api.printful.com/products/320"
         }
       ],
@@ -1366,7 +1367,7 @@
             "min": 6,
             "max": 11
           },
-          "priceReadAt": "2026-12-08T12:24:13.875Z",
+          "priceReadAt": "2026-12-09T07:24:14.281Z",
           "sourceUrl": "https://printify.com/app/products/1642/generic-brand/velveteen-plush-blankets"
         },
         {
@@ -1380,7 +1381,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-08T01:24:04.244Z",
+          "priceReadAt": "2026-12-09T16:24:04.684Z",
           "sourceUrl": "https://api.printful.com/products/395"
         }
       ],
@@ -1417,7 +1418,7 @@
             "min": 4,
             "max": 10
           },
-          "priceReadAt": "2026-12-08T11:24:14.346Z",
+          "priceReadAt": "2026-12-09T06:24:14.331Z",
           "sourceUrl": "https://printify.com/app/products/1120/generic-brand/sherpa-blanket"
         },
         {
@@ -1431,7 +1432,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-08T01:24:04.244Z",
+          "priceReadAt": "2026-12-09T16:24:04.684Z",
           "sourceUrl": "https://api.printful.com/products/711"
         }
       ],
@@ -1468,7 +1469,7 @@
             "min": 4,
             "max": 10
           },
-          "priceReadAt": "2026-12-08T12:24:13.875Z",
+          "priceReadAt": "2026-12-09T07:24:14.281Z",
           "sourceUrl": "https://printify.com/app/products/1328/generic-brand/arctic-fleece-blanket"
         },
         {
@@ -1482,7 +1483,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-08T01:24:04.244Z",
+          "priceReadAt": "2026-12-09T16:24:04.684Z",
           "sourceUrl": "https://api.printful.com/products/1426"
         }
       ],
@@ -1519,7 +1520,7 @@
             "min": 4,
             "max": 10
           },
-          "priceReadAt": "2026-12-08T12:24:13.875Z",
+          "priceReadAt": "2026-12-09T07:24:14.281Z",
           "sourceUrl": "https://printify.com/app/products/1253/generic-brand/calendar-2026"
         },
         {
@@ -1533,7 +1534,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-07T23:24:04.323Z",
+          "priceReadAt": "2026-12-09T14:24:04.537Z",
           "sourceUrl": "https://api.printful.com/products/1656"
         }
       ],
@@ -1570,7 +1571,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-07T23:24:04.323Z",
+          "priceReadAt": "2026-12-09T14:24:04.537Z",
           "sourceUrl": "https://api.printful.com/products/947"
         },
         {
@@ -1584,7 +1585,7 @@
             "min": 4,
             "max": 10
           },
-          "priceReadAt": "2026-12-08T12:24:13.875Z",
+          "priceReadAt": "2026-12-09T08:24:14.013Z",
           "sourceUrl": "https://printify.com/app/products/1170/generic-brand/desktop-calendar"
         }
       ],
@@ -1621,7 +1622,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-07T23:24:04.323Z",
+          "priceReadAt": "2026-12-09T13:24:03.571Z",
           "sourceUrl": "https://api.printful.com/products/568"
         },
         {
@@ -1635,7 +1636,7 @@
             "min": 4,
             "max": 10
           },
-          "priceReadAt": "2026-12-08T00:24:03.687Z",
+          "priceReadAt": "2026-12-09T14:24:04.537Z",
           "sourceUrl": "https://printify.com/app/products/1094/generic-brand/greeting-cards-1-10-30-and-50pcs"
         }
       ],
@@ -1672,7 +1673,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-08T03:24:04.343Z",
+          "priceReadAt": "2026-12-09T17:24:03.863Z",
           "sourceUrl": "https://api.printful.com/products/172"
         },
         {
@@ -1683,7 +1684,7 @@
           "deliveredUsd": 46.34,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-08T13:24:13.523Z",
+          "priceReadAt": "2026-12-09T17:24:03.863Z",
           "sourceUrl": "https://www.gelato.com/custom/wall-art/wooden-framed-posters/premium-matte-paper-wooden-framed-poster"
         },
         {
@@ -1697,7 +1698,7 @@
             "min": 4,
             "max": 10
           },
-          "priceReadAt": "2026-12-08T11:24:14.346Z",
+          "priceReadAt": "2026-12-09T11:24:04.064Z",
           "sourceUrl": "https://printify.com/app/products/540/generic-brand/framed-vertical-poster"
         }
       ],
@@ -1761,6 +1762,1223 @@
       "claim": "cheapest",
       "cheapest": {
         "supplier": "Printful",
+        "deliveredUsd": 18.04
+      },
+      "suppliers": [
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 12.95,
+          "shippingUsd": 5.09,
+          "deliveredUsd": 18.04,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T20:24:04.040Z",
+          "sourceUrl": "https://api.printful.com/products/474"
+        },
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 14.65,
+          "shippingUsd": 12.99,
+          "deliveredUsd": 27.64,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T11:24:04.064Z",
+          "sourceUrl": "https://printify.com/app/products/5634/generic-brand/spiral-notebook-dotted"
+        }
+      ],
+      "medianDeliveredUsd": 22.84,
+      "spreadUsd": 9.6,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 30.57,
+      "markets": [],
+      "productUrl": "https://bestprintondemand.co/products/spiral-notebook"
+    }
+  ],
+  "blanks": [
+    {
+      "model": "Bella+Canvas 3001",
+      "slug": "bella-canvas-3001",
+      "blankPath": "/blanks/bella-canvas-3001",
+      "productType": "Unisex Staple T-Shirt",
+      "productKey": "unisex-tee",
+      "productPath": "/products/unisex-tee",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Gelato",
+        "deliveredUsd": 16.08
+      },
+      "suppliers": [
+        {
+          "supplier": "Gelato",
+          "supplierSlug": "gelato",
+          "baseUsd": 10.69,
+          "shippingUsd": 5.39,
+          "deliveredUsd": 16.08,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-12-09T16:24:04.684Z",
+          "sourceUrl": "https://www.gelato.com/custom/bestsellers/premium-unisex-crewneck-tshirt-bella-canvas-3001"
+        },
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 11.29,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 16.64,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T15:24:03.564Z",
+          "sourceUrl": "https://printify.com/app/products/12/bellacanvas/unisex-jersey-short-sleeve-tee"
+        },
+        {
+          "supplier": "Fourthwall",
+          "supplierSlug": "fourthwall",
+          "baseUsd": 11.75,
+          "shippingUsd": 5.48,
+          "deliveredUsd": 17.23,
+          "shippingEstimated": true,
+          "daysToDoor": null,
+          "priceReadAt": "2026-09",
+          "sourceUrl": "https://fourthwall.com/products/bella-canvas-unisex-supersoft-t-shirt-dtg"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 11.92,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 17.27,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T02:24:06.861Z",
+          "sourceUrl": "https://api.printful.com/products/71"
+        },
+        {
+          "supplier": "Print Aura",
+          "supplierSlug": "print-aura",
+          "baseUsd": 13,
+          "shippingUsd": 5.48,
+          "deliveredUsd": 18.48,
+          "shippingEstimated": true,
+          "daysToDoor": null,
+          "priceReadAt": "2026-09",
+          "sourceUrl": "https://app.printaura.com/products/77"
+        },
+        {
+          "supplier": "Apliiq",
+          "supplierSlug": "apliiq",
+          "baseUsd": 15.59,
+          "shippingUsd": 5.96,
+          "deliveredUsd": 21.55,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-09",
+          "sourceUrl": "https://www.apliiq.com/brand/bella-canvas"
+        },
+        {
+          "supplier": "Two Fifteen",
+          "supplierSlug": "two-fifteen",
+          "baseUsd": 10.23,
+          "shippingUsd": 12.32,
+          "deliveredUsd": 22.55,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-09",
+          "sourceUrl": "https://www.twofifteen.co.uk/bella-canvas-3001-unisex-jersey-short-sleeve-tee"
+        },
+        {
+          "supplier": "Inkthreadable",
+          "supplierSlug": "inkthreadable",
+          "baseUsd": 10.23,
+          "shippingUsd": 13.76,
+          "deliveredUsd": 23.99,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-09",
+          "sourceUrl": "https://www.inkthreadable.co.uk/canvas-unisex-crew-neck-t-shirt"
+        }
+      ],
+      "medianDeliveredUsd": 17.88,
+      "spreadUsd": 7.91,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 27.33,
+      "blankUrl": "https://bestprintondemand.co/blanks/bella-canvas-3001",
+      "productUrl": "https://bestprintondemand.co/products/unisex-tee"
+    },
+    {
+      "model": "Gildan 18500",
+      "slug": "gildan-18500",
+      "blankPath": "/blanks/gildan-18500",
+      "productType": "Unisex Pullover Hoodie",
+      "productKey": "pullover-hoodie",
+      "productPath": "/products/pullover-hoodie",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printify",
+        "deliveredUsd": 29.05
+      },
+      "suppliers": [
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 19.86,
+          "shippingUsd": 9.19,
+          "deliveredUsd": 29.05,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T16:24:04.684Z",
+          "sourceUrl": "https://printify.com/app/products/77/gildan/unisex-heavy-blend-hooded-sweatshirt"
+        },
+        {
+          "supplier": "Gelato",
+          "supplierSlug": "gelato",
+          "baseUsd": 21.59,
+          "shippingUsd": 7.79,
+          "deliveredUsd": 29.38,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-12-09T16:24:04.684Z",
+          "sourceUrl": "https://www.gelato.com/custom/mens-clothing/hoodies/classic-unisex-pullover-hoodie-gildan-18500"
+        },
+        {
+          "supplier": "Fourthwall",
+          "supplierSlug": "fourthwall",
+          "baseUsd": 22.2,
+          "shippingUsd": 8.79,
+          "deliveredUsd": 30.99,
+          "shippingEstimated": true,
+          "daysToDoor": null,
+          "priceReadAt": "2026-09",
+          "sourceUrl": "https://fourthwall.com/products/gildan-classic-hoodie-dtg"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 22.63,
+          "shippingUsd": 9.19,
+          "deliveredUsd": 31.82,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T20:24:04.040Z",
+          "sourceUrl": "https://api.printful.com/products/146"
+        },
+        {
+          "supplier": "Apliiq",
+          "supplierSlug": "apliiq",
+          "baseUsd": 23.99,
+          "shippingUsd": 11.8,
+          "deliveredUsd": 35.79,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-09",
+          "sourceUrl": "https://www.apliiq.com/brand/gildan"
+        }
+      ],
+      "medianDeliveredUsd": 30.99,
+      "spreadUsd": 6.74,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 48.77,
+      "blankUrl": "https://bestprintondemand.co/blanks/gildan-18500",
+      "productUrl": "https://bestprintondemand.co/products/pullover-hoodie"
+    },
+    {
+      "model": "Bella+Canvas 3719",
+      "slug": "bella-canvas-3719",
+      "blankPath": "/blanks/bella-canvas-3719",
+      "productType": "Unisex Sponge Fleece Hoodie",
+      "productKey": "sponge-fleece-hoodie",
+      "productPath": "/products/sponge-fleece-hoodie",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printful",
+        "deliveredUsd": 40.87
+      },
+      "suppliers": [
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 31.68,
+          "shippingUsd": 9.19,
+          "deliveredUsd": 40.87,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T03:24:13.849Z",
+          "sourceUrl": "https://api.printful.com/products/294"
+        },
+        {
+          "supplier": "Gelato",
+          "supplierSlug": "gelato",
+          "baseUsd": 36.02,
+          "shippingUsd": 7.79,
+          "deliveredUsd": 43.81,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-12-09T17:24:03.863Z",
+          "sourceUrl": "https://www.gelato.com/custom/mens-clothing/hoodies/unisex-pullover-hoodie---bella-canvas-3719"
+        },
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 37.55,
+          "shippingUsd": 9.19,
+          "deliveredUsd": 46.74,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T18:24:04.826Z",
+          "sourceUrl": "https://printify.com/app/products/175/bellacanvas/unisex-sponge-fleece-pullover-hoodie"
+        }
+      ],
+      "medianDeliveredUsd": 43.81,
+      "spreadUsd": 5.87,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 68.3,
+      "blankUrl": "https://bestprintondemand.co/blanks/bella-canvas-3719",
+      "productUrl": "https://bestprintondemand.co/products/sponge-fleece-hoodie"
+    },
+    {
+      "model": "Bella+Canvas 6400",
+      "slug": "bella-canvas-6400",
+      "blankPath": "/blanks/bella-canvas-6400",
+      "productType": "Women's Relaxed Tee",
+      "productKey": "womens-tee",
+      "productPath": "/products/womens-tee",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printify",
+        "deliveredUsd": 17.75
+      },
+      "suppliers": [
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 12.4,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 17.75,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T15:24:03.564Z",
+          "sourceUrl": "https://printify.com/app/products/472/bellacanvas/womens-cotton-tee"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 13.96,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 19.31,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T03:24:13.849Z",
+          "sourceUrl": "https://api.printful.com/products/360"
+        },
+        {
+          "supplier": "Gelato",
+          "supplierSlug": "gelato",
+          "baseUsd": 14.67,
+          "shippingUsd": 5.39,
+          "deliveredUsd": 20.06,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-12-09T15:24:03.564Z",
+          "sourceUrl": "https://www.gelato.com/custom/womens-clothing/t-shirts/womens-relaxed-t-shirt---bella-canvas-6400"
+        }
+      ],
+      "medianDeliveredUsd": 19.31,
+      "spreadUsd": 2.31,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 30.09,
+      "blankUrl": "https://bestprintondemand.co/blanks/bella-canvas-6400",
+      "productUrl": "https://bestprintondemand.co/products/womens-tee"
+    },
+    {
+      "model": "Bella+Canvas 7502",
+      "slug": "bella-canvas-7502",
+      "blankPath": "/blanks/bella-canvas-7502",
+      "productType": "Women's Cropped Hoodie",
+      "productKey": "womens-cropped-hoodie",
+      "productPath": "/products/womens-cropped-hoodie",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printify",
+        "deliveredUsd": 42.35
+      },
+      "suppliers": [
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 33.16,
+          "shippingUsd": 9.19,
+          "deliveredUsd": 42.35,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T18:24:04.826Z",
+          "sourceUrl": "https://printify.com/app/products/1915/bellacanvas/womens-cropped-hoodie"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 33.81,
+          "shippingUsd": 9.19,
+          "deliveredUsd": 43,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T03:24:13.849Z",
+          "sourceUrl": "https://api.printful.com/products/317"
+        },
+        {
+          "supplier": "Gelato",
+          "supplierSlug": "gelato",
+          "baseUsd": 36.79,
+          "shippingUsd": 7.79,
+          "deliveredUsd": 44.58,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-12-09T15:24:03.564Z",
+          "sourceUrl": "https://www.gelato.com/custom/personalized-favourites/womens-cropped-hoodie---bella-canvas-7502"
+        }
+      ],
+      "medianDeliveredUsd": 43,
+      "spreadUsd": 2.23,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 70.75,
+      "blankUrl": "https://bestprintondemand.co/blanks/bella-canvas-7502",
+      "productUrl": "https://bestprintondemand.co/products/womens-cropped-hoodie"
+    },
+    {
+      "model": "Comfort Colors 1717",
+      "slug": "comfort-colors-1717",
+      "blankPath": "/blanks/comfort-colors-1717",
+      "productType": "Heavyweight Garment-Dyed Tee",
+      "productKey": "heavyweight-tee",
+      "productPath": "/products/heavyweight-tee",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printify",
+        "deliveredUsd": 18
+      },
+      "suppliers": [
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 12.65,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 18,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T15:24:03.564Z",
+          "sourceUrl": "https://printify.com/app/products/706/comfort-colors/unisex-garment-dyed-t-shirt"
+        },
+        {
+          "supplier": "Gelato",
+          "supplierSlug": "gelato",
+          "baseUsd": 15.39,
+          "shippingUsd": 5.39,
+          "deliveredUsd": 20.78,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-12-09T18:24:04.826Z",
+          "sourceUrl": "https://www.gelato.com/custom/mens-clothing/t-shirts/heavyweight-crewneck-t-shirt-comfort-colors-c1717"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 15.6,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 20.95,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T18:24:04.826Z",
+          "sourceUrl": "https://api.printful.com/products/586"
+        }
+      ],
+      "medianDeliveredUsd": 20.78,
+      "spreadUsd": 2.95,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 30.5,
+      "blankUrl": "https://bestprintondemand.co/blanks/comfort-colors-1717",
+      "productUrl": "https://bestprintondemand.co/products/heavyweight-tee"
+    },
+    {
+      "model": "Comfort Colors 3023CL",
+      "slug": "comfort-colors-3023cl",
+      "blankPath": "/blanks/comfort-colors-3023cl",
+      "productType": "Women's Boxy Tee",
+      "productKey": "womens-boxy-tee",
+      "productPath": "/products/womens-boxy-tee",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printful",
+        "deliveredUsd": 20.6
+      },
+      "suppliers": [
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 15.25,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 20.6,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T04:24:14.215Z",
+          "sourceUrl": "https://api.printful.com/products/862"
+        },
+        {
+          "supplier": "Gelato",
+          "supplierSlug": "gelato",
+          "baseUsd": 16.97,
+          "shippingUsd": 5.39,
+          "deliveredUsd": 22.36,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-12-09T17:24:03.863Z",
+          "sourceUrl": "https://www.gelato.com/custom/womens-clothing/t-shirts/womens-heavyweight-cropped-t-shirt-comfort-colors-3023cl-url"
+        },
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 18.73,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 24.08,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T19:24:04.183Z",
+          "sourceUrl": "https://printify.com/app/products/1393/comfort-colors/womens-boxy-tee"
+        }
+      ],
+      "medianDeliveredUsd": 22.36,
+      "spreadUsd": 3.48,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 34.8,
+      "blankUrl": "https://bestprintondemand.co/blanks/comfort-colors-3023cl",
+      "productUrl": "https://bestprintondemand.co/products/womens-boxy-tee"
+    },
+    {
+      "model": "Gildan 18000",
+      "slug": "gildan-18000",
+      "blankPath": "/blanks/gildan-18000",
+      "productType": "Unisex Crewneck Sweatshirt",
+      "productKey": "crewneck-sweatshirt",
+      "productPath": "/products/crewneck-sweatshirt",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Gelato",
+        "deliveredUsd": 24.26
+      },
+      "suppliers": [
+        {
+          "supplier": "Gelato",
+          "supplierSlug": "gelato",
+          "baseUsd": 16.47,
+          "shippingUsd": 7.79,
+          "deliveredUsd": 24.26,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-12-09T19:24:04.183Z",
+          "sourceUrl": "https://www.gelato.com/custom/mens-clothing/sweatshirts/unisex-crewneck-sweatshirt-gildan-18000"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 16.75,
+          "shippingUsd": 9.19,
+          "deliveredUsd": 25.94,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T16:24:04.684Z",
+          "sourceUrl": "https://api.printful.com/products/145"
+        },
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 17.87,
+          "shippingUsd": 9.19,
+          "deliveredUsd": 27.06,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T16:24:04.684Z",
+          "sourceUrl": "https://printify.com/app/products/49/gildan/unisex-heavy-blend-crewneck-sweatshirt"
+        }
+      ],
+      "medianDeliveredUsd": 25.94,
+      "spreadUsd": 2.8,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 40.85,
+      "blankUrl": "https://bestprintondemand.co/blanks/gildan-18000",
+      "productUrl": "https://bestprintondemand.co/products/crewneck-sweatshirt"
+    },
+    {
+      "model": "Gildan 5000",
+      "slug": "gildan-5000",
+      "blankPath": "/blanks/gildan-5000",
+      "productType": "Gildan Classic Tee",
+      "productKey": "gildan-classic-tee",
+      "productPath": "/products/gildan-classic-tee",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printify",
+        "deliveredUsd": 13.9
+      },
+      "suppliers": [
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 8.55,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 13.9,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T17:24:03.863Z",
+          "sourceUrl": "https://printify.com/app/products/6/gildan/unisex-heavy-cotton-tee"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 9.44,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 14.79,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T18:24:04.826Z",
+          "sourceUrl": "https://api.printful.com/products/438"
+        },
+        {
+          "supplier": "Gelato",
+          "supplierSlug": "gelato",
+          "baseUsd": 9.59,
+          "shippingUsd": 5.39,
+          "deliveredUsd": 14.98,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-12-09T15:24:03.564Z",
+          "sourceUrl": "https://www.gelato.com/custom/mens-clothing/t-shirts/heavyweight-unisex-crewneck-tshirt-gildan-5000"
+        }
+      ],
+      "medianDeliveredUsd": 14.79,
+      "spreadUsd": 1.08,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 23.72,
+      "blankUrl": "https://bestprintondemand.co/blanks/gildan-5000",
+      "productUrl": "https://bestprintondemand.co/products/gildan-classic-tee"
+    },
+    {
+      "model": "Gildan 64000",
+      "slug": "gildan-64000",
+      "blankPath": "/blanks/gildan-64000",
+      "productType": "Softstyle Tee",
+      "productKey": "softstyle-tee",
+      "productPath": "/products/softstyle-tee",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printful",
+        "deliveredUsd": 14.98
+      },
+      "suppliers": [
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 9.63,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 14.98,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T20:24:04.040Z",
+          "sourceUrl": "https://api.printful.com/products/12"
+        },
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 9.31,
+          "shippingUsd": 5.79,
+          "deliveredUsd": 15.1,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-12-09T17:24:03.863Z",
+          "sourceUrl": "https://printify.com/app/products/145/gildan/unisex-softstyle-t-shirt"
+        },
+        {
+          "supplier": "Gelato",
+          "supplierSlug": "gelato",
+          "baseUsd": 10.09,
+          "shippingUsd": 5.39,
+          "deliveredUsd": 15.48,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-12-09T15:24:03.564Z",
+          "sourceUrl": "https://www.gelato.com/custom/mens-clothing/t-shirts/classic-unisex-crewneck-t-shirt-gildan-64000"
+        }
+      ],
+      "medianDeliveredUsd": 15.1,
+      "spreadUsd": 0.5,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 25.51,
+      "blankUrl": "https://bestprintondemand.co/blanks/gildan-64000",
+      "productUrl": "https://bestprintondemand.co/products/softstyle-tee"
+    },
+    {
+      "model": "Gildan 64000L",
+      "slug": "gildan-64000l",
+      "blankPath": "/blanks/gildan-64000l",
+      "productType": "Gildan 64000L Women's Softstyle T-Shirt",
+      "productKey": "gildan-64000l",
+      "productPath": "/products/gildan-64000l",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printful",
+        "deliveredUsd": 14.79
+      },
+      "suppliers": [
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 9.44,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 14.79,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T17:24:03.863Z",
+          "sourceUrl": "https://api.printful.com/products/849"
+        },
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 10.81,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 16.16,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T17:24:03.863Z",
+          "sourceUrl": "https://printify.com/app/products/88/gildan/womens-softstyle-tee"
+        },
+        {
+          "supplier": "Gelato",
+          "supplierSlug": "gelato",
+          "baseUsd": 10.79,
+          "shippingUsd": 5.39,
+          "deliveredUsd": 16.18,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-12-09T18:24:04.826Z",
+          "sourceUrl": "https://www.gelato.com/custom/womens-clothing/t-shirts/womens-crewneck-t-shirt-gildan-64000l"
+        }
+      ],
+      "medianDeliveredUsd": 16.16,
+      "spreadUsd": 1.39,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 25.2,
+      "blankUrl": "https://bestprintondemand.co/blanks/gildan-64000l",
+      "productUrl": "https://bestprintondemand.co/products/gildan-64000l"
+    },
+    {
+      "model": "Independent Trading SS4500",
+      "slug": "independent-trading-ss4500",
+      "blankPath": "/blanks/independent-trading-ss4500",
+      "productType": "Independent Trading Co. SS4500 Unisex Midweight Hoodie",
+      "productKey": "independent-ss4500",
+      "productPath": "/products/independent-ss4500",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printify",
+        "deliveredUsd": 32.47
+      },
+      "suppliers": [
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 23.28,
+          "shippingUsd": 9.19,
+          "deliveredUsd": 32.47,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T17:24:03.863Z",
+          "sourceUrl": "https://printify.com/app/products/696/independent-trading-company/unisex-hooded-sweatshirt"
+        },
+        {
+          "supplier": "Gelato",
+          "supplierSlug": "gelato",
+          "baseUsd": 29.3,
+          "shippingUsd": 7.79,
+          "deliveredUsd": 37.09,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-12-09T18:24:04.826Z",
+          "sourceUrl": "https://www.gelato.com/custom/mens-clothing/hoodies/hooded-sweatshirt-independent-ss4500"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 32.2,
+          "shippingUsd": 9.19,
+          "deliveredUsd": 41.39,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T18:24:04.826Z",
+          "sourceUrl": "https://api.printful.com/products/602"
+        }
+      ],
+      "medianDeliveredUsd": 37.09,
+      "spreadUsd": 8.92,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 54.42,
+      "blankUrl": "https://bestprintondemand.co/blanks/independent-trading-ss4500",
+      "productUrl": "https://bestprintondemand.co/products/independent-ss4500"
+    },
+    {
+      "model": "Next Level 3600",
+      "slug": "next-level-3600",
+      "blankPath": "/blanks/next-level-3600",
+      "productType": "Next Level Tee",
+      "productKey": "next-level-tee",
+      "productPath": "/products/next-level-tee",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printify",
+        "deliveredUsd": 16.66
+      },
+      "suppliers": [
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 11.31,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 16.66,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T15:24:03.564Z",
+          "sourceUrl": "https://printify.com/app/products/5/next-level/unisex-cotton-crew-tee"
+        },
+        {
+          "supplier": "Gelato",
+          "supplierSlug": "gelato",
+          "baseUsd": 15.36,
+          "shippingUsd": 5.39,
+          "deliveredUsd": 20.75,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-12-09T17:24:03.863Z",
+          "sourceUrl": "https://www.gelato.com/custom/mens-clothing/t-shirts/mens-fitted-t-shirt---next-level-3600"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 16.91,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 22.26,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T19:24:04.183Z",
+          "sourceUrl": "https://api.printful.com/products/108"
+        }
+      ],
+      "medianDeliveredUsd": 20.75,
+      "spreadUsd": 5.6,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 28.29,
+      "blankUrl": "https://bestprintondemand.co/blanks/next-level-3600",
+      "productUrl": "https://bestprintondemand.co/products/next-level-tee"
+    },
+    {
+      "model": "Next Level 3604",
+      "slug": "next-level-3604",
+      "blankPath": "/blanks/next-level-3604",
+      "productType": "Cotton Ringer Tee",
+      "productKey": "ringer-tee",
+      "productPath": "/products/ringer-tee",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printful",
+        "deliveredUsd": 20.14
+      },
+      "suppliers": [
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 14.79,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 20.14,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T05:24:14.040Z",
+          "sourceUrl": "https://api.printful.com/products/959"
+        },
+        {
+          "supplier": "Gelato",
+          "supplierSlug": "gelato",
+          "baseUsd": 15.32,
+          "shippingUsd": 5.39,
+          "deliveredUsd": 20.71,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-12-09T17:24:03.863Z",
+          "sourceUrl": "https://www.gelato.com/custom/mens-clothing/t-shirts/unisex-ringer-t-shirt-next-level-3604"
+        },
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 17.59,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 22.94,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T19:24:04.183Z",
+          "sourceUrl": "https://printify.com/app/products/1321/next-level/unisex-cotton-ringer-t-shirt"
+        }
+      ],
+      "medianDeliveredUsd": 20.71,
+      "spreadUsd": 2.8,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 34.04,
+      "blankUrl": "https://bestprintondemand.co/blanks/next-level-3604",
+      "productUrl": "https://bestprintondemand.co/products/ringer-tee"
+    },
+    {
+      "model": "Next Level 6210",
+      "slug": "next-level-6210",
+      "blankPath": "/blanks/next-level-6210",
+      "productType": "Next Level 6210 Unisex Fitted CVC T-Shirt",
+      "productKey": "next-level-6210",
+      "productPath": "/products/next-level-6210",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printful",
+        "deliveredUsd": 16.83
+      },
+      "suppliers": [
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 11.48,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 16.83,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T19:24:04.183Z",
+          "sourceUrl": "https://api.printful.com/products/665"
+        },
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 12.74,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 18.09,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T17:24:03.863Z",
+          "sourceUrl": "https://printify.com/app/products/1317/next-level/unisex-cvc-jersey-t-shirt"
+        },
+        {
+          "supplier": "Gelato",
+          "supplierSlug": "gelato",
+          "baseUsd": 15.09,
+          "shippingUsd": 5.39,
+          "deliveredUsd": 20.48,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-12-09T17:24:03.863Z",
+          "sourceUrl": "https://www.gelato.com/custom/mens-clothing/t-shirts/unisex-crewneck-next-level-n6210"
+        }
+      ],
+      "medianDeliveredUsd": 18.09,
+      "spreadUsd": 3.65,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 28.57,
+      "blankUrl": "https://bestprintondemand.co/blanks/next-level-6210",
+      "productUrl": "https://bestprintondemand.co/products/next-level-6210"
+    },
+    {
+      "model": "Next Level 6733",
+      "slug": "next-level-6733",
+      "blankPath": "/blanks/next-level-6733",
+      "productType": "Women's Tri-Blend Racerback Tank",
+      "productKey": "womens-racerback-tank",
+      "productPath": "/products/womens-racerback-tank",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printify",
+        "deliveredUsd": 21.46
+      },
+      "suppliers": [
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 16.11,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 21.46,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 6,
+            "max": 11
+          },
+          "priceReadAt": "2026-12-09T19:24:04.183Z",
+          "sourceUrl": "https://printify.com/app/products/141/next-level/womens-tri-blend-racerback-tank"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 16.91,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 22.26,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T05:24:14.040Z",
+          "sourceUrl": "https://api.printful.com/products/163"
+        },
+        {
+          "supplier": "Gelato",
+          "supplierSlug": "gelato",
+          "baseUsd": 18.39,
+          "shippingUsd": 5.39,
+          "deliveredUsd": 23.78,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-12-09T20:24:04.040Z",
+          "sourceUrl": "https://www.gelato.com/custom/womens-clothing/tank-tops/womens-racerback-tank-top---next-level-6733"
+        }
+      ],
+      "medianDeliveredUsd": 22.26,
+      "spreadUsd": 2.32,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 36.22,
+      "blankUrl": "https://bestprintondemand.co/blanks/next-level-6733",
+      "productUrl": "https://bestprintondemand.co/products/womens-racerback-tank"
+    },
+    {
+      "model": "Sport-Tek ST357",
+      "slug": "sport-tek-st357",
+      "blankPath": "/blanks/sport-tek-st357",
+      "productType": "Sport-Tek ST357 Unisex Quarter-Zip Pullover",
+      "productKey": "sport-tek-st357",
+      "productPath": "/products/sport-tek-st357",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printify",
+        "deliveredUsd": 29.82
+      },
+      "suppliers": [
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 24.47,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 29.82,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T12:24:04.129Z",
+          "sourceUrl": "https://printify.com/app/products/1106/sport-tek/unisex-quarter-zip-pullover"
+        },
+        {
+          "supplier": "Gelato",
+          "supplierSlug": "gelato",
+          "baseUsd": 22.11,
+          "shippingUsd": 7.79,
+          "deliveredUsd": 29.9,
+          "shippingEstimated": false,
+          "daysToDoor": null,
+          "priceReadAt": "2026-12-09T17:24:03.863Z",
+          "sourceUrl": "https://www.gelato.com/custom/new-arrivals/unisex-quarter-zip-pullover-sport-tek-st357-url"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 23.74,
+          "shippingUsd": 9.19,
+          "deliveredUsd": 32.93,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T20:24:04.040Z",
+          "sourceUrl": "https://api.printful.com/products/903"
+        }
+      ],
+      "medianDeliveredUsd": 29.9,
+      "spreadUsd": 3.11,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 50.04,
+      "blankUrl": "https://bestprintondemand.co/blanks/sport-tek-st357",
+      "productUrl": "https://bestprintondemand.co/products/sport-tek-st357"
+    },
+    {
+      "model": "Bella+Canvas 3001B",
+      "slug": "bella-canvas-3001b",
+      "blankPath": "/blanks/bella-canvas-3001b",
+      "productType": "Infant Jersey Tee",
+      "productKey": "infant-tee",
+      "productPath": "/products/infant-tee",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printful",
         "deliveredUsd": 17.52
       },
       "suppliers": [
@@ -1775,34 +2993,829 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-08T06:24:03.756Z",
-          "sourceUrl": "https://api.printful.com/products/474"
+          "priceReadAt": "2026-12-09T07:24:14.281Z",
+          "sourceUrl": "https://api.printful.com/products/305"
         },
         {
           "supplier": "Printify",
           "supplierSlug": "printify",
-          "baseUsd": 14.65,
-          "shippingUsd": 12.99,
-          "deliveredUsd": 27.64,
+          "baseUsd": 13.3,
+          "shippingUsd": 6.09,
+          "deliveredUsd": 19.39,
           "shippingEstimated": false,
           "daysToDoor": {
-            "min": 4,
+            "min": 5,
             "max": 10
           },
-          "priceReadAt": "2026-12-07T21:24:08.597Z",
-          "sourceUrl": "https://printify.com/app/products/5634/generic-brand/spiral-notebook-dotted"
+          "priceReadAt": "2026-12-09T20:24:04.040Z",
+          "sourceUrl": "https://printify.com/app/products/1058/bellacanvas/baby-short-sleeve-t-shirt"
         }
       ],
-      "medianDeliveredUsd": 22.58,
-      "spreadUsd": 10.12,
+      "medianDeliveredUsd": 18.45,
+      "spreadUsd": 1.87,
       "fastestDaysToDoor": {
         "supplier": "Printful",
         "min": 5,
         "max": 9
       },
       "etsyPriceFor30PctUsd": 29.71,
-      "markets": [],
-      "productUrl": "https://bestprintondemand.co/products/spiral-notebook"
+      "blankUrl": "https://bestprintondemand.co/blanks/bella-canvas-3001b",
+      "productUrl": "https://bestprintondemand.co/products/infant-tee"
+    },
+    {
+      "model": "Bella+Canvas 3001Y",
+      "slug": "bella-canvas-3001y",
+      "blankPath": "/blanks/bella-canvas-3001y",
+      "productType": "Youth T-Shirt",
+      "productKey": "youth-tee",
+      "productPath": "/products/youth-tee",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printify",
+        "deliveredUsd": 17.01
+      },
+      "suppliers": [
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 11.66,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 17.01,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T16:24:04.684Z",
+          "sourceUrl": "https://printify.com/app/products/420/bellacanvas/youth-short-sleeve-tee"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 13.76,
+          "shippingUsd": 5.09,
+          "deliveredUsd": 18.85,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T03:24:13.849Z",
+          "sourceUrl": "https://api.printful.com/products/307"
+        }
+      ],
+      "medianDeliveredUsd": 17.93,
+      "spreadUsd": 1.84,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 28.86,
+      "blankUrl": "https://bestprintondemand.co/blanks/bella-canvas-3001y",
+      "productUrl": "https://bestprintondemand.co/products/youth-tee"
+    },
+    {
+      "model": "Bella+Canvas 3005",
+      "slug": "bella-canvas-3005",
+      "blankPath": "/blanks/bella-canvas-3005",
+      "productType": "Unisex V-Neck Tee",
+      "productKey": "v-neck-tee",
+      "productPath": "/products/v-neck-tee",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printify",
+        "deliveredUsd": 19.91
+      },
+      "suppliers": [
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 14.56,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 19.91,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T18:24:04.826Z",
+          "sourceUrl": "https://printify.com/app/products/48/bellacanvas/unisex-jersey-short-sleeve-v-neck-tee"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 16.75,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 22.1,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T03:24:13.849Z",
+          "sourceUrl": "https://api.printful.com/products/223"
+        }
+      ],
+      "medianDeliveredUsd": 21.01,
+      "spreadUsd": 2.19,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 33.66,
+      "blankUrl": "https://bestprintondemand.co/blanks/bella-canvas-3005",
+      "productUrl": "https://bestprintondemand.co/products/v-neck-tee"
+    },
+    {
+      "model": "Bella+Canvas 3413",
+      "slug": "bella-canvas-3413",
+      "blankPath": "/blanks/bella-canvas-3413",
+      "productType": "Tri-Blend Tee",
+      "productKey": "tri-blend-tee",
+      "productPath": "/products/tri-blend-tee",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printify",
+        "deliveredUsd": 22.79
+      },
+      "suppliers": [
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 17.44,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 22.79,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 6,
+            "max": 11
+          },
+          "priceReadAt": "2026-12-09T17:24:03.863Z",
+          "sourceUrl": "https://printify.com/app/products/184/bellacanvas/unisex-triblend-tee"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 18.31,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 23.66,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T02:24:06.861Z",
+          "sourceUrl": "https://api.printful.com/products/162"
+        }
+      ],
+      "medianDeliveredUsd": 23.23,
+      "spreadUsd": 0.87,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 38.42,
+      "blankUrl": "https://bestprintondemand.co/blanks/bella-canvas-3413",
+      "productUrl": "https://bestprintondemand.co/products/tri-blend-tee"
+    },
+    {
+      "model": "Bella+Canvas 3480",
+      "slug": "bella-canvas-3480",
+      "blankPath": "/blanks/bella-canvas-3480",
+      "productType": "Unisex Tank Top",
+      "productKey": "tank-top",
+      "productPath": "/products/tank-top",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printify",
+        "deliveredUsd": 18.71
+      },
+      "suppliers": [
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 13.36,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 18.71,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T16:24:04.684Z",
+          "sourceUrl": "https://printify.com/app/products/39/bellacanvas/unisex-jersey-tank"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 14.51,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 19.86,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T20:24:04.040Z",
+          "sourceUrl": "https://api.printful.com/products/248"
+        }
+      ],
+      "medianDeliveredUsd": 19.29,
+      "spreadUsd": 1.15,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 31.67,
+      "blankUrl": "https://bestprintondemand.co/blanks/bella-canvas-3480",
+      "productUrl": "https://bestprintondemand.co/products/tank-top"
+    },
+    {
+      "model": "Bella+Canvas 3483",
+      "slug": "bella-canvas-3483",
+      "blankPath": "/blanks/bella-canvas-3483",
+      "productType": "Unisex Muscle Tank",
+      "productKey": "muscle-tank",
+      "productPath": "/products/muscle-tank",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printify",
+        "deliveredUsd": 20.82
+      },
+      "suppliers": [
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 15.47,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 20.82,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T18:24:04.826Z",
+          "sourceUrl": "https://printify.com/app/products/2039/bellacanvas/unisex-jersey-muscle-tank"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 16.6,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 21.95,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T03:24:13.849Z",
+          "sourceUrl": "https://api.printful.com/products/365"
+        }
+      ],
+      "medianDeliveredUsd": 21.39,
+      "spreadUsd": 1.13,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 35.16,
+      "blankUrl": "https://bestprintondemand.co/blanks/bella-canvas-3483",
+      "productUrl": "https://bestprintondemand.co/products/muscle-tank"
+    },
+    {
+      "model": "Bella+Canvas 3501",
+      "slug": "bella-canvas-3501",
+      "blankPath": "/blanks/bella-canvas-3501",
+      "productType": "Unisex Long Sleeve Tee",
+      "productKey": "long-sleeve-tee",
+      "productPath": "/products/long-sleeve-tee",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printify",
+        "deliveredUsd": 23.78
+      },
+      "suppliers": [
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 18.43,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 23.78,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T15:24:03.564Z",
+          "sourceUrl": "https://printify.com/app/products/41/bellacanvas/unisex-jersey-long-sleeve-tee"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 18.66,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 24.01,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T19:24:04.183Z",
+          "sourceUrl": "https://api.printful.com/products/356"
+        }
+      ],
+      "medianDeliveredUsd": 23.9,
+      "spreadUsd": 0.23,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 40.05,
+      "blankUrl": "https://bestprintondemand.co/blanks/bella-canvas-3501",
+      "productUrl": "https://bestprintondemand.co/products/long-sleeve-tee"
+    },
+    {
+      "model": "Bella+Canvas 3512",
+      "slug": "bella-canvas-3512",
+      "blankPath": "/blanks/bella-canvas-3512",
+      "productType": "Unisex Jersey Hooded Long Sleeve",
+      "productKey": "long-sleeve-hoodie",
+      "productPath": "/products/long-sleeve-hoodie",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printful",
+        "deliveredUsd": 26.41
+      },
+      "suppliers": [
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 21.06,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 26.41,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T04:24:14.215Z",
+          "sourceUrl": "https://api.printful.com/products/688"
+        },
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 21.07,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 26.42,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T18:24:04.826Z",
+          "sourceUrl": "https://printify.com/app/products/1926/bellacanvas/unisex-hooded-long-sleeve-tee"
+        }
+      ],
+      "medianDeliveredUsd": 26.42,
+      "spreadUsd": 0.01,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 44.4,
+      "blankUrl": "https://bestprintondemand.co/blanks/bella-canvas-3512",
+      "productUrl": "https://bestprintondemand.co/products/long-sleeve-hoodie"
+    },
+    {
+      "model": "Bella+Canvas 4737",
+      "slug": "bella-canvas-4737",
+      "blankPath": "/blanks/bella-canvas-4737",
+      "productType": "Unisex Heavyweight Sweatpant",
+      "productKey": "heavyweight-sweatpant",
+      "productPath": "/products/heavyweight-sweatpant",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printful",
+        "deliveredUsd": 46.42
+      },
+      "suppliers": [
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 37.23,
+          "shippingUsd": 9.19,
+          "deliveredUsd": 46.42,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T04:24:14.215Z",
+          "sourceUrl": "https://api.printful.com/products/895"
+        },
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 42.88,
+          "shippingUsd": 9.19,
+          "deliveredUsd": 52.07,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T19:24:04.183Z",
+          "sourceUrl": "https://printify.com/app/products/2771/bellacanvas/unisex-heavyweight-sweatpants"
+        }
+      ],
+      "medianDeliveredUsd": 49.25,
+      "spreadUsd": 5.65,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 77.48,
+      "blankUrl": "https://bestprintondemand.co/blanks/bella-canvas-4737",
+      "productUrl": "https://bestprintondemand.co/products/heavyweight-sweatpant"
+    },
+    {
+      "model": "Big Accessories BX003",
+      "slug": "big-accessories-bx003",
+      "blankPath": "/blanks/big-accessories-bx003",
+      "productType": "Bucket Hat",
+      "productKey": "bucket-hat",
+      "productPath": "/products/bucket-hat",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printful",
+        "deliveredUsd": 21.71
+      },
+      "suppliers": [
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 16.62,
+          "shippingUsd": 5.09,
+          "deliveredUsd": 21.71,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 7,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T11:24:04.064Z",
+          "sourceUrl": "https://api.printful.com/products/379"
+        },
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 18.82,
+          "shippingUsd": 5.49,
+          "deliveredUsd": 24.31,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T03:24:13.849Z",
+          "sourceUrl": "https://printify.com/app/products/1910/big-accessories/bucket-hat-embroidery"
+        }
+      ],
+      "medianDeliveredUsd": 23.01,
+      "spreadUsd": 2.6,
+      "fastestDaysToDoor": {
+        "supplier": "Printify",
+        "min": 4,
+        "max": 10
+      },
+      "etsyPriceFor30PctUsd": 36.63,
+      "blankUrl": "https://bestprintondemand.co/blanks/big-accessories-bx003",
+      "productUrl": "https://bestprintondemand.co/products/bucket-hat"
+    },
+    {
+      "model": "Comfort Colors 1469",
+      "slug": "comfort-colors-1469",
+      "blankPath": "/blanks/comfort-colors-1469",
+      "productType": "Lightweight Cotton Sweatpants",
+      "productKey": "cotton-sweatpants",
+      "productPath": "/products/cotton-sweatpants",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printful",
+        "deliveredUsd": 39.74
+      },
+      "suppliers": [
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 30.55,
+          "shippingUsd": 9.19,
+          "deliveredUsd": 39.74,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T04:24:14.215Z",
+          "sourceUrl": "https://api.printful.com/products/898"
+        },
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 39.67,
+          "shippingUsd": 10.79,
+          "deliveredUsd": 50.46,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 8,
+            "max": 13
+          },
+          "priceReadAt": "2026-12-09T19:24:04.183Z",
+          "sourceUrl": "https://printify.com/app/products/1588/comfort-colors/unisex-garment-dyed-fleece-sweatpants"
+        }
+      ],
+      "medianDeliveredUsd": 45.1,
+      "spreadUsd": 10.72,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 66.43,
+      "blankUrl": "https://bestprintondemand.co/blanks/comfort-colors-1469",
+      "productUrl": "https://bestprintondemand.co/products/cotton-sweatpants"
+    },
+    {
+      "model": "Comfort Colors 6030",
+      "slug": "comfort-colors-6030",
+      "blankPath": "/blanks/comfort-colors-6030",
+      "productType": "Garment-Dyed Pocket Tee",
+      "productKey": "pocket-tee",
+      "productPath": "/products/pocket-tee",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printify",
+        "deliveredUsd": 24.13
+      },
+      "suppliers": [
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 18.78,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 24.13,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T18:24:04.826Z",
+          "sourceUrl": "https://printify.com/app/products/1390/comfort-colors/unisex-garment-dyed-pocket-t-shirt"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 19.94,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 25.29,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T04:24:14.215Z",
+          "sourceUrl": "https://api.printful.com/products/593"
+        }
+      ],
+      "medianDeliveredUsd": 24.71,
+      "spreadUsd": 1.16,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 40.63,
+      "blankUrl": "https://bestprintondemand.co/blanks/comfort-colors-6030",
+      "productUrl": "https://bestprintondemand.co/products/pocket-tee"
+    },
+    {
+      "model": "Independent Trading SS4500Z",
+      "slug": "independent-trading-ss4500z",
+      "blankPath": "/blanks/independent-trading-ss4500z",
+      "productType": "Unisex Zip Hoodie",
+      "productKey": "zip-hoodie",
+      "productPath": "/products/zip-hoodie",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printify",
+        "deliveredUsd": 45.54
+      },
+      "suppliers": [
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 36.35,
+          "shippingUsd": 9.19,
+          "deliveredUsd": 45.54,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T16:24:04.684Z",
+          "sourceUrl": "https://printify.com/app/products/1925/independent-trading-company/unisex-fleece-zip-up-hoodie"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 36.36,
+          "shippingUsd": 9.19,
+          "deliveredUsd": 45.55,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T03:24:13.849Z",
+          "sourceUrl": "https://api.printful.com/products/584"
+        }
+      ],
+      "medianDeliveredUsd": 45.55,
+      "spreadUsd": 0.01,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 76.02,
+      "blankUrl": "https://bestprintondemand.co/blanks/independent-trading-ss4500z",
+      "productUrl": "https://bestprintondemand.co/products/zip-hoodie"
+    },
+    {
+      "model": "Port Authority K500",
+      "slug": "port-authority-k500",
+      "blankPath": "/blanks/port-authority-k500",
+      "productType": "Embroidered Polo Shirt",
+      "productKey": "embroidered-polo",
+      "productPath": "/products/embroidered-polo",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printful",
+        "deliveredUsd": 26.11
+      },
+      "suppliers": [
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 20.76,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 26.11,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 7,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T17:24:03.863Z",
+          "sourceUrl": "https://api.printful.com/products/340"
+        },
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 23.02,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 28.37,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T16:24:04.684Z",
+          "sourceUrl": "https://printify.com/app/products/1730/port-authority/unisex-polo-shirt-embroidery"
+        }
+      ],
+      "medianDeliveredUsd": 27.24,
+      "spreadUsd": 2.26,
+      "fastestDaysToDoor": {
+        "supplier": "Printify",
+        "min": 4,
+        "max": 10
+      },
+      "etsyPriceFor30PctUsd": 43.91,
+      "blankUrl": "https://bestprintondemand.co/blanks/port-authority-k500",
+      "productUrl": "https://bestprintondemand.co/products/embroidered-polo"
+    },
+    {
+      "model": "Rabbit Skins 4424",
+      "slug": "rabbit-skins-4424",
+      "blankPath": "/blanks/rabbit-skins-4424",
+      "productType": "Infant Bodysuit",
+      "productKey": "infant-bodysuit",
+      "productPath": "/products/infant-bodysuit",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printify",
+        "deliveredUsd": 16.12
+      },
+      "suppliers": [
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 10.77,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 16.12,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T20:24:04.040Z",
+          "sourceUrl": "https://printify.com/app/products/33/rabbit-skins/infant-fine-jersey-bodysuit"
+        },
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 11.52,
+          "shippingUsd": 5.09,
+          "deliveredUsd": 16.61,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T07:24:14.281Z",
+          "sourceUrl": "https://api.printful.com/products/843"
+        }
+      ],
+      "medianDeliveredUsd": 16.37,
+      "spreadUsd": 0.49,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 27.39,
+      "blankUrl": "https://bestprintondemand.co/blanks/rabbit-skins-4424",
+      "productUrl": "https://bestprintondemand.co/products/infant-bodysuit"
+    },
+    {
+      "model": "Stanley/Stella SATU007",
+      "slug": "stanley-stella-satu007",
+      "blankPath": "/blanks/stanley-stella-satu007",
+      "productType": "Organic Cotton Tee",
+      "productKey": "organic-tee",
+      "productPath": "/products/organic-tee",
+      "claim": "cheapest",
+      "cheapest": {
+        "supplier": "Printful",
+        "deliveredUsd": 20.6
+      },
+      "suppliers": [
+        {
+          "supplier": "Printful",
+          "supplierSlug": "printful",
+          "baseUsd": 15.25,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 20.6,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 5,
+            "max": 9
+          },
+          "priceReadAt": "2026-12-09T15:24:03.564Z",
+          "sourceUrl": "https://api.printful.com/products/824"
+        },
+        {
+          "supplier": "Printify",
+          "supplierSlug": "printify",
+          "baseUsd": 16.6,
+          "shippingUsd": 5.35,
+          "deliveredUsd": 21.95,
+          "shippingEstimated": false,
+          "daysToDoor": {
+            "min": 4,
+            "max": 10
+          },
+          "priceReadAt": "2026-12-09T15:24:03.564Z",
+          "sourceUrl": "https://printify.com/app/products/1954/stanley-stella/unisex-crafter-organic-mid-light-t-shirt"
+        }
+      ],
+      "medianDeliveredUsd": 21.28,
+      "spreadUsd": 1.35,
+      "fastestDaysToDoor": {
+        "supplier": "Printful",
+        "min": 5,
+        "max": 9
+      },
+      "etsyPriceFor30PctUsd": 34.8,
+      "blankUrl": "https://bestprintondemand.co/blanks/stanley-stella-satu007",
+      "productUrl": "https://bestprintondemand.co/products/organic-tee"
     }
   ]
 }
