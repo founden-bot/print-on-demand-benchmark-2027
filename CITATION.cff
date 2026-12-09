@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use the 2027 Print-on-Demand Price and Delivery Benchmark, please cite the Zenodo dataset DOI below."
+title: "2027 Print-on-Demand Price & Delivery Benchmark"
+version: "2027.1"
+date-released: "2026-12-08"
+doi: "10.5281/zenodo.24989191"
+url: "https://bestprintondemand.co/print-on-demand-benchmark-2027"
+repository-code: "https://github.com/founden-bot/print-on-demand-benchmark-2027"
+license: "CC-BY-4.0"
+authors:
+  - name: "BestPrintOnDemand"
+    website: "https://bestprintondemand.co"
