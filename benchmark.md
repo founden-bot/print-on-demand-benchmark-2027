@@ -2,7 +2,7 @@
 
 > What one print-on-demand item costs printed and delivered, supplier by supplier, for 25 product types and 33 exact blank models sellers search (Comfort Colors 1717, Bella+Canvas 3001, Gildan 18500, Stanley/Stella and more), with business days to a US door, delivered costs to the UK, EU, Canada and Australia, and the list price that keeps 30% after Etsy's fees. Free to use under CC BY 4.0 with attribution to BestPrintOnDemand (https://bestprintondemand.co/print-on-demand-benchmark-2027).
 
-Prices read: 2026-12-09. Abroad costs read 2026-12-08, ECB rates of 2026-12-07; markets: UK, Canada, Australia, Europe.
+Prices read: 2026-12-10. Abroad costs read 2026-12-08, ECB rates of 2026-12-07; markets: UK, Canada, Australia, Europe.
 
 - Page: https://bestprintondemand.co/print-on-demand-benchmark-2027
 - Exact blanks hub: https://bestprintondemand.co/blanks
@@ -31,7 +31,7 @@ Prices read: 2026-12-09. Abroad costs read 2026-12-08, ECB rates of 2026-12-07; 
 | Christmas Stockings | sublimation | $25.36 (Printful) | $25.84 | 2 | 5-9 days (Printful) | $42.67 | n/a | n/a | n/a | n/a |
 | Christmas Tree Skirts | sublimation | $51.60 (Printify) | $51.87 | 2 | 5-9 days (Printful) | $86.04 | n/a | n/a | n/a | n/a |
 | Gift Bags | print | $11.74 (Printify) | $11.76 | 2 | 5-9 days (Printful) | $20.15 | n/a | n/a | n/a | n/a |
-| Christmas Sweaters | cut-and-sew all-over print | $44.01 (Printful) | $44.01 | 1 | 5-9 days (Printful) | $73.49 | n/a | n/a | n/a | n/a |
+| Christmas Sweaters | cut-and-sew all-over print | $44.44 (Printful) | $44.44 | 1 | 5-9 days (Printful) | $74.20 | n/a | n/a | n/a | n/a |
 | Blankets | sublimation | $32.21 (Printify) | $35.13 | 2 | 5-9 days (Printful) | $53.99 | n/a | n/a | n/a | n/a |
 | Sherpa Blankets | sublimation | $41.68 (Printify) | $45.92 | 2 | 5-9 days (Printful) | $69.64 | n/a | n/a | n/a | n/a |
 | Fleece Blankets | sublimation | $35.37 (Printify) | $35.93 | 2 | 5-9 days (Printful) | $59.21 | n/a | n/a | n/a | n/a |
@@ -39,7 +39,7 @@ Prices read: 2026-12-09. Abroad costs read 2026-12-08, ECB rates of 2026-12-07; 
 | Desk Calendars | print | $14.75 (Printful) | $14.91 | 2 | 5-9 days (Printful) | $25.13 | n/a | n/a | n/a | n/a |
 | Christmas Cards | print | $7.44 (Printful) | $9.08 | 2 | 5-9 days (Printful) | $13.05 | n/a | n/a | n/a | n/a |
 | Framed Posters | framed print | $43.49 (Printful) | $46.34 | 3 | 5-9 days (Printful) | $72.63 | £25.59 | €32.69 | C$73.16 | A$72.53 |
-| Spiral Notebooks | print | $18.04 (Printful) | $22.84 | 2 | 5-9 days (Printful) | $30.57 | n/a | n/a | n/a | n/a |
+| Spiral Notebooks | print | $17.52 (Printful) | $22.58 | 2 | 5-9 days (Printful) | $29.71 | n/a | n/a | n/a | n/a |
 
 ## Summary by exact blank model (33 blanks)
 
@@ -49,12 +49,12 @@ Prices read: 2026-12-09. Abroad costs read 2026-12-08, ECB rates of 2026-12-07; 
 | Gildan 18500 | Unisex Pullover Hoodie | $29.05 (Printify) | $30.99 | 5 | 5-9 days (Printful) | $48.77 |
 | Bella+Canvas 3719 | Unisex Sponge Fleece Hoodie | $40.87 (Printful) | $43.81 | 3 | 5-9 days (Printful) | $68.30 |
 | Bella+Canvas 6400 | Women's Relaxed Tee | $17.75 (Printify) | $19.31 | 3 | 5-9 days (Printful) | $30.09 |
-| Bella+Canvas 7502 | Women's Cropped Hoodie | $42.35 (Printify) | $43.00 | 3 | 5-9 days (Printful) | $70.75 |
+| Bella+Canvas 7502 | Women's Cropped Hoodie | $42.35 (Printify) | $44.58 | 3 | 5-9 days (Printful) | $70.75 |
 | Comfort Colors 1717 | Heavyweight Garment-Dyed Tee | $18.00 (Printify) | $20.78 | 3 | 5-9 days (Printful) | $30.50 |
 | Comfort Colors 3023CL | Women's Boxy Tee | $20.60 (Printful) | $22.36 | 3 | 5-9 days (Printful) | $34.80 |
-| Gildan 18000 | Unisex Crewneck Sweatshirt | $24.26 (Gelato) | $25.94 | 3 | 5-9 days (Printful) | $40.85 |
-| Gildan 5000 | Gildan Classic Tee | $13.90 (Printify) | $14.79 | 3 | 5-9 days (Printful) | $23.72 |
-| Gildan 64000 | Softstyle Tee | $14.98 (Printful) | $15.10 | 3 | 5-9 days (Printful) | $25.51 |
+| Gildan 18000 | Unisex Crewneck Sweatshirt | $24.26 (Gelato) | $27.06 | 3 | 5-9 days (Printful) | $40.85 |
+| Gildan 5000 | Gildan Classic Tee | $12.60 (Printful) | $13.90 | 3 | 5-9 days (Printful) | $21.58 |
+| Gildan 64000 | Softstyle Tee | $12.60 (Printful) | $15.10 | 3 | 5-9 days (Printful) | $21.58 |
 | Gildan 64000L | Gildan 64000L Women's Softstyle T-Shirt | $14.79 (Printful) | $16.16 | 3 | 5-9 days (Printful) | $25.20 |
 | Independent Trading SS4500 | Independent Trading Co. SS4500 Unisex Midweight Hoodie | $32.47 (Printify) | $37.09 | 3 | 5-9 days (Printful) | $54.42 |
 | Next Level 3600 | Next Level Tee | $16.66 (Printify) | $20.75 | 3 | 5-9 days (Printful) | $28.29 |
@@ -77,7 +77,7 @@ Prices read: 2026-12-09. Abroad costs read 2026-12-08, ECB rates of 2026-12-07; 
 | Independent Trading SS4500Z | Unisex Zip Hoodie | $45.54 (Printify) | $45.55 | 2 | 5-9 days (Printful) | $76.02 |
 | Port Authority K500 | Embroidered Polo Shirt | $26.11 (Printful) | $27.24 | 2 | 4-10 days (Printify) | $43.91 |
 | Rabbit Skins 4424 | Infant Bodysuit | $16.12 (Printify) | $16.37 | 2 | 5-9 days (Printful) | $27.39 |
-| Stanley/Stella SATU007 | Organic Cotton Tee | $20.60 (Printful) | $21.28 | 2 | 5-9 days (Printful) | $34.80 |
+| Stanley/Stella SATU007 | Organic Cotton Tee | $19.91 (Printful) | $20.93 | 2 | 5-9 days (Printful) | $33.66 |
 
 ## Every supplier, by product type
 
@@ -241,7 +241,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/paper-gift-
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $35.32 | $8.69 | $44.01 | 5-9 |
+| Printful | $35.75 | $8.69 | $44.44 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/aop-sweatshirt
 
@@ -313,7 +313,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/framed-post
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $12.95 | $5.09 | $18.04 | 5-9 |
+| Printful | $12.43 | $5.09 | $17.52 | 5-9 |
 | Printify | $14.65 | $12.99 | $27.64 | 4-10 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/spiral-notebook
