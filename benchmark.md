@@ -2,7 +2,7 @@
 
 > What one print-on-demand item costs printed and delivered, supplier by supplier, for 25 product types and 33 exact blank models sellers search (Comfort Colors 1717, Bella+Canvas 3001, Gildan 18500, Stanley/Stella and more), with business days to a US door, delivered costs to the UK, EU, Canada and Australia, and the list price that keeps 30% after Etsy's fees. Free to use under CC BY 4.0 with attribution to BestPrintOnDemand (https://bestprintondemand.co/print-on-demand-benchmark-2027).
 
-Prices read: 2026-12-10. Abroad costs read 2026-12-08, ECB rates of 2026-12-07; markets: UK, Canada, Australia, Europe.
+Prices read: 2026-12-11. Abroad costs read 2026-12-08, ECB rates of 2026-12-07; markets: UK, Canada, Australia, Europe.
 
 - Page: https://bestprintondemand.co/print-on-demand-benchmark-2027
 - Exact blanks hub: https://bestprintondemand.co/blanks
@@ -20,7 +20,7 @@ Prices read: 2026-12-10. Abroad costs read 2026-12-08, ECB rates of 2026-12-07; 
 | Hats | embroidery | $18.69 (Gelato) | $20.03 | 3 | 7-10 days (Printful) | $31.64 | £19.98 | €24.07 | C$30.88 | A$47.72 |
 | Phone Cases | sublimation | $15.19 (Gelato) | $16.87 | 3 | 5-9 days (Printful) | $25.86 | £13.91 | €17.47 | C$29.67 | A$37.11 |
 | Posters | giclée print | $11.75 (Gelato) | $12.42 | 3 | 5-9 days (Printful) | $20.17 | £10.37 | n/a | C$22.16 | A$22.74 |
-| Hoodies | Gildan 18500, DTG | $29.05 (Printify) | $30.60 | 4 | 5-9 days (Printful) | $48.77 | £20.91 | €24.99 | C$43.75 | A$49.47 |
+| Hoodies | Gildan 18500, DTG | $29.05 (Printify) | $30.26 | 4 | 5-9 days (Printful) | $48.77 | £20.91 | €24.99 | C$43.75 | A$49.47 |
 | Mugs | sublimation | $9.14 (Teelaunch) | $12.71 | 5 | 5-9 days (Printful) | $15.86 | £6.89 | €9.93 | C$20.70 | A$26.24 |
 | Socks | sublimation | $12.23 (Printful) | $12.51 | 2 | 5-9 days (Printful) | $20.96 | n/a | n/a | n/a | n/a |
 | Tote Bags | DTG | $15.02 (Printify) | $15.22 | 2 | 4-10 days (Printify) | $25.58 | £14.33 | €17.40 | C$25.01 | A$28.02 |
@@ -39,7 +39,7 @@ Prices read: 2026-12-10. Abroad costs read 2026-12-08, ECB rates of 2026-12-07; 
 | Desk Calendars | print | $14.75 (Printful) | $14.91 | 2 | 5-9 days (Printful) | $25.13 | n/a | n/a | n/a | n/a |
 | Christmas Cards | print | $7.44 (Printful) | $9.08 | 2 | 5-9 days (Printful) | $13.05 | n/a | n/a | n/a | n/a |
 | Framed Posters | framed print | $43.49 (Printful) | $46.34 | 3 | 5-9 days (Printful) | $72.63 | £25.59 | €32.69 | C$73.16 | A$72.53 |
-| Spiral Notebooks | print | $17.52 (Printful) | $22.58 | 2 | 5-9 days (Printful) | $29.71 | n/a | n/a | n/a | n/a |
+| Spiral Notebooks | print | $18.04 (Printful) | $22.84 | 2 | 5-9 days (Printful) | $30.57 | n/a | n/a | n/a | n/a |
 
 ## Summary by exact blank model (33 blanks)
 
@@ -53,8 +53,8 @@ Prices read: 2026-12-10. Abroad costs read 2026-12-08, ECB rates of 2026-12-07; 
 | Comfort Colors 1717 | Heavyweight Garment-Dyed Tee | $18.00 (Printify) | $20.78 | 3 | 5-9 days (Printful) | $30.50 |
 | Comfort Colors 3023CL | Women's Boxy Tee | $20.60 (Printful) | $22.36 | 3 | 5-9 days (Printful) | $34.80 |
 | Gildan 18000 | Unisex Crewneck Sweatshirt | $24.26 (Gelato) | $27.06 | 3 | 5-9 days (Printful) | $40.85 |
-| Gildan 5000 | Gildan Classic Tee | $12.60 (Printful) | $13.90 | 3 | 5-9 days (Printful) | $21.58 |
-| Gildan 64000 | Softstyle Tee | $12.60 (Printful) | $15.10 | 3 | 5-9 days (Printful) | $21.58 |
+| Gildan 5000 | Gildan Classic Tee | $13.90 (Printify) | $14.79 | 3 | 5-9 days (Printful) | $23.72 |
+| Gildan 64000 | Softstyle Tee | $14.98 (Printful) | $15.10 | 3 | 5-9 days (Printful) | $25.51 |
 | Gildan 64000L | Gildan 64000L Women's Softstyle T-Shirt | $14.79 (Printful) | $16.16 | 3 | 5-9 days (Printful) | $25.20 |
 | Independent Trading SS4500 | Independent Trading Co. SS4500 Unisex Midweight Hoodie | $32.47 (Printify) | $37.09 | 3 | 5-9 days (Printful) | $54.42 |
 | Next Level 3600 | Next Level Tee | $16.66 (Printify) | $20.75 | 3 | 5-9 days (Printful) | $28.29 |
@@ -65,7 +65,7 @@ Prices read: 2026-12-10. Abroad costs read 2026-12-08, ECB rates of 2026-12-07; 
 | Bella+Canvas 3001B | Infant Jersey Tee | $17.52 (Printful) | $18.45 | 2 | 5-9 days (Printful) | $29.71 |
 | Bella+Canvas 3001Y | Youth T-Shirt | $17.01 (Printify) | $17.93 | 2 | 5-9 days (Printful) | $28.86 |
 | Bella+Canvas 3005 | Unisex V-Neck Tee | $19.91 (Printify) | $21.01 | 2 | 5-9 days (Printful) | $33.66 |
-| Bella+Canvas 3413 | Tri-Blend Tee | $22.79 (Printify) | $23.23 | 2 | 5-9 days (Printful) | $38.42 |
+| Bella+Canvas 3413 | Tri-Blend Tee | $22.30 (Printful) | $22.55 | 2 | 5-9 days (Printful) | $37.61 |
 | Bella+Canvas 3480 | Unisex Tank Top | $18.71 (Printify) | $19.29 | 2 | 5-9 days (Printful) | $31.67 |
 | Bella+Canvas 3483 | Unisex Muscle Tank | $20.82 (Printify) | $21.39 | 2 | 5-9 days (Printful) | $35.16 |
 | Bella+Canvas 3501 | Unisex Long Sleeve Tee | $23.78 (Printify) | $23.90 | 2 | 5-9 days (Printful) | $40.05 |
@@ -139,7 +139,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/poster-matt
 |---|---|---|---|---|
 | Printify | $19.86 | $9.19 | $29.05 | 4-10 |
 | Gelato | $21.59 | $7.79 | $29.38 | not stated |
-| Printful | $22.63 | $9.19 | $31.82 | 5-9 |
+| Printful | $21.95 | $9.19 | $31.14 | 5-9 |
 | Apliiq | $23.99 | $11.80 | $35.79 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/pullover-hoodie
@@ -313,7 +313,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/framed-post
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $12.43 | $5.09 | $17.52 | 5-9 |
+| Printful | $12.95 | $5.09 | $18.04 | 5-9 |
 | Printify | $14.65 | $12.99 | $27.64 | 4-10 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/spiral-notebook
