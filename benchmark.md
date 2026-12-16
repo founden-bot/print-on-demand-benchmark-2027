@@ -70,7 +70,7 @@ Prices read: 2026-12-16. Abroad costs read 2026-12-13, ECB rates of 2026-12-11; 
 | AWDis JH043 | Heavyweight Letterman Jacket | $57.97 (Printify) | $62.43 | 2 | 5-9 days (Printful) | $96.57 |
 | Bella+Canvas 3001B | Infant Jersey Tee | $17.52 (Printful) | $18.45 | 2 | 5-9 days (Printful) | $29.71 |
 | Bella+Canvas 3001Y | Youth T-Shirt | $17.01 (Printify) | $17.93 | 2 | 5-9 days (Printful) | $28.86 |
-| Bella+Canvas 3005 | Unisex V-Neck Tee | $19.91 (Printify) | $21.35 | 2 | 5-9 days (Printful) | $33.66 |
+| Bella+Canvas 3005 | Unisex V-Neck Tee | $19.91 (Printify) | $21.01 | 2 | 5-9 days (Printful) | $33.66 |
 | Bella+Canvas 3010 | Oversized Boxy Tee | $22.32 (Printful) | $22.75 | 2 | 5-9 days (Printful) | $37.64 |
 | Bella+Canvas 3413 | Tri-Blend Tee | $22.79 (Printify) | $23.23 | 2 | 5-9 days (Printful) | $38.42 |
 | Bella+Canvas 3480 | Unisex Tank Top | $18.71 (Printify) | $19.29 | 2 | 5-9 days (Printful) | $31.67 |
