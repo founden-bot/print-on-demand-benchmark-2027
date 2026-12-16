@@ -2,7 +2,7 @@
 
 > What one print-on-demand item costs printed and delivered, supplier by supplier, for 25 product types and 46 exact blank models sellers search (Comfort Colors 1717, Bella+Canvas 3001, Gildan 18500, Stanley/Stella and more), with business days to a US door, delivered costs to the UK, EU, Canada and Australia, and the list price that keeps 30% after Etsy's fees. Free to use under CC BY 4.0 with attribution to BestPrintOnDemand (https://bestprintondemand.co/print-on-demand-benchmark-2027).
 
-Prices read: 2026-12-15. Abroad costs read 2026-12-13, ECB rates of 2026-12-11; markets: UK, Canada, Australia, Europe.
+Prices read: 2026-12-16. Abroad costs read 2026-12-13, ECB rates of 2026-12-11; markets: UK, Canada, Australia, Europe.
 
 - Page: https://bestprintondemand.co/print-on-demand-benchmark-2027
 - Exact blanks hub: https://bestprintondemand.co/blanks
@@ -16,7 +16,7 @@ Prices read: 2026-12-15. Abroad costs read 2026-12-13, ECB rates of 2026-12-11; 
 | Product type | Blank and print | Cheapest US delivered | Median of suppliers | Suppliers compared | Fastest to a US door | Price for 30% on Etsy | UK | EU | Canada | Australia |
 |---|---|---|---|---|---|---|---|---|---|---|
 | T-Shirts | Bella+Canvas 3001, DTG | $16.08 (Gelato) | $19.41 | 6 | 5-9 days (Printful) | $27.33 | £10.12 | €16.28 | C$30.10 | A$33.29 |
-| Stickers | print and cut | $6.57 (Printify) | $6.86 | 2 | 5-9 days (Printful) | $11.61 | n/a | n/a | n/a | n/a |
+| Stickers | print and cut | $6.57 (Printify) | $6.90 | 2 | 5-9 days (Printful) | $11.61 | n/a | n/a | n/a | n/a |
 | Hats | Yupoong 6245CM, embroidery | $18.69 (Gelato) | $20.03 | 3 | 7-10 days (Printful) | $31.64 | £20.03 | €24.17 | C$31.16 | A$48.15 |
 | Phone Cases | sublimation | $15.19 (Gelato) | $16.87 | 3 | 5-9 days (Printful) | $25.86 | £13.94 | €17.54 | C$29.94 | A$37.44 |
 | Posters | giclée print | $11.75 (Gelato) | $12.42 | 3 | 5-9 days (Printful) | $20.17 | £10.39 | €13.06 | C$22.37 | A$22.94 |
@@ -53,9 +53,9 @@ Prices read: 2026-12-15. Abroad costs read 2026-12-13, ECB rates of 2026-12-11; 
 | Bella+Canvas 7502 | Women's Cropped Hoodie | $42.35 (Printify) | $43.00 | 3 | 5-9 days (Printful) | $70.75 |
 | Comfort Colors 1717 | Heavyweight Garment-Dyed Tee | $18.00 (Printify) | $20.78 | 3 | 5-9 days (Printful) | $30.50 |
 | Comfort Colors 3023CL | Women's Boxy Tee | $20.60 (Printful) | $22.36 | 3 | 5-9 days (Printful) | $34.80 |
-| Gildan 18000 | Unisex Crewneck Sweatshirt | $24.26 (Gelato) | $25.94 | 3 | 5-9 days (Printful) | $40.85 |
+| Gildan 18000 | Unisex Crewneck Sweatshirt | $24.26 (Gelato) | $27.06 | 3 | 5-9 days (Printful) | $40.85 |
 | Gildan 18500B | Youth Pullover Hoodie | $24.81 (Printful) | $26.09 | 3 | 5-9 days (Printful) | $41.76 |
-| Gildan 5000 | Gildan Classic Tee | $12.60 (Printful) | $13.90 | 3 | 5-9 days (Printful) | $21.58 |
+| Gildan 5000 | Gildan Classic Tee | $13.90 (Printify) | $14.79 | 3 | 5-9 days (Printful) | $23.72 |
 | Gildan 64000 | Softstyle Tee | $14.98 (Printful) | $15.10 | 3 | 5-9 days (Printful) | $25.51 |
 | Gildan 64000L | Gildan 64000L Women's Softstyle T-Shirt | $14.79 (Printful) | $16.16 | 3 | 5-9 days (Printful) | $25.20 |
 | Independent Trading SS4500 | Independent Trading Co. SS4500 Unisex Midweight Hoodie | $32.47 (Printify) | $37.09 | 3 | 5-9 days (Printful) | $54.42 |
@@ -75,7 +75,7 @@ Prices read: 2026-12-15. Abroad costs read 2026-12-13, ECB rates of 2026-12-11; 
 | Bella+Canvas 3413 | Tri-Blend Tee | $22.79 (Printify) | $23.23 | 2 | 5-9 days (Printful) | $38.42 |
 | Bella+Canvas 3480 | Unisex Tank Top | $18.71 (Printify) | $19.29 | 2 | 5-9 days (Printful) | $31.67 |
 | Bella+Canvas 3483 | Unisex Muscle Tank | $20.82 (Printify) | $21.39 | 2 | 5-9 days (Printful) | $35.16 |
-| Bella+Canvas 3501 | Unisex Long Sleeve Tee | $23.78 (Printify) | $23.90 | 2 | 5-9 days (Printful) | $40.05 |
+| Bella+Canvas 3501 | Unisex Long Sleeve Tee | $23.30 (Printful) | $23.54 | 2 | 5-9 days (Printful) | $39.26 |
 | Bella+Canvas 3512 | Unisex Jersey Hooded Long Sleeve | $26.41 (Printful) | $26.42 | 2 | 5-9 days (Printful) | $44.40 |
 | Bella+Canvas 4737 | Unisex Heavyweight Sweatpant | $46.42 (Printful) | $49.25 | 2 | 5-9 days (Printful) | $77.48 |
 | Big Accessories BX003 | Bucket Hat | $21.71 (Printful) | $23.01 | 2 | 4-10 days (Printify) | $36.63 |
@@ -112,7 +112,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/unisex-tee
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
 | Printify | $1.58 | $4.99 | $6.57 | 4-10 |
-| Printful | $2.25 | $4.89 | $7.14 | 5-9 |
+| Printful | $2.34 | $4.89 | $7.23 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/kiss-cut-sticker
 
