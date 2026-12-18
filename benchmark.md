@@ -2,7 +2,7 @@
 
 > What one print-on-demand item costs printed and delivered, supplier by supplier, for 25 product types and 46 exact blank models sellers search (Comfort Colors 1717, Bella+Canvas 3001, Gildan 18500, Stanley/Stella and more), with business days to a US door, delivered costs to the UK, EU, Canada and Australia, and the list price that keeps 30% after Etsy's fees. Free to use under CC BY 4.0 with attribution to BestPrintOnDemand (https://bestprintondemand.co/print-on-demand-benchmark-2027).
 
-Prices read: 2026-12-17. Abroad costs read 2026-12-13, ECB rates of 2026-12-11; markets: UK, Canada, Australia, Europe.
+Prices read: 2026-12-18. Abroad costs read 2026-12-13, ECB rates of 2026-12-11; markets: UK, Canada, Australia, Europe.
 
 - Page: https://bestprintondemand.co/print-on-demand-benchmark-2027
 - Exact blanks hub: https://bestprintondemand.co/blanks
@@ -20,7 +20,7 @@ Prices read: 2026-12-17. Abroad costs read 2026-12-13, ECB rates of 2026-12-11; 
 | Hats | Yupoong 6245CM, embroidery | $18.69 (Gelato) | $20.03 | 3 | 5-11 days (Printful) | $31.64 | £20.03 | €24.17 | C$31.16 | A$48.15 |
 | Phone Cases | sublimation | $15.19 (Gelato) | $16.87 | 3 | 5-9 days (Printful) | $25.86 | £13.94 | €17.54 | C$29.94 | A$37.44 |
 | Posters | giclée print | $11.75 (Gelato) | $12.42 | 3 | 5-9 days (Printful) | $20.17 | £10.39 | €13.06 | C$22.37 | A$22.94 |
-| Hoodies | Gildan 18500, DTG | $29.05 (Printify) | $30.26 | 4 | 5-10 days (Printify) | $48.77 | £20.95 | €25.09 | C$44.15 | A$49.91 |
+| Hoodies | Gildan 18500, DTG | $29.05 (Printify) | $30.60 | 4 | 5-10 days (Printify) | $48.77 | £20.95 | €25.09 | C$44.15 | A$49.91 |
 | Mugs | sublimation | $9.14 (Teelaunch) | $12.71 | 5 | 5-9 days (Printful) | $15.86 | £6.89 | €9.97 | C$20.89 | A$26.48 |
 | Socks | sublimation | $12.23 (Printful) | $12.51 | 2 | 5-9 days (Printful) | $20.96 | n/a | n/a | n/a | n/a |
 | Tote Bags | DTG | $15.02 (Printify) | $15.22 | 2 | 4-10 days (Printify) | $25.58 | £14.36 | €17.47 | C$25.24 | A$28.27 |
@@ -50,7 +50,7 @@ Prices read: 2026-12-17. Abroad costs read 2026-12-13, ECB rates of 2026-12-11; 
 | Bella+Canvas 3001T | Toddler T-Shirt | $15.98 (Printify) | $18.09 | 3 | 4-10 days (Printify) | $27.16 |
 | Bella+Canvas 3719 | Unisex Sponge Fleece Hoodie | $40.87 (Printful) | $43.81 | 3 | 4-10 days (Printify) | $68.30 |
 | Bella+Canvas 6400 | Women's Relaxed Tee | $17.75 (Printify) | $19.31 | 3 | 4-10 days (Printify) | $30.09 |
-| Bella+Canvas 7502 | Women's Cropped Hoodie | $42.35 (Printify) | $44.58 | 3 | 4-10 days (Printify) | $70.75 |
+| Bella+Canvas 7502 | Women's Cropped Hoodie | $42.35 (Printify) | $43.00 | 3 | 4-10 days (Printify) | $70.75 |
 | Comfort Colors 1717 | Heavyweight Garment-Dyed Tee | $18.00 (Printify) | $20.78 | 3 | 4-10 days (Printify) | $30.50 |
 | Comfort Colors 3023CL | Women's Boxy Tee | $20.60 (Printful) | $22.36 | 3 | 4-10 days (Printify) | $34.80 |
 | Gildan 18000 | Unisex Crewneck Sweatshirt | $24.26 (Gelato) | $27.06 | 3 | 4-10 days (Printify) | $40.85 |
@@ -63,7 +63,7 @@ Prices read: 2026-12-17. Abroad costs read 2026-12-13, ECB rates of 2026-12-11; 
 | Next Level 3600 | Next Level Tee | $16.66 (Printify) | $20.75 | 3 | 4-10 days (Printify) | $28.29 |
 | Next Level 3604 | Cotton Ringer Tee | $20.14 (Printful) | $20.71 | 3 | 4-10 days (Printify) | $34.04 |
 | Next Level 6210 | Next Level 6210 Unisex Fitted CVC T-Shirt | $16.83 (Printful) | $18.09 | 3 | 4-10 days (Printify) | $28.57 |
-| Next Level 6733 | Women's Tri-Blend Racerback Tank | $18.60 (Printful) | $21.46 | 3 | 5-11 days (Printful) | $31.49 |
+| Next Level 6733 | Women's Tri-Blend Racerback Tank | $21.46 (Printify) | $22.26 | 3 | 5-11 days (Printful) | $36.22 |
 | Sport-Tek ST357 | Sport-Tek ST357 Unisex Quarter-Zip Pullover | $29.82 (Printify) | $29.90 | 3 | 5-9 days (Printful) | $50.04 |
 | AS Colour 5082 | Heavy Faded Oversized Tee | $31.82 (Printful) | $33.57 | 2 | 4-10 days (Printify) | $53.34 |
 | AS Colour 5161 | Relaxed Hoodie | $48.16 (Printful) | $52.46 | 2 | 4-10 days (Printify) | $80.35 |
@@ -152,7 +152,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/poster-matt
 |---|---|---|---|---|
 | Printify | $19.86 | $9.19 | $29.05 | 5-10 |
 | Gelato | $21.59 | $7.79 | $29.38 | not stated |
-| Printful | $21.95 | $9.19 | $31.14 | 5-11 |
+| Printful | $22.63 | $9.19 | $31.82 | 5-11 |
 | Apliiq | $23.99 | $11.80 | $35.79 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/pullover-hoodie
@@ -165,7 +165,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/pullover-ho
 | CustomCat | $6.82 | $5.39 | $12.21 | not stated |
 | Printify | $5.02 | $7.69 | $12.71 | 5-10 |
 | Gelato | $6.26 | $6.89 | $13.15 | not stated |
-| Printful | $6.95 | $7.09 | $14.04 | 5-9 |
+| Printful | $6.07 | $7.09 | $13.16 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/mug-11oz
 
