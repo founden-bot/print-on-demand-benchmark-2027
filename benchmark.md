@@ -2,7 +2,7 @@
 
 > What one print-on-demand item costs printed and delivered, supplier by supplier, for 25 product types and 46 exact blank models sellers search (Comfort Colors 1717, Bella+Canvas 3001, Gildan 18500, Stanley/Stella and more), with business days to a US door, delivered costs to the UK, EU, Canada and Australia, and the list price that keeps 30% after Etsy's fees. Free to use under CC BY 4.0 with attribution to BestPrintOnDemand (https://bestprintondemand.co/print-on-demand-benchmark-2027).
 
-Prices read: 2026-12-18. Abroad costs read 2026-12-13, ECB rates of 2026-12-11; markets: UK, Canada, Australia, Europe.
+Prices read: 2026-12-19. Abroad costs read 2026-12-13, ECB rates of 2026-12-11; markets: UK, Canada, Australia, Europe.
 
 - Page: https://bestprintondemand.co/print-on-demand-benchmark-2027
 - Exact blanks hub: https://bestprintondemand.co/blanks
@@ -31,7 +31,7 @@ Prices read: 2026-12-18. Abroad costs read 2026-12-13, ECB rates of 2026-12-11; 
 | Christmas Stockings | sublimation | $25.36 (Printful) | $25.84 | 2 | 5-9 days (Printful) | $42.67 | n/a | n/a | n/a | n/a |
 | Christmas Tree Skirts | sublimation | $51.60 (Printify) | $51.87 | 2 | 5-9 days (Printful) | $86.04 | n/a | n/a | n/a | n/a |
 | Gift Bags | print | $11.74 (Printify) | $11.76 | 2 | 5-9 days (Printful) | $20.15 | n/a | n/a | n/a | n/a |
-| Christmas Sweaters | cut-and-sew all-over print | $44.01 (Printful) | $44.01 | 1 | 5-9 days (Printful) | $73.49 | n/a | n/a | n/a | n/a |
+| Christmas Sweaters | cut-and-sew all-over print | $44.44 (Printful) | $44.44 | 1 | 5-9 days (Printful) | $74.20 | n/a | n/a | n/a | n/a |
 | Blankets | sublimation | $32.21 (Printify) | $35.13 | 2 | 5-9 days (Printful) | $53.99 | n/a | n/a | n/a | n/a |
 | Sherpa Blankets | sublimation | $41.68 (Printify) | $45.92 | 2 | 5-9 days (Printful) | $69.64 | n/a | n/a | n/a | n/a |
 | Fleece Blankets | sublimation | $35.37 (Printify) | $35.93 | 2 | 5-9 days (Printful) | $59.21 | n/a | n/a | n/a | n/a |
@@ -53,10 +53,10 @@ Prices read: 2026-12-18. Abroad costs read 2026-12-13, ECB rates of 2026-12-11; 
 | Bella+Canvas 7502 | Women's Cropped Hoodie | $42.35 (Printify) | $43.00 | 3 | 4-10 days (Printify) | $70.75 |
 | Comfort Colors 1717 | Heavyweight Garment-Dyed Tee | $18.00 (Printify) | $20.78 | 3 | 4-10 days (Printify) | $30.50 |
 | Comfort Colors 3023CL | Women's Boxy Tee | $20.60 (Printful) | $22.36 | 3 | 4-10 days (Printify) | $34.80 |
-| Gildan 18000 | Unisex Crewneck Sweatshirt | $24.26 (Gelato) | $27.06 | 3 | 4-10 days (Printify) | $40.85 |
+| Gildan 18000 | Unisex Crewneck Sweatshirt | $24.26 (Gelato) | $25.94 | 3 | 4-10 days (Printify) | $40.85 |
 | Gildan 18500B | Youth Pullover Hoodie | $24.81 (Printful) | $26.09 | 3 | 5-11 days (Printful) | $41.76 |
 | Gildan 5000 | Gildan Classic Tee | $13.90 (Printify) | $14.79 | 3 | 5-10 days (Printify) | $23.72 |
-| Gildan 64000 | Softstyle Tee | $14.98 (Printful) | $15.10 | 3 | 5-11 days (Printful) | $25.51 |
+| Gildan 64000 | Softstyle Tee | $12.60 (Printful) | $15.10 | 3 | 5-11 days (Printful) | $21.58 |
 | Gildan 64000L | Gildan 64000L Women's Softstyle T-Shirt | $14.79 (Printful) | $16.16 | 3 | 4-10 days (Printify) | $25.20 |
 | Independent Trading SS4500 | Independent Trading Co. SS4500 Unisex Midweight Hoodie | $32.47 (Printify) | $37.09 | 3 | 5-10 days (Printify) | $54.42 |
 | Lane Seven LS19001 | Lane Seven Heavyweight Hoodie | $37.48 (Gelato) | $37.85 | 3 | 4-10 days (Printify) | $62.70 |
@@ -75,7 +75,7 @@ Prices read: 2026-12-18. Abroad costs read 2026-12-13, ECB rates of 2026-12-11; 
 | Bella+Canvas 3413 | Tri-Blend Tee | $22.79 (Printify) | $23.23 | 2 | 5-11 days (Printful) | $38.42 |
 | Bella+Canvas 3480 | Unisex Tank Top | $18.71 (Printify) | $19.29 | 2 | 4-10 days (Printify) | $31.67 |
 | Bella+Canvas 3483 | Unisex Muscle Tank | $20.82 (Printify) | $21.39 | 2 | 5-11 days (Printful) | $35.16 |
-| Bella+Canvas 3501 | Unisex Long Sleeve Tee | $23.78 (Printify) | $23.90 | 2 | 4-10 days (Printify) | $40.05 |
+| Bella+Canvas 3501 | Unisex Long Sleeve Tee | $23.30 (Printful) | $23.54 | 2 | 4-10 days (Printify) | $39.26 |
 | Bella+Canvas 3512 | Unisex Jersey Hooded Long Sleeve | $26.41 (Printful) | $26.42 | 2 | 4-10 days (Printify) | $44.40 |
 | Bella+Canvas 4737 | Unisex Heavyweight Sweatpant | $46.42 (Printful) | $49.25 | 2 | 4-10 days (Printify) | $77.48 |
 | Big Accessories BX003 | Bucket Hat | $21.71 (Printful) | $23.01 | 2 | 5-10 days (Printify) | $36.63 |
@@ -165,7 +165,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/pullover-ho
 | CustomCat | $6.82 | $5.39 | $12.21 | not stated |
 | Printify | $5.02 | $7.69 | $12.71 | 5-10 |
 | Gelato | $6.26 | $6.89 | $13.15 | not stated |
-| Printful | $6.07 | $7.09 | $13.16 | 5-9 |
+| Printful | $6.95 | $7.09 | $14.04 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/mug-11oz
 
@@ -254,7 +254,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/paper-gift-
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $35.32 | $8.69 | $44.01 | 5-9 |
+| Printful | $35.75 | $8.69 | $44.44 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/aop-sweatshirt
 
