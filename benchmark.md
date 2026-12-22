@@ -2,7 +2,7 @@
 
 > What one print-on-demand item costs printed and delivered, supplier by supplier, for 25 product types and 46 exact blank models sellers search (Comfort Colors 1717, Bella+Canvas 3001, Gildan 18500, Stanley/Stella and more), with business days to a US door, delivered costs to the UK, EU, Canada and Australia, and the list price that keeps 30% after Etsy's fees. Free to use under CC BY 4.0 with attribution to BestPrintOnDemand (https://bestprintondemand.co/print-on-demand-benchmark-2027).
 
-Prices read: 2026-12-21. Abroad costs read 2026-12-13, ECB rates of 2026-12-11; markets: UK, Canada, Australia, Europe.
+Prices read: 2026-12-22. Abroad costs read 2026-12-22, ECB rates of 2026-12-21; markets: UK, Canada, Australia, Europe.
 
 - Page: https://bestprintondemand.co/print-on-demand-benchmark-2027
 - Exact blanks hub: https://bestprintondemand.co/blanks
@@ -15,17 +15,17 @@ Prices read: 2026-12-21. Abroad costs read 2026-12-13, ECB rates of 2026-12-11; 
 
 | Product type | Blank and print | Cheapest US delivered | Median of suppliers | Suppliers compared | Fastest to a US door | Price for 30% on Etsy | UK | EU | Canada | Australia |
 |---|---|---|---|---|---|---|---|---|---|---|
-| T-Shirts | Bella+Canvas 3001, DTG | $16.08 (Gelato) | $19.41 | 6 | 5-11 days (Printful) | $27.33 | £10.12 | €16.28 | C$30.10 | A$33.29 |
+| T-Shirts | Bella+Canvas 3001, DTG | $16.08 (Gelato) | $19.41 | 6 | 5-11 days (Printful) | $27.33 | £10.12 | €16.44 | C$30.24 | A$33.55 |
 | Stickers | print and cut | $6.57 (Printify) | $6.90 | 2 | 5-9 days (Printful) | $11.61 | n/a | n/a | n/a | n/a |
-| Hats | Yupoong 6245CM, embroidery | $18.69 (Gelato) | $20.03 | 3 | 5-11 days (Printful) | $31.64 | £20.03 | €24.17 | C$31.16 | A$48.15 |
-| Phone Cases | sublimation | $15.19 (Gelato) | $16.87 | 3 | 5-9 days (Printful) | $25.86 | £13.94 | €17.54 | C$29.94 | A$37.44 |
-| Posters | giclée print | $11.75 (Gelato) | $12.94 | 3 | 5-9 days (Printful) | $20.17 | £10.39 | €13.06 | C$22.37 | A$22.94 |
-| Hoodies | Gildan 18500, DTG | $29.05 (Printify) | $30.60 | 4 | 5-10 days (Printify) | $48.77 | £20.95 | €25.09 | C$44.15 | A$49.91 |
-| Mugs | sublimation | $9.14 (Teelaunch) | $12.71 | 5 | 5-9 days (Printful) | $15.86 | £6.89 | €9.97 | C$20.89 | A$26.48 |
+| Hats | Yupoong 6245CM, embroidery | $18.69 (Gelato) | $20.03 | 3 | 5-11 days (Printful) | $31.64 | £20.30 | €24.42 | C$31.30 | A$48.53 |
+| Phone Cases | sublimation | $15.19 (Gelato) | $16.87 | 3 | 5-9 days (Printful) | $25.86 | £14.12 | €17.73 | C$30.08 | A$37.73 |
+| Posters | giclée print | $11.75 (Gelato) | $12.42 | 3 | 5-9 days (Printful) | $20.17 | £10.53 | €11.67 | C$22.47 | A$23.12 |
+| Hoodies | Gildan 18500, DTG | $29.05 (Printify) | $30.60 | 4 | 5-10 days (Printify) | $48.77 | £21.23 | €25.36 | C$44.35 | A$50.30 |
+| Mugs | sublimation | $9.14 (Teelaunch) | $12.71 | 5 | 5-9 days (Printful) | $15.86 | £6.89 | €10.08 | C$20.98 | A$26.69 |
 | Socks | sublimation | $12.23 (Printful) | $12.51 | 2 | 5-9 days (Printful) | $20.96 | n/a | n/a | n/a | n/a |
-| Tote Bags | DTG | $15.02 (Printify) | $15.22 | 2 | n/a | $25.58 | £14.36 | €17.47 | C$25.24 | A$28.27 |
-| Canvas | giclée print | $20.91 (Printful) | $21.42 | 2 | 5-9 days (Printful) | $35.31 | £14.83 | €17.48 | C$38.04 | A$44.56 |
-| Leggings | cut-and-sew all-over print | $28.97 (Printful) | $36.10 | 2 | 5-9 days (Printful) | $48.63 | £32.75 | n/a | n/a | A$75.96 |
+| Tote Bags | DTG | $15.02 (Printify) | $15.22 | 2 | n/a | $25.58 | £14.55 | €17.65 | C$25.35 | A$28.49 |
+| Canvas | giclée print | $20.91 (Printful) | $21.42 | 2 | 5-9 days (Printful) | $35.31 | £15.02 | €17.66 | C$38.21 | A$44.91 |
+| Leggings | cut-and-sew all-over print | $28.97 (Printful) | $36.10 | 2 | 5-9 days (Printful) | $48.63 | £33.18 | n/a | n/a | A$76.56 |
 | Ornaments | sublimation | $12.04 (Printful) | $12.32 | 2 | 5-9 days (Printful) | $20.65 | n/a | n/a | n/a | n/a |
 | Wrapping Paper | print | $21.95 (Printify) | $22.36 | 2 | 5-9 days (Printful) | $37.03 | n/a | n/a | n/a | n/a |
 | Christmas Stockings | sublimation | $25.36 (Printful) | $25.84 | 2 | 5-9 days (Printful) | $42.67 | n/a | n/a | n/a | n/a |
@@ -38,7 +38,7 @@ Prices read: 2026-12-21. Abroad costs read 2026-12-13, ECB rates of 2026-12-11; 
 | Calendars | print | $19.36 (Printify) | $20.11 | 2 | 5-9 days (Printful) | $32.75 | n/a | n/a | n/a | n/a |
 | Desk Calendars | print | $14.75 (Printful) | $14.91 | 2 | 5-9 days (Printful) | $25.13 | n/a | n/a | n/a | n/a |
 | Christmas Cards | print | $7.44 (Printful) | $9.08 | 2 | 5-9 days (Printful) | $13.05 | n/a | n/a | n/a | n/a |
-| Framed Posters | framed print | $43.49 (Printful) | $46.34 | 3 | 5-9 days (Printful) | $72.63 | £25.65 | €32.83 | C$73.83 | A$73.18 |
+| Framed Posters | framed print | $43.49 (Printful) | $46.34 | 3 | 5-9 days (Printful) | $72.63 | £25.99 | €33.18 | C$74.16 | A$73.75 |
 | Spiral Notebooks | print | $17.52 (Printful) | $22.58 | 2 | 5-9 days (Printful) | $29.71 | n/a | n/a | n/a | n/a |
 
 ## Summary by exact blank model (46 blanks)
@@ -50,12 +50,12 @@ Prices read: 2026-12-21. Abroad costs read 2026-12-13, ECB rates of 2026-12-11; 
 | Bella+Canvas 3001T | Toddler T-Shirt | $15.98 (Printify) | $18.09 | 3 | 5-11 days (Printful) | $27.16 |
 | Bella+Canvas 3719 | Unisex Sponge Fleece Hoodie | $40.87 (Printful) | $43.81 | 3 | 5-11 days (Printful) | $68.30 |
 | Bella+Canvas 6400 | Women's Relaxed Tee | $17.75 (Printify) | $19.31 | 3 | 5-11 days (Printful) | $30.09 |
-| Bella+Canvas 7502 | Women's Cropped Hoodie | $42.35 (Printify) | $43.00 | 3 | 5-11 days (Printful) | $70.75 |
+| Bella+Canvas 7502 | Women's Cropped Hoodie | $42.35 (Printify) | $44.58 | 3 | 5-11 days (Printful) | $70.75 |
 | Comfort Colors 1717 | Heavyweight Garment-Dyed Tee | $18.00 (Printify) | $20.78 | 3 | 5-11 days (Printful) | $30.50 |
 | Comfort Colors 3023CL | Women's Boxy Tee | $20.60 (Printful) | $22.36 | 3 | 5-11 days (Printful) | $34.80 |
 | Gildan 18000 | Unisex Crewneck Sweatshirt | $24.26 (Gelato) | $27.06 | 3 | 5-11 days (Printful) | $40.85 |
 | Gildan 18500B | Youth Pullover Hoodie | $24.81 (Printful) | $26.09 | 3 | 5-11 days (Printful) | $41.76 |
-| Gildan 5000 | Gildan Classic Tee | $12.60 (Printful) | $13.90 | 3 | 5-10 days (Printify) | $21.58 |
+| Gildan 5000 | Gildan Classic Tee | $13.90 (Printify) | $14.79 | 3 | 5-10 days (Printify) | $23.72 |
 | Gildan 64000 | Softstyle Tee | $14.98 (Printful) | $15.10 | 3 | 5-11 days (Printful) | $25.51 |
 | Gildan 64000L | Gildan 64000L Women's Softstyle T-Shirt | $14.79 (Printful) | $16.16 | 3 | 5-11 days (Printful) | $25.20 |
 | Independent Trading SS4500 | Independent Trading Co. SS4500 Unisex Midweight Hoodie | $32.47 (Printify) | $37.09 | 3 | 5-10 days (Printify) | $54.42 |
@@ -141,8 +141,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/phone-case
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
 | Gelato | $6.45 | $5.30 | $11.75 | not stated |
+| Printful | $7.03 | $5.39 | $12.42 | 5-9 |
 | Printify | $5.15 | $7.79 | $12.94 | 5-10 |
-| Printful | $8.25 | $5.39 | $13.64 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/poster-matte
 
