@@ -2,7 +2,7 @@
 
 > What one print-on-demand item costs printed and delivered, supplier by supplier, for 25 product types and 46 exact blank models sellers search (Comfort Colors 1717, Bella+Canvas 3001, Gildan 18500, Stanley/Stella and more), with business days to a US door, delivered costs to the UK, EU, Canada and Australia, and the list price that keeps 30% after Etsy's fees. Free to use under CC BY 4.0 with attribution to BestPrintOnDemand (https://bestprintondemand.co/print-on-demand-benchmark-2027).
 
-Prices read: 2026-12-22. Abroad costs read 2026-12-22, ECB rates of 2026-12-21; markets: UK, Canada, Australia, Europe.
+Prices read: 2026-12-23. Abroad costs read 2026-12-22, ECB rates of 2026-12-21; markets: UK, Canada, Australia, Europe.
 
 - Page: https://bestprintondemand.co/print-on-demand-benchmark-2027
 - Exact blanks hub: https://bestprintondemand.co/blanks
@@ -15,30 +15,30 @@ Prices read: 2026-12-22. Abroad costs read 2026-12-22, ECB rates of 2026-12-21; 
 
 | Product type | Blank and print | Cheapest US delivered | Median of suppliers | Suppliers compared | Fastest to a US door | Price for 30% on Etsy | UK | EU | Canada | Australia |
 |---|---|---|---|---|---|---|---|---|---|---|
-| T-Shirts | Bella+Canvas 3001, DTG | $16.08 (Gelato) | $19.41 | 6 | 5-11 days (Printful) | $27.33 | £10.12 | €16.44 | C$30.24 | A$33.55 |
-| Stickers | print and cut | $6.57 (Printify) | $6.90 | 2 | 5-9 days (Printful) | $11.61 | n/a | n/a | n/a | n/a |
-| Hats | Yupoong 6245CM, embroidery | $18.69 (Gelato) | $20.03 | 3 | 5-11 days (Printful) | $31.64 | £20.30 | €24.42 | C$31.30 | A$48.53 |
-| Phone Cases | sublimation | $15.19 (Gelato) | $16.87 | 3 | 5-9 days (Printful) | $25.86 | £14.12 | €17.73 | C$30.08 | A$37.73 |
-| Posters | giclée print | $11.75 (Gelato) | $12.42 | 3 | 5-9 days (Printful) | $20.17 | £10.53 | €11.67 | C$22.47 | A$23.12 |
+| T-Shirts | Bella+Canvas 3001, DTG | $16.08 (Gelato) | $19.41 | 6 | 5-11 days (Printful) | $27.33 | £10.12 | €15.82 | C$29.60 | A$33.55 |
+| Stickers | print and cut | $6.57 (Printify) | $6.90 | 2 | 5-9 days (Printful) | $11.61 | £5.51 | €6.11 | C$10.72 | A$14.10 |
+| Hats | Yupoong 6245CM, embroidery | $18.69 (Gelato) | $20.03 | 3 | 5-11 days (Printful) | $31.64 | £17.63 | €19.14 | C$31.30 | A$35.53 |
+| Phone Cases | sublimation | $15.19 (Gelato) | $16.87 | 3 | 5-9 days (Printful) | $25.86 | £14.12 | €17.73 | C$30.08 | A$37.24 |
+| Posters | giclée print | $11.75 (Gelato) | $12.26 | 3 | 5-9 days (Printful) | $20.17 | £9.67 | €11.17 | C$19.01 | A$23.12 |
 | Hoodies | Gildan 18500, DTG | $29.05 (Printify) | $30.60 | 4 | 5-10 days (Printify) | $48.77 | £21.23 | €25.36 | C$44.35 | A$50.30 |
 | Mugs | sublimation | $9.14 (Teelaunch) | $12.71 | 5 | 5-9 days (Printful) | $15.86 | £6.89 | €10.08 | C$20.98 | A$26.69 |
-| Socks | sublimation | $12.23 (Printful) | $12.51 | 2 | 5-9 days (Printful) | $20.96 | n/a | n/a | n/a | n/a |
+| Socks | sublimation | $12.23 (Printful) | $12.51 | 2 | 5-9 days (Printful) | $20.96 | £9.17 | €15.50 | n/a | n/a |
 | Tote Bags | DTG | $15.02 (Printify) | $15.22 | 2 | n/a | $25.58 | £14.55 | €17.65 | C$25.35 | A$28.49 |
-| Canvas | giclée print | $20.91 (Printful) | $21.42 | 2 | 5-9 days (Printful) | $35.31 | £15.02 | €17.66 | C$38.21 | A$44.91 |
-| Leggings | cut-and-sew all-over print | $28.97 (Printful) | $36.10 | 2 | 5-9 days (Printful) | $48.63 | £33.18 | n/a | n/a | A$76.56 |
-| Ornaments | sublimation | $12.04 (Printful) | $12.32 | 2 | 5-9 days (Printful) | $20.65 | n/a | n/a | n/a | n/a |
+| Canvas | giclée print | $20.91 (Printful) | $21.42 | 2 | 5-9 days (Printful) | $35.31 | £15.02 | €19.23 | C$35.66 | A$40.43 |
+| Leggings | cut-and-sew all-over print | $28.97 (Printful) | $36.10 | 2 | 5-9 days (Printful) | $48.63 | £24.32 | €29.41 | C$44.92 | A$49.16 |
+| Ornaments | sublimation | $12.04 (Printful) | $12.32 | 2 | 5-9 days (Printful) | $20.65 | £12.54 | €14.76 | C$23.12 | A$24.74 |
 | Wrapping Paper | print | $21.95 (Printify) | $22.36 | 2 | 5-9 days (Printful) | $37.03 | n/a | n/a | n/a | n/a |
 | Christmas Stockings | sublimation | $25.36 (Printful) | $25.84 | 2 | 5-9 days (Printful) | $42.67 | n/a | n/a | n/a | n/a |
 | Christmas Tree Skirts | sublimation | $51.60 (Printify) | $51.87 | 2 | 5-9 days (Printful) | $86.04 | n/a | n/a | n/a | n/a |
 | Gift Bags | print | $11.74 (Printify) | $11.76 | 2 | 5-9 days (Printful) | $20.15 | n/a | n/a | n/a | n/a |
 | Christmas Sweaters | cut-and-sew all-over print | $44.01 (Printful) | $44.01 | 1 | 5-9 days (Printful) | $73.49 | n/a | n/a | n/a | n/a |
-| Blankets | sublimation | $32.21 (Printify) | $35.13 | 2 | 5-9 days (Printful) | $53.99 | n/a | n/a | n/a | n/a |
+| Blankets | sublimation | $31.15 (Printify) | $34.60 | 2 | 5-9 days (Printful) | $52.24 | n/a | €30.63 | n/a | n/a |
 | Sherpa Blankets | sublimation | $41.68 (Printify) | $45.92 | 2 | 5-9 days (Printful) | $69.64 | n/a | n/a | n/a | n/a |
-| Fleece Blankets | sublimation | $35.37 (Printify) | $35.93 | 2 | 5-9 days (Printful) | $59.21 | n/a | n/a | n/a | n/a |
-| Calendars | print | $19.36 (Printify) | $20.11 | 2 | 5-9 days (Printful) | $32.75 | n/a | n/a | n/a | n/a |
+| Fleece Blankets | sublimation | $35.37 (Printify) | $36.18 | 2 | 5-9 days (Printful) | $59.21 | n/a | n/a | n/a | n/a |
+| Calendars | print | $19.36 (Printify) | $20.11 | 2 | 5-9 days (Printful) | $32.75 | £25.39 | €25.93 | C$45.20 | A$62.88 |
 | Desk Calendars | print | $14.75 (Printful) | $14.91 | 2 | 5-9 days (Printful) | $25.13 | n/a | n/a | n/a | n/a |
 | Christmas Cards | print | $7.44 (Printful) | $9.08 | 2 | 5-9 days (Printful) | $13.05 | n/a | n/a | n/a | n/a |
-| Framed Posters | framed print | $43.49 (Printful) | $46.34 | 3 | 5-9 days (Printful) | $72.63 | £25.99 | €33.18 | C$74.16 | A$73.75 |
+| Framed Posters | framed print | $43.49 (Printful) | $46.34 | 3 | 5-9 days (Printful) | $72.63 | £25.99 | €33.18 | C$63.40 | A$71.48 |
 | Spiral Notebooks | print | $17.52 (Printful) | $22.58 | 2 | 5-9 days (Printful) | $29.71 | n/a | n/a | n/a | n/a |
 
 ## Summary by exact blank model (46 blanks)
@@ -50,11 +50,11 @@ Prices read: 2026-12-22. Abroad costs read 2026-12-22, ECB rates of 2026-12-21; 
 | Bella+Canvas 3001T | Toddler T-Shirt | $15.98 (Printify) | $18.09 | 3 | 5-11 days (Printful) | $27.16 |
 | Bella+Canvas 3719 | Unisex Sponge Fleece Hoodie | $40.87 (Printful) | $43.81 | 3 | 5-11 days (Printful) | $68.30 |
 | Bella+Canvas 6400 | Women's Relaxed Tee | $17.75 (Printify) | $19.31 | 3 | 5-11 days (Printful) | $30.09 |
-| Bella+Canvas 7502 | Women's Cropped Hoodie | $42.35 (Printify) | $44.58 | 3 | 5-11 days (Printful) | $70.75 |
+| Bella+Canvas 7502 | Women's Cropped Hoodie | $42.35 (Printify) | $43.00 | 3 | 5-11 days (Printful) | $70.75 |
 | Comfort Colors 1717 | Heavyweight Garment-Dyed Tee | $18.00 (Printify) | $20.78 | 3 | 5-11 days (Printful) | $30.50 |
 | Comfort Colors 3023CL | Women's Boxy Tee | $20.60 (Printful) | $22.36 | 3 | 5-11 days (Printful) | $34.80 |
 | Gildan 18000 | Unisex Crewneck Sweatshirt | $24.26 (Gelato) | $27.06 | 3 | 5-11 days (Printful) | $40.85 |
-| Gildan 18500B | Youth Pullover Hoodie | $24.81 (Printful) | $26.09 | 3 | 5-11 days (Printful) | $41.76 |
+| Gildan 18500B | Youth Pullover Hoodie | $26.09 (Gelato) | $27.24 | 3 | 5-11 days (Printful) | $43.87 |
 | Gildan 5000 | Gildan Classic Tee | $13.90 (Printify) | $14.79 | 3 | 5-10 days (Printify) | $23.72 |
 | Gildan 64000 | Softstyle Tee | $14.98 (Printful) | $15.10 | 3 | 5-11 days (Printful) | $25.51 |
 | Gildan 64000L | Gildan 64000L Women's Softstyle T-Shirt | $14.79 (Printful) | $16.16 | 3 | 5-11 days (Printful) | $25.20 |
@@ -64,7 +64,7 @@ Prices read: 2026-12-22. Abroad costs read 2026-12-22, ECB rates of 2026-12-21; 
 | Next Level 3604 | Cotton Ringer Tee | $20.14 (Printful) | $20.71 | 3 | 5-11 days (Printful) | $34.04 |
 | Next Level 6210 | Next Level 6210 Unisex Fitted CVC T-Shirt | $16.83 (Printful) | $18.09 | 3 | 5-11 days (Printful) | $28.57 |
 | Next Level 6733 | Women's Tri-Blend Racerback Tank | $21.46 (Printify) | $22.26 | 3 | 5-11 days (Printful) | $36.22 |
-| Sport-Tek ST357 | Sport-Tek ST357 Unisex Quarter-Zip Pullover | $29.82 (Printify) | $29.90 | 3 | 5-9 days (Printful) | $50.04 |
+| Sport-Tek ST357 | Sport-Tek ST357 Unisex Quarter-Zip Pullover | $29.09 (Printful) | $29.82 | 3 | 5-9 days (Printful) | $48.83 |
 | AS Colour 5082 | Heavy Faded Oversized Tee | $31.82 (Printful) | $33.57 | 2 | 5-11 days (Printful) | $53.34 |
 | AS Colour 5161 | Relaxed Hoodie | $48.16 (Printful) | $52.46 | 2 | 5-11 days (Printful) | $80.35 |
 | AWDis JH043 | Heavyweight Letterman Jacket | $57.97 (Printify) | $62.43 | 2 | 5-9 days (Printful) | $96.57 |
@@ -84,7 +84,7 @@ Prices read: 2026-12-22. Abroad costs read 2026-12-22, ECB rates of 2026-12-21; 
 | Econscious EC8000 | Organic Cotton Tote Bag | $20.96 (Printful) | $21.09 | 2 | 5-11 days (Printful) | $35.39 |
 | Independent Trading SS4500Z | Unisex Zip Hoodie | $45.54 (Printify) | $45.55 | 2 | 5-11 days (Printful) | $76.02 |
 | Port Authority K500 | Embroidered Polo Shirt | $26.11 (Printful) | $27.24 | 2 | 5-10 days (Printify) | $43.91 |
-| Rabbit Skins 3326 | Toddler Pullover Hoodie | $24.42 (Printful) | $26.78 | 2 | 5-11 days (Printful) | $41.11 |
+| Rabbit Skins 3326 | Toddler Pullover Hoodie | $28.02 (Printful) | $28.58 | 2 | 5-11 days (Printful) | $47.06 |
 | Rabbit Skins 4424 | Infant Bodysuit | $16.12 (Printify) | $16.37 | 2 | 5-11 days (Printful) | $27.39 |
 | Stanley/Stella SASU025 | Organic Oversized Sweatshirt | $49.76 (Printful) | $52.60 | 2 | 5-11 days (Printful) | $83.00 |
 | Stanley/Stella SATU007 | Organic Cotton Tee | $19.91 (Printful) | $20.93 | 2 | 5-11 days (Printful) | $33.66 |
@@ -141,8 +141,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/phone-case
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
 | Gelato | $6.45 | $5.30 | $11.75 | not stated |
+| Printify | $4.87 | $7.39 | $12.26 | not stated |
 | Printful | $7.03 | $5.39 | $12.42 | 5-9 |
-| Printify | $5.15 | $7.79 | $12.94 | 5-10 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/poster-matte
 
@@ -262,7 +262,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/aop-sweatsh
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $11.82 | $20.39 | $32.21 | 6-11 |
+| Printify | $20.36 | $10.79 | $31.15 | 7-12 |
 | Printful | $29.36 | $8.69 | $38.05 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/blanket
@@ -281,7 +281,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/sherpa-blan
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
 | Printify | $24.58 | $10.79 | $35.37 | not stated |
-| Printful | $27.80 | $8.69 | $36.49 | 5-9 |
+| Printful | $27.80 | $9.19 | $36.99 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/fleece-blanket
 
@@ -336,6 +336,6 @@ Every supplier's price for it: https://bestprintondemand.co/products/spiral-note
 - US prices: each product type's reference product as the site's product page compares it; only suppliers pricing the same blank and print method on a fully sourced total are compared (like for like). Delivered = the supplier's price for one item with one print plus its first-item US standard shipping, holiday surcharge included while it runs, before tax.
 - Prices are read hourly from Printful's and Printify's public catalogs, Gelato's quote API and Tapstitch's catalog; others are checked by hand on the supplier's own page, each with its source URL and read date.
 - Days to door = the supplier's own production estimate (Printful's fulfillment times by method, or the Printify print provider's estimate) plus its stated US standard shipping time, in business days. Other suppliers publish no comparable pair and are left blank.
-- Abroad: the cheapest Printify print provider or Gelato option delivered to the UK, Germany (EU), Canada and Australia (in the UK also Inkthreadable, on the blanks it prints), excluding VAT, converted at the European Central Bank reference rate.
+- Abroad: the cheapest Printify print provider, Printful or Gelato option delivered to the UK, Germany (EU), Canada and Australia (in the UK also Inkthreadable, on the blanks it prints), excluding VAT, converted at the European Central Bank reference rate. An option made outside the EU is ranked with the EUR 3 customs duty and EUR 2 handling fee it owes there, which its total leaves out.
 - Price for 30% on Etsy: the lowest list price that keeps 30% of it as profit after Etsy's listing, transaction and payment fees, at the cheapest US delivered cost, with free shipping for the buyer.
 
