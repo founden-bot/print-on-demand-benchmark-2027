@@ -1,8 +1,8 @@
 # 2027 Print-on-Demand Price and Delivery Benchmark
 
-> What one print-on-demand item costs printed and delivered, supplier by supplier, for 25 product types and 45 exact blank models sellers search (Comfort Colors 1717, Bella+Canvas 3001, Gildan 18500, Stanley/Stella and more), with business days to a US door, delivered costs to the UK, EU, Canada and Australia, and the list price that keeps 30% after Etsy's fees. Free to use under CC BY 4.0 with attribution to BestPrintOnDemand (https://bestprintondemand.co/print-on-demand-benchmark-2027).
+> What one print-on-demand item costs printed and delivered, supplier by supplier, for 99 product types and 51 exact blank models sellers search (Comfort Colors 1717, Bella+Canvas 3001, Gildan 18500, Stanley/Stella and more), with business days to a US door, delivered costs to the UK, EU, Canada and Australia, and the list price that keeps 30% after Etsy's fees. Free to use under CC BY 4.0 with attribution to BestPrintOnDemand (https://bestprintondemand.co/print-on-demand-benchmark-2027).
 
-Prices read: 2026-12-24. Abroad costs read 2026-12-22, ECB rates of 2026-12-21; markets: UK, Canada, Australia, Europe.
+Prices read: 2026-12-25. Abroad costs read 2026-12-22, ECB rates of 2026-12-21; markets: UK, Canada, Australia, Europe.
 
 - Page: https://bestprintondemand.co/print-on-demand-benchmark-2027
 - Exact blanks hub: https://bestprintondemand.co/blanks
@@ -18,10 +18,10 @@ Prices read: 2026-12-24. Abroad costs read 2026-12-22, ECB rates of 2026-12-21; 
 | T-Shirts | Bella+Canvas 3001, DTG | $16.08 (Gelato) | $19.41 | 6 | 5-11 days (Printful) | $27.33 | £10.12 | €15.82 | C$29.60 | A$33.55 |
 | Stickers | print and cut | $6.57 (Printify) | $6.90 | 2 | 5-9 days (Printful) | $11.61 | £5.51 | €6.11 | C$10.72 | A$14.10 |
 | Hats | Yupoong 6245CM, embroidery | $18.69 (Gelato) | $20.03 | 3 | 5-11 days (Printful) | $31.64 | £17.63 | €19.14 | C$31.30 | A$35.53 |
-| Phone Cases | sublimation | $15.19 (Gelato) | $16.87 | 3 | 5-9 days (Printful) | $25.86 | £14.12 | €17.73 | C$30.08 | A$37.24 |
+| Phone Cases | sublimation | $15.19 (Gelato) | $16.94 | 4 | 5-9 days (Printful) | $25.86 | £14.12 | €17.73 | C$30.08 | A$37.24 |
 | Posters | giclée print | $11.75 (Gelato) | $12.26 | 3 | 5-9 days (Printful) | $20.17 | £9.67 | €11.17 | C$19.01 | A$23.12 |
 | Hoodies | Gildan 18500, DTG | $29.05 (Printify) | $30.60 | 4 | 5-10 days (Printify) | $48.77 | £21.23 | €25.36 | C$44.35 | A$50.30 |
-| Mugs | sublimation | $9.14 (Teelaunch) | $12.71 | 5 | 5-9 days (Printful) | $15.86 | £6.89 | €10.08 | C$20.98 | A$26.69 |
+| Mugs | sublimation | $9.14 (Teelaunch) | $12.46 | 6 | 5-9 days (Printful) | $15.86 | £6.89 | €10.08 | C$20.98 | A$26.69 |
 | Socks | sublimation | $12.23 (Printful) | $12.51 | 2 | 5-9 days (Printful) | $20.96 | £9.17 | €15.50 | n/a | n/a |
 | Tote Bags | DTG | $15.02 (Printify) | $15.22 | 2 | n/a | $25.58 | £14.55 | €17.65 | C$25.35 | A$28.49 |
 | Canvas | giclée print | $20.91 (Printful) | $21.42 | 2 | 5-9 days (Printful) | $35.31 | £15.02 | €19.23 | C$35.66 | A$40.43 |
@@ -32,7 +32,7 @@ Prices read: 2026-12-24. Abroad costs read 2026-12-22, ECB rates of 2026-12-21; 
 | Christmas Tree Skirts | sublimation | $51.60 (Printify) | $51.87 | 2 | 5-9 days (Printful) | $86.04 | n/a | n/a | n/a | n/a |
 | Gift Bags | print | $11.74 (Printify) | $11.76 | 2 | 5-9 days (Printful) | $20.15 | n/a | n/a | n/a | n/a |
 | Christmas Sweaters | cut-and-sew all-over print | $44.01 (Printful) | $44.01 | 1 | 5-9 days (Printful) | $73.49 | n/a | n/a | n/a | n/a |
-| Blankets | sublimation | $31.15 (Printify) | $34.60 | 2 | 5-9 days (Printful) | $52.24 | n/a | €30.63 | n/a | n/a |
+| Blankets | sublimation | $25.18 (PrintKK) | $31.15 | 3 | 5-9 days (Printful) | $42.37 | n/a | €30.63 | n/a | n/a |
 | Sherpa Blankets | sublimation | $41.68 (Printify) | $45.92 | 2 | 5-9 days (Printful) | $69.64 | n/a | n/a | n/a | n/a |
 | Fleece Blankets | sublimation | $35.37 (Printify) | $36.18 | 2 | 5-9 days (Printful) | $59.21 | n/a | n/a | n/a | n/a |
 | Calendars | print | $19.36 (Printify) | $20.11 | 2 | 5-9 days (Printful) | $32.75 | £25.39 | €25.93 | C$45.20 | A$62.88 |
@@ -40,17 +40,91 @@ Prices read: 2026-12-24. Abroad costs read 2026-12-22, ECB rates of 2026-12-21; 
 | Christmas Cards | print | $7.44 (Printful) | $9.08 | 2 | 5-9 days (Printful) | $13.05 | n/a | n/a | n/a | n/a |
 | Framed Posters | framed print | $43.49 (Printful) | $46.34 | 3 | 5-9 days (Printful) | $72.63 | £25.99 | €33.18 | C$63.40 | A$71.48 |
 | Spiral Notebooks | print | $17.52 (Printful) | $22.58 | 2 | 5-9 days (Printful) | $29.71 | n/a | n/a | n/a | n/a |
+| All-Over Print Hoodies | cut-and-sew all-over print | $49.44 (Printful) | $59.83 | 2 | 5-9 days (Printful) | $82.47 | n/a | n/a | n/a | n/a |
+| Pajama Pants | cut-and-sew all-over print | $39.60 (Printify) | $39.60 | 1 | n/a | $66.20 | n/a | n/a | n/a | n/a |
+| Robes | DTF | $33.25 (Printify) | $33.25 | 1 | n/a | $55.71 | n/a | n/a | n/a | n/a |
+| Puffer Jackets | cut-and-sew all-over print | $73.19 (Printify) | $73.19 | 1 | 5-10 days (Printify) | $121.72 | n/a | n/a | n/a | n/a |
+| Hawaiian Shirts | cut-and-sew all-over print | $48.33 (Printify) | $48.33 | 1 | 5-10 days (Printify) | $80.63 | n/a | n/a | n/a | n/a |
+| Baseball Jerseys | cut-and-sew all-over print | $37.16 (Printify) | $39.44 | 2 | 5-9 days (Printful) | $62.17 | n/a | n/a | n/a | n/a |
+| Sports Jerseys | cut-and-sew all-over print | $33.03 (Printify) | $34.64 | 2 | 5-9 days (Printful) | $55.34 | n/a | n/a | n/a | n/a |
+| Hockey Jerseys | cut-and-sew all-over print | $38.59 (Printful) | $38.59 | 1 | 5-9 days (Printful) | $64.53 | n/a | n/a | n/a | n/a |
+| Denim Jackets | DTG | $55.86 (Printful) | $55.86 | 1 | 5-11 days (Printful) | $93.08 | n/a | n/a | n/a | n/a |
+| Rash Guards | cut-and-sew all-over print | $40.41 (Printful) | $40.41 | 1 | 5-9 days (Printful) | $67.54 | n/a | n/a | n/a | n/a |
+| Toddler Sweatshirts | Rabbit Skins 3317, DTF | $25.68 (Printify) | $25.68 | 1 | 7-12 days (Printify) | $43.20 | n/a | n/a | n/a | n/a |
+| Performance Shirts | Sport-Tek ST350, DTF | $23.50 (Printify) | $23.50 | 1 | n/a | $39.59 | n/a | n/a | n/a | n/a |
+| Comfort Colors Sweatshirts | Comfort Colors 1566, DTG | $39.78 (Printful) | $40.13 | 2 | 5-11 days (Printful) | $66.50 | n/a | n/a | n/a | n/a |
+| Comfort Colors Hoodies | Comfort Colors 1567, DTG | $47.20 (Printify) | $48.57 | 2 | 5-11 days (Printful) | $78.77 | n/a | n/a | n/a | n/a |
+| Comfort Colors Long Sleeves | Comfort Colors 6014, DTG | $25.36 (Printful) | $26.52 | 2 | 5-11 days (Printful) | $42.67 | n/a | n/a | n/a | n/a |
+| Dog Collars | sublimation | $19.13 (Printify) | $19.13 | 1 | n/a | $32.37 | n/a | n/a | n/a | n/a |
+| Dog Leashes | UV print | $25.34 (Printify) | $25.34 | 1 | n/a | $42.63 | n/a | n/a | n/a | n/a |
+| Dog Hoodies | Portman & Pooch PP002, DTG | $43.77 (Printify) | $43.77 | 1 | n/a | $73.10 | n/a | n/a | n/a | n/a |
+| Temporary Tattoos | UV print | $16.78 (Printify) | $16.78 | 1 | 7-12 days (Printify) | $28.48 | n/a | n/a | n/a | n/a |
+| Bookmarks | sublimation | $12.57 (Printify) | $12.57 | 1 | n/a | $21.53 | n/a | n/a | n/a | n/a |
+| Coloring Books | print | $14.72 (Printify) | $14.74 | 2 | 5-9 days (Printful) | $25.08 | n/a | n/a | n/a | n/a |
+| Board Books | print | $23.42 (Printful) | $25.70 | 2 | 5-9 days (Printful) | $39.46 | n/a | n/a | n/a | n/a |
+| Necklaces | sublimation | $19.76 (Printify) | $19.76 | 1 | n/a | $33.41 | n/a | n/a | n/a | n/a |
+| Makeup Bags | DTG | $26.57 (Printify) | $26.57 | 1 | n/a | $44.67 | n/a | n/a | n/a | n/a |
+| Zipper Pouches | sublimation | $13.50 (Printify) | $13.50 | 1 | n/a | $23.06 | n/a | n/a | n/a | n/a |
+| Sling Bags | Comfort Colors CCSB0, embroidery | $31.54 (Printify) | $31.54 | 1 | n/a | $52.88 | n/a | n/a | n/a | n/a |
+| Suitcases | sublimation | $190.08 (Printful) | $196.47 | 2 | 5-9 days (Printful) | $314.93 | n/a | n/a | n/a | n/a |
+| Visors | Flexfit 8110, embroidery | $23.44 (Printful) | $23.44 | 1 | 5-11 days (Printful) | $39.49 | n/a | n/a | n/a | n/a |
+| Slippers | sublimation | $22.24 (Printify) | $22.24 | 1 | 6-11 days (Printify) | $37.51 | n/a | n/a | n/a | n/a |
+| Slides | sublimation | $46.54 (Printify) | $46.54 | 1 | 4-10 days (Printify) | $77.67 | n/a | n/a | n/a | n/a |
+| Scarves | sublimation | $31.13 (Printify) | $31.13 | 1 | n/a | $52.20 | n/a | n/a | n/a | n/a |
+| Ties | sublimation | $18.67 (Printify) | $18.67 | 1 | n/a | $31.61 | n/a | n/a | n/a | n/a |
+| Lunch Bags | sublimation | $31.79 (Printify) | $31.79 | 1 | n/a | $53.29 | n/a | n/a | n/a | n/a |
+| Car Mats | sublimation | $87.91 (Printify) | $87.91 | 1 | n/a | $146.05 | n/a | n/a | n/a | n/a |
+| Golf Balls | sublimation | $31.82 (Printify) | $31.82 | 1 | n/a | $53.34 | n/a | n/a | n/a | n/a |
+| Golf Towels | sublimation | $16.78 (Printify) | $16.78 | 1 | n/a | $28.48 | n/a | n/a | n/a | n/a |
+| Bumper Stickers | UV print | $10.38 (Printify) | $10.38 | 1 | n/a | $17.91 | n/a | n/a | n/a | n/a |
+| License Plates | sublimation | $17.65 (Printify) | $17.67 | 2 | 5-9 days (Printful) | $29.92 | n/a | n/a | n/a | n/a |
+| MacBook Cases | UV print | $34.30 (Printify) | $34.30 | 1 | n/a | $57.44 | n/a | n/a | n/a | n/a |
+| Kindle Cases | UV print | $23.69 (Printify) | $24.01 | 2 | 5-9 days (Printful) | $39.91 | n/a | n/a | n/a | n/a |
+| iPad Cases | UV print | $33.71 (Printify) | $33.71 | 1 | n/a | $56.47 | n/a | n/a | n/a | n/a |
+| Phone Grips | sublimation | $20.02 (Printify) | $20.02 | 1 | n/a | $33.84 | n/a | n/a | n/a | n/a |
+| MagSafe Wallets | UV print | $24.94 (Printify) | $24.94 | 1 | n/a | $41.97 | n/a | n/a | n/a | n/a |
+| Watch Bands | sublimation | $27.41 (Printify) | $27.41 | 1 | n/a | $46.05 | n/a | n/a | n/a | n/a |
+| Neck Gaiters | sublimation | $15.44 (Printful) | $16.15 | 2 | 5-9 days (Printful) | $26.27 | n/a | n/a | n/a | n/a |
+| Bandanas | cut-and-sew all-over print | $15.44 (Printful) | $15.44 | 1 | 5-9 days (Printful) | $26.27 | n/a | n/a | n/a | n/a |
+| Notepads | print | $9.75 (Printful) | $9.75 | 1 | 5-9 days (Printful) | $16.86 | n/a | n/a | n/a | n/a |
+| Umbrellas | sublimation | $40.02 (Printify) | $40.02 | 1 | 5-10 days (Printify) | $66.90 | n/a | n/a | n/a | n/a |
+| Compact Mirrors | sublimation | $19.74 (Printify) | $19.74 | 1 | n/a | $33.38 | n/a | n/a | n/a | n/a |
+| Teddy Bears | sublimation | $33.42 (Printful) | $33.42 | 1 | 5-9 days (Printful) | $55.99 | n/a | n/a | n/a | n/a |
+| 40 oz Tumblers | laser engraving | $40.26 (Printify) | $40.26 | 1 | 7-12 days (Printify) | $67.29 | n/a | n/a | n/a | n/a |
+| Color-Changing Mugs | sublimation | $16.72 (Printify) | $16.72 | 1 | n/a | $28.39 | n/a | n/a | n/a | n/a |
+| Glass Mugs | sublimation | $25.49 (Printify) | $25.49 | 1 | n/a | $42.88 | n/a | n/a | n/a | n/a |
+| Beer Steins | sublimation | $31.49 (Printify) | $31.49 | 1 | 4-10 days (Printify) | $52.80 | n/a | n/a | n/a | n/a |
+| Shot Glasses | sublimation | $16.92 (Printify) | $16.92 | 1 | 6-11 days (Printify) | $28.72 | n/a | n/a | n/a | n/a |
+| Woven Blankets | weaving | $48.31 (Printify) | $48.31 | 1 | 4-10 days (Printify) | $80.60 | n/a | n/a | n/a | n/a |
+| Hooded Blankets | sublimation | $77.19 (Printify) | $77.19 | 1 | n/a | $128.34 | n/a | n/a | n/a | n/a |
+| Baby Blankets | sublimation | $26.04 (Printify) | $26.04 | 1 | n/a | $43.79 | n/a | n/a | n/a | n/a |
+| Swaddle Blankets | sublimation | $34.10 (Printify) | $34.10 | 1 | n/a | $57.11 | n/a | n/a | n/a | n/a |
+| Curtains | sublimation | $50.95 (Printful) | $51.14 | 2 | 5-9 days (Printful) | $84.96 | n/a | n/a | n/a | n/a |
+| Flags | sublimation | $28.34 (Printful) | $32.99 | 2 | 5-9 days (Printful) | $47.59 | n/a | n/a | n/a | n/a |
+| Outdoor Pillows | cut-and-sew all-over print | $29.67 (Printful) | $30.15 | 2 | 5-9 days (Printful) | $49.79 | n/a | n/a | n/a | n/a |
+| Custom-Shaped Pillows | cut-and-sew all-over print | $21.10 (Printful) | $21.10 | 1 | 5-9 days (Printful) | $35.62 | n/a | n/a | n/a | n/a |
+| Body Pillows | sublimation | $76.45 (Printify) | $76.45 | 1 | n/a | $127.11 | n/a | n/a | n/a | n/a |
+| Yard Signs | print | $39.62 (Printify) | $39.62 | 1 | n/a | $66.24 | n/a | n/a | n/a | n/a |
+| Serving Trays | sublimation | $70.08 (Printify) | $70.08 | 1 | n/a | $116.58 | n/a | n/a | n/a | n/a |
+| Glass Ornaments | UV print | $11.88 (Printify) | $11.88 | 1 | 5-10 days (Printify) | $20.39 | n/a | n/a | n/a | n/a |
+| Snow Globes | UV print | $25.48 (Printify) | $25.48 | 1 | 7-12 days (Printify) | $42.86 | n/a | n/a | n/a | n/a |
+| Oven Mitts | sublimation | $27.66 (Printify) | $27.66 | 1 | n/a | $46.47 | n/a | n/a | n/a | n/a |
+| Wallpaper | UV print | $71.51 (Printify) | $71.51 | 1 | n/a | $118.95 | n/a | n/a | n/a | n/a |
+| Metal Signs | print | $36.13 (Printify) | $36.13 | 1 | n/a | $60.47 | n/a | n/a | n/a | n/a |
+| Wood Signs | UV print | $40.44 (Printify) | $40.44 | 1 | n/a | $67.59 | n/a | n/a | n/a | n/a |
+| Foam Boards | print | $49.67 (Printify) | $49.67 | 1 | n/a | $82.85 | n/a | n/a | n/a | n/a |
+| Wall Decals | print | $24.86 (Printify) | $24.86 | 1 | n/a | $41.84 | n/a | n/a | n/a | n/a |
 
-## Summary by exact blank model (45 blanks)
+## Summary by exact blank model (51 blanks)
 
 | Blank model | Product | Cheapest US delivered | Median | Suppliers | Fastest to a US door | Price for 30% on Etsy |
 |---|---|---|---|---|---|---|
 | Bella+Canvas 3001 | Unisex Staple T-Shirt | $16.08 (Gelato) | $17.27 | 9 | 5-11 days (Printful) | $27.33 |
 | Gildan 18500 | Unisex Pullover Hoodie | $29.05 (Printify) | $30.69 | 6 | 5-10 days (Printify) | $48.77 |
+| Gildan 5000 | Gildan Classic Tee | $9.90 (PrintKK) | $14.79 | 5 | 5-10 days (Printify) | $17.11 |
 | Comfort Colors 1717 | Heavyweight Garment-Dyed Tee | $18.00 (Printify) | $20.28 | 4 | 5-11 days (Printful) | $30.50 |
 | Gildan 18000 | Unisex Crewneck Sweatshirt | $24.26 (Gelato) | $26.60 | 4 | 5-11 days (Printful) | $40.85 |
 | Gildan 18500B | Youth Pullover Hoodie | $26.09 (Gelato) | $27.83 | 4 | 5-11 days (Printful) | $43.87 |
-| Gildan 5000 | Gildan Classic Tee | $13.90 (Printify) | $14.88 | 4 | 5-10 days (Printify) | $23.72 |
 | Bella+Canvas 3001T | Toddler T-Shirt | $15.98 (Printify) | $18.09 | 3 | 5-11 days (Printful) | $27.16 |
 | Bella+Canvas 3001Y | Youth T-Shirt | $16.89 (CustomCat) | $17.01 | 3 | 5-11 days (Printful) | $28.67 |
 | Bella+Canvas 3005 | Unisex V-Neck Tee | $19.91 (Printify) | $20.71 | 3 | 5-11 days (Printful) | $33.66 |
@@ -75,12 +149,18 @@ Prices read: 2026-12-24. Abroad costs read 2026-12-22, ECB rates of 2026-12-21; 
 | AS Colour 5161 | Relaxed Hoodie | $48.16 (Printful) | $52.46 | 2 | 5-11 days (Printful) | $80.35 |
 | AWDis JH043 | Heavyweight Letterman Jacket | $57.97 (Printify) | $62.43 | 2 | 5-9 days (Printful) | $96.57 |
 | Bella+Canvas 3483 | Unisex Muscle Tank | $20.82 (Printify) | $21.39 | 2 | 5-11 days (Printful) | $35.16 |
+| Bella+Canvas 3501Y | Youth Long Sleeve Tee | $21.91 (Printful) | $22.83 | 2 | 5-11 days (Printful) | $36.96 |
 | Bella+Canvas 3512 | Unisex Jersey Hooded Long Sleeve | $26.41 (Printful) | $26.42 | 2 | 5-11 days (Printful) | $44.40 |
 | Bella+Canvas 4737 | Unisex Heavyweight Sweatpant | $46.42 (Printful) | $49.25 | 2 | 5-11 days (Printful) | $77.48 |
 | Big Accessories BX003 | Bucket Hat | $21.71 (Printful) | $23.01 | 2 | 5-10 days (Printify) | $36.63 |
 | Comfort Colors 1469 | Lightweight Cotton Sweatpants | $39.74 (Printful) | $45.10 | 2 | 5-11 days (Printful) | $66.43 |
+| Comfort Colors 1566 | Garment-Dyed Sweatshirt | $39.78 (Printful) | $40.13 | 2 | 5-11 days (Printful) | $66.50 |
+| Comfort Colors 1567 | Garment-Dyed Hoodie | $47.20 (Printify) | $48.57 | 2 | 5-11 days (Printful) | $78.77 |
+| Comfort Colors 6014 | Garment-Dyed Long Sleeve Tee | $25.36 (Printful) | $26.52 | 2 | 5-11 days (Printful) | $42.67 |
 | Comfort Colors 6030 | Garment-Dyed Pocket Tee | $24.13 (Printify) | $24.71 | 2 | 5-11 days (Printful) | $40.63 |
+| Comfort Colors 9360 | Garment-Dyed Tank Top | $23.78 (Printful) | $24.46 | 2 | 5-11 days (Printful) | $40.05 |
 | Econscious EC8000 | Organic Cotton Tote Bag | $20.96 (Printful) | $21.09 | 2 | 5-11 days (Printful) | $35.39 |
+| Gildan 18000B | Youth Crewneck Sweatshirt | $22.73 (Printful) | $23.88 | 2 | 5-11 days (Printful) | $38.32 |
 | Independent Trading SS4500Z | Unisex Zip Hoodie | $45.54 (Printify) | $45.55 | 2 | 5-11 days (Printful) | $76.02 |
 | Port Authority K500 | Embroidered Polo Shirt | $26.11 (Printful) | $27.24 | 2 | 5-10 days (Printify) | $43.91 |
 | Rabbit Skins 3326 | Toddler Pullover Hoodie | $28.02 (Printful) | $28.58 | 2 | 5-11 days (Printful) | $47.06 |
@@ -131,6 +211,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/dad-hat
 |---|---|---|---|---|
 | Gelato | $10.40 | $4.79 | $15.19 | not stated |
 | Printify | $11.48 | $5.39 | $16.87 | not stated |
+| Podbase | $10.64 | $6.36 | $17.00 | 5-10 |
 | Printful | $14.23 | $5.59 | $19.82 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/phone-case
@@ -161,10 +242,11 @@ Every supplier's price for it: https://bestprintondemand.co/products/pullover-ho
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
 | Teelaunch | $3.65 | $5.49 | $9.14 | not stated |
+| PrintKK | $9.89 | $0.00 | $9.89 | 4-21 |
 | CustomCat | $6.82 | $5.39 | $12.21 | not stated |
 | Printify | $5.02 | $7.69 | $12.71 | 5-10 |
 | Gelato | $6.26 | $6.89 | $13.15 | not stated |
-| Printful | $6.95 | $7.09 | $14.04 | 5-9 |
+| Printful | $6.07 | $7.09 | $13.16 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/mug-11oz
 
@@ -261,6 +343,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/aop-sweatsh
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
+| PrintKK | $25.18 | $0.00 | $25.18 | 9-26 |
 | Printify | $20.36 | $10.79 | $31.15 | 7-12 |
 | Printful | $29.36 | $8.69 | $38.05 | 5-9 |
 
@@ -329,6 +412,613 @@ Every supplier's price for it: https://bestprintondemand.co/products/framed-post
 | Printify | $14.65 | $12.99 | $27.64 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/spiral-notebook
+
+### All-Over Print Hoodies (cut-and-sew all-over print)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printful | $40.75 | $8.69 | $49.44 | 5-9 |
+| Printify | $60.43 | $9.79 | $70.22 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/aop-hoodie
+
+### Pajama Pants (cut-and-sew all-over print)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $32.81 | $6.79 | $39.60 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/pajama-pants
+
+### Robes (DTF)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $24.56 | $8.69 | $33.25 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/satin-robe
+
+### Puffer Jackets (cut-and-sew all-over print)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $62.40 | $10.79 | $73.19 | 5-10 |
+
+Every supplier's price for it: https://bestprintondemand.co/products/puffer-jacket
+
+### Hawaiian Shirts (cut-and-sew all-over print)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $42.04 | $6.29 | $48.33 | 5-10 |
+
+Every supplier's price for it: https://bestprintondemand.co/products/hawaiian-shirt
+
+### Baseball Jerseys (cut-and-sew all-over print)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $30.87 | $6.29 | $37.16 | 5-10 |
+| Printful | $36.36 | $5.35 | $41.71 | 5-9 |
+
+Every supplier's price for it: https://bestprintondemand.co/products/baseball-jersey
+
+### Sports Jerseys (cut-and-sew all-over print)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $26.24 | $6.79 | $33.03 | not stated |
+| Printful | $31.16 | $5.09 | $36.25 | 5-9 |
+
+Every supplier's price for it: https://bestprintondemand.co/products/sports-jersey
+
+### Hockey Jerseys (cut-and-sew all-over print)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printful | $33.24 | $5.35 | $38.59 | 5-9 |
+
+Every supplier's price for it: https://bestprintondemand.co/products/hockey-jersey
+
+### Denim Jackets (DTG)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printful | $41.97 | $13.89 | $55.86 | 5-11 |
+
+Every supplier's price for it: https://bestprintondemand.co/products/denim-jacket
+
+### Rash Guards (cut-and-sew all-over print)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printful | $35.32 | $5.09 | $40.41 | 5-9 |
+
+Every supplier's price for it: https://bestprintondemand.co/products/rash-guard
+
+### Toddler Sweatshirts (Rabbit Skins 3317, DTF)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $19.89 | $5.79 | $25.68 | 7-12 |
+
+Every supplier's price for it: https://bestprintondemand.co/products/toddler-sweatshirt
+
+### Performance Shirts (Sport-Tek ST350, DTF)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $18.15 | $5.35 | $23.50 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/performance-tee
+
+### Comfort Colors Sweatshirts (Comfort Colors 1566, DTG)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printful | $30.59 | $9.19 | $39.78 | 5-11 |
+| Printify | $31.29 | $9.19 | $40.48 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/garment-dye-sweatshirt
+
+### Comfort Colors Hoodies (Comfort Colors 1567, DTG)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $38.01 | $9.19 | $47.20 | 6-11 |
+| Printful | $40.75 | $9.19 | $49.94 | 5-11 |
+
+Every supplier's price for it: https://bestprintondemand.co/products/garment-dye-hoodie
+
+### Comfort Colors Long Sleeves (Comfort Colors 6014, DTG)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printful | $20.01 | $5.35 | $25.36 | 5-11 |
+| Printify | $22.32 | $5.35 | $27.67 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/garment-dye-long-sleeve
+
+### Dog Collars (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $13.04 | $6.09 | $19.13 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/pet-collar
+
+### Dog Leashes (UV print)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $17.65 | $7.69 | $25.34 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/pet-leash
+
+### Dog Hoodies (Portman & Pooch PP002, DTG)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $37.48 | $6.29 | $43.77 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/pet-hoodie
+
+### Temporary Tattoos (UV print)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $9.19 | $7.59 | $16.78 | 7-12 |
+
+Every supplier's price for it: https://bestprintondemand.co/products/temporary-tattoos
+
+### Bookmarks (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $6.08 | $6.49 | $12.57 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/bookmark
+
+### Coloring Books (print)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $8.13 | $6.59 | $14.72 | not stated |
+| Printful | $8.16 | $6.59 | $14.75 | 5-9 |
+
+Every supplier's price for it: https://bestprintondemand.co/products/coloring-book
+
+### Board Books (print)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printful | $16.83 | $6.59 | $23.42 | 5-9 |
+| Printify | $21.38 | $6.59 | $27.97 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/board-book
+
+### Necklaces (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $13.47 | $6.29 | $19.76 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/necklace
+
+### Makeup Bags (DTG)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $21.22 | $5.35 | $26.57 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/makeup-bag
+
+### Zipper Pouches (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $8.15 | $5.35 | $13.50 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/accessory-pouch
+
+### Sling Bags (Comfort Colors CCSB0, embroidery)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $25.05 | $6.49 | $31.54 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/sling-bag
+
+### Suitcases (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printful | $132.79 | $57.29 | $190.08 | 5-9 |
+| Printify | $147.76 | $55.09 | $202.85 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/suitcase
+
+### Visors (Flexfit 8110, embroidery)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printful | $18.35 | $5.09 | $23.44 | 5-11 |
+
+Every supplier's price for it: https://bestprintondemand.co/products/visor
+
+### Slippers (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $9.85 | $12.39 | $22.24 | 6-11 |
+
+Every supplier's price for it: https://bestprintondemand.co/products/slippers
+
+### Slides (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $36.95 | $9.59 | $46.54 | 4-10 |
+
+Every supplier's price for it: https://bestprintondemand.co/products/slides
+
+### Scarves (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $24.34 | $6.79 | $31.13 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/scarf
+
+### Ties (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $12.38 | $6.29 | $18.67 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/necktie
+
+### Lunch Bags (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $24.60 | $7.19 | $31.79 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/lunch-bag
+
+### Car Mats (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $67.82 | $20.09 | $87.91 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/car-mats
+
+### Golf Balls (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $21.73 | $10.09 | $31.82 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/golf-balls
+
+### Golf Towels (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $10.79 | $5.99 | $16.78 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/golf-towel
+
+### Bumper Stickers (UV print)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $4.69 | $5.69 | $10.38 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/bumper-sticker
+
+### License Plates (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $9.66 | $7.99 | $17.65 | not stated |
+| Printful | $9.69 | $7.99 | $17.68 | 5-9 |
+
+Every supplier's price for it: https://bestprintondemand.co/products/license-plate
+
+### MacBook Cases (UV print)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $27.11 | $7.19 | $34.30 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/macbook-case
+
+### Kindle Cases (UV print)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $16.10 | $7.59 | $23.69 | not stated |
+| Printful | $16.13 | $8.19 | $24.32 | 5-9 |
+
+Every supplier's price for it: https://bestprintondemand.co/products/kindle-case
+
+### iPad Cases (UV print)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $27.12 | $6.59 | $33.71 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/ipad-case
+
+### Phone Grips (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $13.93 | $6.09 | $20.02 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/phone-grip
+
+### MagSafe Wallets (UV print)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $18.85 | $6.09 | $24.94 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/magsafe-wallet
+
+### Watch Bands (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $21.32 | $6.09 | $27.41 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/watch-band
+
+### Neck Gaiters (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printful | $10.35 | $5.09 | $15.44 | 5-9 |
+| Printify | $11.46 | $5.39 | $16.85 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/neck-gaiter
+
+### Bandanas (cut-and-sew all-over print)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printful | $10.35 | $5.09 | $15.44 | 5-9 |
+
+Every supplier's price for it: https://bestprintondemand.co/products/bandana
+
+### Notepads (print)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printful | $6.76 | $2.99 | $9.75 | 5-9 |
+
+Every supplier's price for it: https://bestprintondemand.co/products/notepad
+
+### Umbrellas (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $29.23 | $10.79 | $40.02 | 5-10 |
+
+Every supplier's price for it: https://bestprintondemand.co/products/umbrella
+
+### Compact Mirrors (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $12.35 | $7.39 | $19.74 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/compact-mirror
+
+### Teddy Bears (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printful | $26.53 | $6.89 | $33.42 | 5-9 |
+
+Every supplier's price for it: https://bestprintondemand.co/products/teddy-bear
+
+### 40 oz Tumblers (laser engraving)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $29.77 | $10.49 | $40.26 | 7-12 |
+
+Every supplier's price for it: https://bestprintondemand.co/products/tumbler-40oz
+
+### Color-Changing Mugs (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $9.03 | $7.69 | $16.72 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/color-changing-mug
+
+### Glass Mugs (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $17.80 | $7.69 | $25.49 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/glass-mug
+
+### Beer Steins (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $20.80 | $10.69 | $31.49 | 4-10 |
+
+Every supplier's price for it: https://bestprintondemand.co/products/beer-stein
+
+### Shot Glasses (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $9.33 | $7.59 | $16.92 | 6-11 |
+
+Every supplier's price for it: https://bestprintondemand.co/products/shot-glass
+
+### Woven Blankets (weaving)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $37.52 | $10.79 | $48.31 | 4-10 |
+
+Every supplier's price for it: https://bestprintondemand.co/products/woven-blanket
+
+### Hooded Blankets (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $60.10 | $17.09 | $77.19 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/hooded-blanket
+
+### Baby Blankets (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $18.25 | $7.79 | $26.04 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/baby-blanket
+
+### Swaddle Blankets (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $27.31 | $6.79 | $34.10 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/swaddle-blanket
+
+### Curtains (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printful | $39.46 | $11.49 | $50.95 | 5-9 |
+| Printify | $39.43 | $11.89 | $51.32 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/window-curtains
+
+### Flags (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printful | $23.25 | $5.09 | $28.34 | 5-9 |
+| Printify | $28.95 | $8.69 | $37.64 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/flag
+
+### Outdoor Pillows (cut-and-sew all-over print)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printful | $18.18 | $11.49 | $29.67 | 5-9 |
+| Printify | $18.14 | $12.49 | $30.63 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/outdoor-pillow
+
+### Custom-Shaped Pillows (cut-and-sew all-over print)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printful | $14.51 | $6.59 | $21.10 | 5-9 |
+
+Every supplier's price for it: https://bestprintondemand.co/products/custom-shaped-pillow
+
+### Body Pillows (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $58.36 | $18.09 | $76.45 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/body-pillow
+
+### Yard Signs (print)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $22.53 | $17.09 | $39.62 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/yard-sign
+
+### Serving Trays (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $45.69 | $24.39 | $70.08 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/serving-tray
+
+### Glass Ornaments (UV print)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $5.59 | $6.29 | $11.88 | 5-10 |
+
+Every supplier's price for it: https://bestprintondemand.co/products/glass-ornament
+
+### Snow Globes (UV print)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $13.29 | $12.19 | $25.48 | 7-12 |
+
+Every supplier's price for it: https://bestprintondemand.co/products/snow-globe
+
+### Oven Mitts (sublimation)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $21.07 | $6.59 | $27.66 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/oven-mitts
+
+### Wallpaper (UV print)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $57.62 | $13.89 | $71.51 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/wallpaper
+
+### Metal Signs (print)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $17.34 | $18.79 | $36.13 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/metal-sign
+
+### Wood Signs (UV print)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $30.65 | $9.79 | $40.44 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/wood-sign
+
+### Foam Boards (print)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $29.98 | $19.69 | $49.67 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/foam-board
+
+### Wall Decals (print)
+
+| Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
+|---|---|---|---|---|
+| Printify | $18.77 | $6.09 | $24.86 | not stated |
+
+Every supplier's price for it: https://bestprintondemand.co/products/wall-decal
 
 ## Method
 
