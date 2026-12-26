@@ -260,3 +260,27 @@ US local makers: 71 of 71 | EU local makers: 47 (cheaper than cross-border on 40
 - Remote MCP Server (Claude, ChatGPT, Cursor): `https://bestprintondemand.co/mcp` (tool: `get_pod_benchmark_2027`)
 - Editable 2027 Seller Launch & Supplier-Switching Margin Pack ($19 instant download): https://bestprintondemand.co/kit
 - License: [CC BY 4.0](LICENSE)
+
+
+## Shareable 2027 Real Net-Profit Breakdown Cards (Zero Login)
+
+Generate or download live 1200x630 PNG unit-economics breakdown cards splitting exact base garment + print cost, fulfillment shipping, cross-border duty, and itemized Etsy, Shopify, TikTok Shop, and Sellfy fees across wired suppliers:
+
+- **Zero-Login Interactive Calculator:** [bestprintondemand.co/tools/profit-calculator](https://bestprintondemand.co/tools/profit-calculator?utm_source=github&utm_medium=readme&utm_campaign=profit-card-2027)
+- **Live JSON API (keyless, CORS *):** `GET https://bestprintondemand.co/api/v1/net-profit?sku=unisex-tee&retail_price=28&channel=etsy&region=US&monthly_orders=60`
+- **Dynamic PNG Breakdown Card API:** `GET https://bestprintondemand.co/api/profit-card?sku=unisex-tee&channel=etsy-std&region=US&retail=28&orders=60`
+
+### 1. $28 Bella+Canvas 3001 Tee on Etsy Standard (US, Free Shipping)
+![2027 Bella+Canvas 3001 Etsy US Real Net-Profit Breakdown](cards/etsy-bella-canvas-3001-us.png)
+
+### 2. $49 Gildan 18500 Hoodie on Etsy + 15% Offsite Ads (US)
+![2027 Gildan 18500 Hoodie Etsy 15% Offsite Ads Breakdown](cards/etsy-offsite-gildan-18500-hoodie-us.png)
+
+### 3. $38 Heavyweight Streetwear Tee on Shopify Basic (US)
+![2027 Heavyweight Streetwear Tee Shopify US Breakdown](cards/shopify-heavyweight-streetwear-us.png)
+
+### 4. $28 Gildan 5000 Tee on TikTok Shop US (6% Fee)
+![2027 Gildan 5000 Tee TikTok Shop US Breakdown](cards/tiktok-gildan-5000-tee-us.png)
+
+### 5. $22 11oz Ceramic Mug on Etsy UK (Local Inkthreadable vs Cross-Border)
+![2027 UK 11oz Ceramic Mug Etsy Local vs Cross-Border Breakdown](cards/uk-local-11oz-mug-etsy.png)
