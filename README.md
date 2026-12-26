@@ -284,3 +284,24 @@ Generate or download live 1200x630 PNG unit-economics breakdown cards splitting 
 
 ### 5. $22 11oz Ceramic Mug on Etsy UK (Local Inkthreadable vs Cross-Border)
 ![2027 UK 11oz Ceramic Mug Etsy Local vs Cross-Border Breakdown](cards/uk-local-11oz-mug-etsy.png)
+
+---
+
+## European Local-Fulfillment Editions (2027 EU Delivered Costs, Zero Customs Duty)
+
+Every European edition below is priced directly in EUR from EU-local Printify, Gelato, and Printful facilities (verified December 2026, pre-VAT, first-item shipping included):
+
+| Market & Language | Bella+Canvas 3001 Tee (Lowest EU) | Gildan 18500 Hoodie (Lowest EU) | 11oz Ceramic Mug (Lowest EU) | Live Comparison Page |
+|---|---|---|---|---|
+| **Germany (Deutsch)** | EUR 14.44 (Gelato PL) | EUR 23.62 (Printify EU) | EUR 8.92 (Gelato CZ) | [Printful vs. Printify Deutschland 2027](https://bestprintondemand.co/de/printful-vs-printify?utm_source=github&utm_medium=readme&utm_campaign=eu-2027-de) |
+| **France (Francais)** | EUR 14.80 (Gelato FR) | EUR 23.62 (Printify EU) | EUR 10.12 (Gelato FR) | [Printful ou Printify France 2027](https://bestprintondemand.co/fr/printful-vs-printify?utm_source=github&utm_medium=readme&utm_campaign=eu-2027-fr) |
+| **Spain (Espanol)** | EUR 14.70 (Gelato IT) | EUR 23.62 (Printify EU) | EUR 9.62 (Gelato ES) | [Printful o Printify Espana 2027](https://bestprintondemand.co/es/printful-vs-printify?utm_source=github&utm_medium=readme&utm_campaign=eu-2027-es) |
+| **Netherlands (Nederlands)** | EUR 15.62 (Printful EU) | EUR 23.62 (Printify EU) | EUR 10.76 (Printful EU) | [Printful of Printify Nederland 2027](https://bestprintondemand.co/nl/printful-vs-printify?utm_source=github&utm_medium=readme&utm_campaign=eu-2027-nl) |
+| **Italy (Italiano)** | EUR 14.70 (Gelato IT) | EUR 23.62 (Printify EU) | EUR 9.62 (Gelato IT) | [Printful o Printify Italia 2027](https://bestprintondemand.co/it/printful-vs-printify?utm_source=github&utm_medium=readme&utm_campaign=eu-2027-it) |
+| **LATAM & Brazil** | Local & US-routed options | Mexico / Brazil / CO / AR / CL / PE | Full landed breakdowns | [Mexico (ES)](https://bestprintondemand.co/es/print-on-demand-mexico?utm_source=github&utm_medium=readme&utm_campaign=latam-2027) · [Brasil (PT)](https://bestprintondemand.co/pt/print-on-demand-brasil?utm_source=github&utm_medium=readme&utm_campaign=latam-2027) |
+
+![2027 EU Printful vs Printify vs Gelato Germany](cards/bpod-eu-2027-de-printful-vs-printify.png)
+
+## 2027 Print-on-Demand Supplier Awards (Measured by Live Delivered Price, Speed & App Store Rating)
+
+Full methodology, category winners, and free embeddable supplier badges: [2027 Print-on-Demand Awards](https://bestprintondemand.co/print-on-demand-awards?utm_source=github&utm_medium=readme&utm_campaign=awards-2027) · [Embeddable Badges](https://bestprintondemand.co/print-on-demand-awards/badges?utm_source=github&utm_medium=readme&utm_campaign=awards-2027).
