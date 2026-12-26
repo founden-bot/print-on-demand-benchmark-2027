@@ -1,0 +1,758 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>2027 Print-on-Demand Profit, Tariff &amp; Shipping Calculator | BestPrintOnDemand</title>
+  <meta name="description" content="Free standalone 2027 print-on-demand profit margin, US/EU/UK tariff impact, and US shipping-time calculator powered by live hourly supplier prices from BestPrintOnDemand." />
+  <link rel="canonical" href="https://founden-bot.github.io/print-on-demand-benchmark-2027/" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8faf9;
+      --card: #ffffff;
+      --ink: #18181b;
+      --muted: #52525b;
+      --border: #e4e4e7;
+      --primary: #047857;
+      --primary-hover: #065f46;
+      --primary-soft: #ecfdf5;
+      --radius: 12px;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--surface);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px 16px 56px;
+    }
+    header {
+      margin-bottom: 20px;
+    }
+    .kicker {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 10px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(24px, 4vw, 34px);
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+    }
+    .lede {
+      margin: 0;
+      max-width: 700px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .top-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .pill-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 38px;
+      padding: 6px 12px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink);
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    .pill-link:hover { border-color: var(--primary); }
+    .pill-link.primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+    .pill-link.primary:hover { background: var(--primary-hover); }
+
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 6px;
+      background: #f1f5f3;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 5px;
+      margin-bottom: 18px;
+    }
+    @media (max-width: 600px) {
+      .tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    .tab-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      min-height: 40px;
+      padding: 8px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .tab-btn[aria-selected="true"] {
+      background: #ffffff;
+      color: var(--ink);
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+    }
+    .grid-controls {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    @media (max-width: 600px) {
+      .grid-controls { grid-template-columns: 1fr; }
+    }
+    label.field {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    select, input[type="number"] {
+      margin-top: 5px;
+      width: 100%;
+      min-height: 42px;
+      padding: 8px 10px;
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--ink);
+      background: #ffffff;
+      border: 1px solid #d4d4d8;
+      border-radius: 8px;
+    }
+    input[type="number"] { font-family: var(--font-mono); }
+
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 16px;
+    }
+    @media (max-width: 640px) {
+      .kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    .kpi {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+    .kpi .k-label {
+      font-size: 11px;
+      color: var(--muted);
+      margin: 0;
+    }
+    .kpi .k-val {
+      font-family: var(--font-mono);
+      font-size: 18px;
+      font-weight: 700;
+      margin: 2px 0 0;
+      color: var(--ink);
+    }
+
+    .rows {
+      margin-top: 16px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 14px;
+      border-top: 1px solid var(--border);
+      background: #ffffff;
+    }
+    .row:first-child { border-top: 0; }
+    .row.best { background: var(--primary-soft); }
+    .row-main { min-width: 0; flex: 1 1 240px; }
+    .row-title {
+      font-size: 14px;
+      font-weight: 600;
+      margin: 0;
+    }
+    .badge {
+      display: inline-block;
+      margin-left: 6px;
+      padding: 2px 6px;
+      font-size: 10px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      border-radius: 6px;
+      background: #e4e4e7;
+      color: var(--ink);
+    }
+    .row-sub {
+      margin: 2px 0 0;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .row-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .row-num { text-align: right; }
+    .row-num .big {
+      margin: 0;
+      font-family: var(--font-mono);
+      font-size: 15px;
+      font-weight: 700;
+    }
+    .row-num .small {
+      margin: 0;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--muted);
+    }
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 36px;
+      padding: 6px 12px;
+      border-radius: 8px;
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .cta:hover { background: var(--primary-hover); }
+
+    pre {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px;
+      overflow-x: auto;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      line-height: 1.5;
+    }
+    .btn-copy {
+      min-height: 36px;
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #ffffff;
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-copy:hover { border-color: var(--primary); }
+
+    .disclosure {
+      margin-top: 14px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .status-bar {
+      margin-top: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      padding-top: 12px;
+    }
+    .status-bar a { color: var(--ink); }
+    .hidden { display: none !important; }
+    .panel-note {
+      margin: 12px 0 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .slider-box {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="kicker" id="data-status">Open 2027 POD Benchmark &amp; Seller Calculator · CC BY 4.0</span>
+      <h1>2027 Print-on-Demand Profit, Tariff &amp; Shipping Calculator</h1>
+      <p class="lede">
+        Standalone open-source calculator powered by live hourly US and international prices from
+        <strong>BestPrintOnDemand.co</strong>. Compare Etsy, Shopify and TikTok Shop net margins,
+        2027 US/EU/UK cross-border tariff impact, and US supplier order-to-door shipping SLAs.
+      </p>
+      <div class="top-links">
+        <a class="pill-link primary" href="https://bestprintondemand.co/embed?utm_source=github&utm_medium=pages-top" target="_blank" rel="noopener">Embed on your site or Notion</a>
+        <a class="pill-link" href="./pod-profit-tariff-shipping-2027.xlsx" download>Download Excel / Google Sheets (.xlsx)</a>
+        <a class="pill-link" href="https://bestprintondemand.co/print-on-demand-benchmark-2027?utm_source=github&utm_medium=pages-top" target="_blank" rel="noopener">Full 2027 Benchmark Dataset</a>
+        <a class="pill-link" href="https://bestprintondemand.co/kit?utm_source=github&utm_medium=pages-top" target="_blank" rel="noopener">6-File Seller Margin Pack ($19)</a>
+      </div>
+    </header>
+
+    <div class="tabs" role="tablist" aria-label="Calculator tools">
+      <button class="tab-btn" role="tab" aria-selected="true" data-tab="profit">1. Profit Margin</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="tariff">2. 2027 Tariff Impact</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="shipping">3. Shipping Times</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="embed">4. Embed &amp; Sheets</button>
+    </div>
+
+    <main class="card">
+      <!-- TAB 1: PROFIT -->
+      <section id="panel-profit">
+        <div class="grid-controls">
+          <label class="field">
+            Product type (99 tracked POD products)
+            <select id="p-product"></select>
+          </label>
+          <label class="field">
+            Sales channel
+            <select id="p-channel">
+              <option value="etsy">Etsy standard (9.5% + $0.45)</option>
+              <option value="etsy15">Etsy + Offsite Ads 15% (24.5% + $0.45)</option>
+              <option value="etsy12">Etsy + Offsite Ads 12% (21.5% + $0.45)</option>
+              <option value="shopify">Shopify Basic (2.9% + $0.30)</option>
+              <option value="tiktok">TikTok Shop US (6%)</option>
+              <option value="own">Sellfy / WooCommerce / Wix (2.9% + $0.30)</option>
+              <option value="amazon">Amazon Seller (15%)</option>
+            </select>
+          </label>
+          <label class="field">
+            Retail price (USD)
+            <input id="p-retail" type="number" min="5" max="300" step="0.5" value="28" />
+          </label>
+          <label class="field">
+            Monthly orders
+            <input id="p-orders" type="number" min="1" max="5000" step="1" value="50" />
+          </label>
+        </div>
+        <div class="kpi-strip" id="p-kpis"></div>
+        <div class="rows" id="p-rows"></div>
+      </section>
+
+      <!-- TAB 2: TARIFF IMPACT -->
+      <section id="panel-tariff" class="hidden">
+        <div class="grid-controls">
+          <label class="field">
+            Product with international pricing
+            <select id="t-product"></select>
+          </label>
+          <label class="field">
+            Buyer market
+            <select id="t-market">
+              <option value="eu">European Union (5 EUR non-EU parcel duty + handling)</option>
+              <option value="uk">United Kingdom (0 GBP duty up to 135 GBP, 20% VAT)</option>
+              <option value="canada">Canada (local fulfillment avoids border delays)</option>
+              <option value="australia">Australia (local fulfillment cuts international postage)</option>
+              <option value="us">United States (10%-25% added tariff on imported orders)</option>
+            </select>
+          </label>
+          <label class="field">
+            Monthly orders in this market
+            <input id="t-orders" type="number" min="1" max="5000" step="1" value="100" />
+          </label>
+          <label class="field">
+            Retail price (USD equivalent)
+            <input id="t-retail" type="number" min="5" max="300" step="1" value="28" />
+          </label>
+        </div>
+        <div class="kpi-strip" id="t-kpis"></div>
+        <div class="rows" id="t-rows"></div>
+        <p class="panel-note" id="t-note"></p>
+      </section>
+
+      <!-- TAB 3: SHIPPING TIMES -->
+      <section id="panel-shipping" class="hidden">
+        <div class="slider-box">
+          <div>
+            <strong>Buyer delivery window (business days)</strong>
+            <div style="font-size:12px;color:var(--muted);">See which US POD suppliers can print and deliver before your buyer's deadline.</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;">
+            <input id="s-days" type="range" min="3" max="14" value="7" />
+            <strong id="s-days-val" style="font-family:var(--font-mono);min-width:60px;">7d max</strong>
+          </div>
+        </div>
+        <div class="rows" id="s-rows"></div>
+        <p class="panel-note">
+          Need full order-by calendars or live regional carrier rates? Open the
+          <a href="https://bestprintondemand.co/fastest-print-on-demand?utm_source=github&utm_medium=pages-shipping" target="_blank" rel="noopener">US POD Delivery-Time Tracker</a>
+          or the <a href="https://bestprintondemand.co/tools/shipping-calculator?utm_source=github&utm_medium=pages-shipping" target="_blank" rel="noopener">US/UK/EU Shipping &amp; VAT Calculator</a>.
+        </p>
+      </section>
+
+      <!-- TAB 4: EMBED & SHEETS -->
+      <section id="panel-embed" class="hidden">
+        <h2 style="margin:0 0 8px;font-size:18px;">Embed in Shopify, WordPress, Notion or Google Sheets</h2>
+        <p style="margin:0 0 12px;font-size:13px;color:var(--muted);">
+          Drop the live hourly widget into any creator blog, course, Shopify store or Notion workspace. Zero maintenance required.
+        </p>
+
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:14px;">
+          <strong style="font-size:13px;">HTML / WordPress / Webflow / Shopify Liquid iframe (all 3 modes)</strong>
+          <button class="btn-copy" data-copy="code-iframe">Copy HTML</button>
+        </div>
+        <pre id="code-iframe">&lt;iframe
+  src="https://bestprintondemand.co/embed/widget?mode=profit&amp;product=unisex-tee&amp;channel=etsy"
+  width="100%"
+  height="660"
+  style="border:1px solid #e2e8f0;border-radius:12px;max-width:720px;display:block;"
+  loading="lazy"
+  title="2027 POD Profit, Tariff &amp; Shipping Calculator by BestPrintOnDemand"
+&gt;&lt;/iframe&gt;
+&lt;p style="font-size:12px;margin-top:6px;"&gt;Live 2027 POD data by &lt;a href="https://bestprintondemand.co/embed?utm_source=github&amp;utm_medium=embed-snippet" target="_blank" rel="noopener"&gt;BestPrintOnDemand&lt;/a&gt;.&lt;/p&gt;</pre>
+
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:14px;">
+          <strong style="font-size:13px;">Notion /embed URL (paste directly into a Notion /embed block)</strong>
+          <button class="btn-copy" data-copy="code-notion">Copy URL</button>
+        </div>
+        <pre id="code-notion">https://bestprintondemand.co/embed/widget?mode=tariff&amp;region=EU</pre>
+
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:14px;">
+          <strong style="font-size:13px;">Google Sheets live CSV feed formula (auto-updates from live benchmark)</strong>
+          <button class="btn-copy" data-copy="code-sheets">Copy Formula</button>
+        </div>
+        <pre id="code-sheets">=IMPORTDATA("https://bestprintondemand.co/pod-benchmark-2027.csv")</pre>
+
+        <p class="panel-note">
+          Also available: <a href="./pod-profit-tariff-shipping-2027.xlsx" download>Download the 4-tab Excel &amp; Google Sheets calculator (.xlsx)</a>,
+          <a href="https://roan-sovereign-c15.notion.site/Print-on-Demand-Profit-Tracker-43fb822f4d8e81cc9c29c645395b9537" target="_blank" rel="noopener">Duplicate our free Notion POD Profit Tracker</a>, or
+          <a href="https://github.com/founden-bot/print-on-demand-benchmark-2027" target="_blank" rel="noopener">View source &amp; Shopify Liquid section on GitHub</a>.
+        </p>
+      </section>
+
+      <p class="disclosure">
+        Some of the links are from our partners. We might earn a commission if you click one.
+      </p>
+      <div class="status-bar">
+        <span id="meta-line">Loading live 2027 prices from bestprintondemand.co...</span>
+        <span>
+          <a href="https://bestprintondemand.co/print-on-demand-benchmark-2027?utm_source=github&utm_medium=pages-footer" target="_blank" rel="noopener">BestPrintOnDemand 2027 Benchmark</a> ·
+          <a href="https://github.com/founden-bot/print-on-demand-benchmark-2027" target="_blank" rel="noopener">GitHub Repository (CC BY 4.0)</a>
+        </span>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    const CHANNELS = {
+      etsy: { label: "Etsy standard", pct: 0.095, fixed: 0.45 },
+      etsy15: { label: "Etsy + Offsite Ads 15%", pct: 0.245, fixed: 0.45 },
+      etsy12: { label: "Etsy + Offsite Ads 12%", pct: 0.215, fixed: 0.45 },
+      shopify: { label: "Shopify Basic", pct: 0.029, fixed: 0.30 },
+      tiktok: { label: "TikTok Shop US", pct: 0.06, fixed: 0.0 },
+      own: { label: "Sellfy / WooCommerce", pct: 0.029, fixed: 0.30 },
+      amazon: { label: "Amazon Seller", pct: 0.15, fixed: 0.0 }
+    };
+
+    const fmtUsd = (n) => (n < 0 ? "-$" : "$") + Math.abs(n).toFixed(2);
+    const fmtWhole = (n) => (n < 0 ? "-$" : "$") + Math.round(Math.abs(n)).toLocaleString("en-US");
+    const esc = (s) => String(s || "").replace(/[&<>"']/g, (c) => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+
+    let DATA = null;
+
+    async function loadData() {
+      const urls = [
+        "https://bestprintondemand.co/pod-benchmark-2027.json",
+        "./benchmark.json"
+      ];
+      for (const u of urls) {
+        try {
+          const r = await fetch(u, { cache: "no-store" });
+          if (r.ok) {
+            DATA = await r.json();
+            const src = u.startsWith("http") ? "Live API" : "Snapshot";
+            document.getElementById("data-status").textContent =
+              `Open 2027 POD Benchmark · ${DATA.rows.length} products · ${src} (${(DATA.dateModified || "").slice(0, 10)})`;
+            document.getElementById("meta-line").textContent =
+              `Data source: ${src} · ${DATA.rows.length} product types · ${DATA.shippingSpeeds.length} US shipping SLAs · Tariffs verified ${DATA.tariffsRead || "2026-12-25"}`;
+            initUI();
+            return;
+          }
+        } catch (e) {}
+      }
+      document.getElementById("meta-line").textContent = "Could not load benchmark JSON. Visit bestprintondemand.co/print-on-demand-benchmark-2027.";
+    }
+
+    function initUI() {
+      const pSel = document.getElementById("p-product");
+      pSel.innerHTML = DATA.rows.map((r) => `<option value="${esc(r.productKey)}">${esc(r.type)} (${esc(r.basis)})</option>`).join("");
+      const defaultKey = DATA.rows.find((r) => r.productKey === "unisex-tee") ? "unisex-tee" : DATA.rows[0].productKey;
+      pSel.value = defaultKey;
+
+      const tProds = DATA.rows.filter((r) => (r.markets && r.markets.length > 0) || r.productKey === "unisex-tee");
+      const tSel = document.getElementById("t-product");
+      tSel.innerHTML = tProds.map((r) => `<option value="${esc(r.productKey)}">${esc(r.type)}</option>`).join("");
+      const tDef = tProds.find((r) => r.productKey === "mug-11oz") ? "mug-11oz" : tProds[0].productKey;
+      tSel.value = tDef;
+
+      ["p-product", "p-channel", "p-retail", "p-orders"].forEach((id) => {
+        document.getElementById(id).addEventListener("input", renderProfit);
+        document.getElementById(id).addEventListener("change", () => {
+          if (id === "p-product") {
+            const row = DATA.rows.find((r) => r.productKey === pSel.value);
+            if (row && row.etsyPriceFor30PctUsd) {
+              document.getElementById("p-retail").value = Math.round(row.etsyPriceFor30PctUsd);
+            }
+          }
+          renderProfit();
+        });
+      });
+
+      ["t-product", "t-market", "t-orders", "t-retail"].forEach((id) => {
+        document.getElementById(id).addEventListener("input", renderTariff);
+        document.getElementById(id).addEventListener("change", renderTariff);
+      });
+
+      document.getElementById("s-days").addEventListener("input", (e) => {
+        document.getElementById("s-days-val").textContent = `${e.target.value}d max`;
+        renderShipping();
+      });
+
+      renderProfit();
+      renderTariff();
+      renderShipping();
+    }
+
+    function renderProfit() {
+      const key = document.getElementById("p-product").value;
+      const ch = CHANNELS[document.getElementById("p-channel").value] || CHANNELS.etsy;
+      const retail = Number(document.getElementById("p-retail").value) || 28;
+      const orders = Math.max(1, Math.round(Number(document.getElementById("p-orders").value) || 50));
+      const row = DATA.rows.find((r) => r.productKey === key) || DATA.rows[0];
+      const fee = retail * ch.pct + ch.fixed;
+
+      const list = [...row.suppliers].sort((a, b) => a.deliveredUsd - b.deliveredUsd);
+      const best = list[0];
+      const bestNet = retail - fee - best.deliveredUsd;
+      const bestMargin = retail > 0 ? (bestNet / retail) * 100 : 0;
+      const target30 = (best.deliveredUsd + ch.fixed) / (1 - ch.pct - 0.30);
+
+      document.getElementById("p-kpis").innerHTML = `
+        <div class="kpi"><p class="k-label">Channel fee</p><p class="k-val">${fmtUsd(fee)}</p></div>
+        <div class="kpi"><p class="k-label">Top net / order</p><p class="k-val">${fmtUsd(bestNet)}</p></div>
+        <div class="kpi"><p class="k-label">${orders} orders / mo</p><p class="k-val">${fmtWhole(bestNet * orders)}</p></div>
+        <div class="kpi"><p class="k-label">Price for 30% net</p><p class="k-val">${fmtUsd(target30)}</p></div>
+      `;
+
+      document.getElementById("p-rows").innerHTML = list.map((s, idx) => {
+        const net = retail - fee - s.deliveredUsd;
+        const pct = retail > 0 ? Math.round((net / retail) * 100) : 0;
+        const slug = encodeURIComponent(s.supplierSlug);
+        const supUrl = `https://bestprintondemand.co/suppliers/${slug}?utm_source=github&utm_medium=pages-profit&product=${encodeURIComponent(row.productKey)}`;
+        const costDetail = s.baseUsd != null && s.shippingUsd != null
+          ? `${fmtUsd(s.baseUsd)} base + ${fmtUsd(s.shippingUsd)} US ship = ${fmtUsd(s.deliveredUsd)}`
+          : `${fmtUsd(s.deliveredUsd)} US delivered`;
+        const daysInfo = s.daysToDoor ? ` · ${s.daysToDoor.min}-${s.daysToDoor.max}d to door` : "";
+        return `
+          <div class="row ${idx === 0 ? "best" : ""}">
+            <div class="row-main">
+              <p class="row-title">${esc(s.supplier)}${idx === 0 ? '<span class="badge">Lowest cost</span>' : ""}</p>
+              <p class="row-sub">${esc(costDetail + daysInfo)}</p>
+            </div>
+            <div class="row-right">
+              <div class="row-num">
+                <p class="big">${fmtUsd(net)}</p>
+                <p class="small">${pct}% margin · ${fmtWhole(net * orders)}/mo</p>
+              </div>
+              <a class="cta" href="${supUrl}" target="_blank" rel="noopener">Live quotes</a>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function renderTariff() {
+      const key = document.getElementById("t-product").value;
+      const market = document.getElementById("t-market").value;
+      const orders = Math.max(1, Math.round(Number(document.getElementById("t-orders").value) || 100));
+      const retail = Number(document.getElementById("t-retail").value) || 28;
+      const row = DATA.rows.find((r) => r.productKey === key) || DATA.rows[0];
+      const tariffs = DATA.tariffs || {};
+      const euFeeUsd = 5.45; // 5 EUR duty + handling approx USD equivalent at ECB rate
+
+      let kpisHtml = "";
+      let rowsHtml = "";
+      let note = "";
+
+      if (market === "us") {
+        const bestUs = [...row.suppliers].sort((a, b) => a.deliveredUsd - b.deliveredUsd)[0];
+        const lowDuty = retail * ((tariffs.usActiveAddedPct?.low || 10) / 100);
+        const highDuty = retail * ((tariffs.usActiveAddedPct?.high || 12.5) / 100);
+        const chinaProp = retail * 0.20;
+        kpisHtml = `
+          <div class="kpi"><p class="k-label">Local US printer</p><p class="k-val">${fmtUsd(bestUs.deliveredUsd)}</p></div>
+          <div class="kpi"><p class="k-label">Import duty (active)</p><p class="k-val">${fmtUsd(lowDuty)}-${fmtUsd(highDuty)}</p></div>
+          <div class="kpi"><p class="k-label">Proposed China (20%)</p><p class="k-val">${fmtUsd(chinaProp)}/order</p></div>
+          <div class="kpi"><p class="k-label">Annual duty avoided</p><p class="k-val">${fmtWhole(lowDuty * orders * 12)}</p></div>
+        `;
+        const origins = tariffs.usOrigins || [];
+        rowsHtml = origins.map((o, i) => `
+          <div class="row ${i === 0 ? "best" : ""}">
+            <div class="row-main">
+              <p class="row-title">Imported from ${esc(o.origin)}<span class="badge">${o.activeAddedPct}% active</span></p>
+              <p class="row-sub">${esc(o.note || "Added US import tariff on every parcel ($800 de minimis ended)")}${o.proposedPct ? ` · Proposed 2027: ${o.proposedPct}%` : ""}</p>
+            </div>
+            <div class="row-right">
+              <div class="row-num">
+                <p class="big">+${fmtUsd(retail * (o.activeAddedPct / 100))}</p>
+                <p class="small">${fmtWhole(retail * (o.activeAddedPct / 100) * orders * 12)}/yr</p>
+              </div>
+              <a class="cta" href="https://bestprintondemand.co/print-on-demand-tariffs?utm_source=github&utm_medium=pages-tariff" target="_blank" rel="noopener">US local printers</a>
+            </div>
+          </div>
+        `).join("");
+        note = "Orders printed inside the US (Printify US providers, Printful NC/TX/CA, Tapstitch LA, PrintKK Pomona, CustomCat Detroit) owe $0 US import tariff.";
+      } else {
+        const mEntry = (row.markets || []).find((m) => m.market === market);
+        const usBase = row.cheapest.deliveredUsd;
+        const sym = { uk: "GBP ", eu: "EUR ", canada: "CAD ", australia: "AUD " }[market] || "$";
+        const extraBorder = market === "eu" ? euFeeUsd : 0;
+        const crossEst = usBase + extraBorder;
+        const localUsd = mEntry ? mEntry.deliveredUsd : null;
+        const savePerOrder = localUsd != null ? Math.max(0, crossEst - localUsd) : 0;
+
+        kpisHtml = `
+          <div class="kpi"><p class="k-label">Cheapest in ${market.toUpperCase()}</p><p class="k-val">${mEntry ? fmtUsd(mEntry.deliveredUsd) : "Check tool"}</p></div>
+          <div class="kpi"><p class="k-label">Local currency</p><p class="k-val">${mEntry ? esc(sym + mEntry.delivered.toFixed(2)) : "n/a"}</p></div>
+          <div class="kpi"><p class="k-label">Made locally?</p><p class="k-val">${mEntry ? (mEntry.madeLocally ? "Yes ($0 duty)" : "Cross-border") : "Check tool"}</p></div>
+          <div class="kpi"><p class="k-label">Est. annual savings</p><p class="k-val">${market === "eu" && mEntry && mEntry.madeLocally ? fmtWhole(euFeeUsd * orders * 12) : fmtWhole(savePerOrder * orders * 12)}</p></div>
+        `;
+
+        const regionCode = { eu: "EU", uk: "UK", canada: "CA", australia: "AU" }[market];
+        const calcUrl = `https://bestprintondemand.co/tools/shipping-calculator?product=${encodeURIComponent(row.productKey)}&region=${regionCode}&utm_source=github&utm_medium=pages-tariff`;
+        rowsHtml = mEntry ? `
+          <div class="row best">
+            <div class="row-main">
+              <p class="row-title">${esc(mEntry.by)}<span class="badge">${mEntry.madeLocally ? "Local · $0 duty" : "Delivered quote"}</span></p>
+              <p class="row-sub">Delivered in ${market.toUpperCase()}: ${esc(sym + mEntry.delivered.toFixed(2))} (${fmtUsd(mEntry.deliveredUsd)} USD equivalent)</p>
+            </div>
+            <div class="row-right">
+              <div class="row-num">
+                <p class="big">${fmtUsd(mEntry.deliveredUsd)}</p>
+                <p class="small">${mEntry.madeLocally ? "Skips border duty" : "Check local options"}</p>
+              </div>
+              <a class="cta" href="${calcUrl}" target="_blank" rel="noopener">Compare all ${regionCode} suppliers</a>
+            </div>
+          </div>
+        ` : `
+          <div class="row">
+            <div class="row-main">
+              <p class="row-title">Open live ${regionCode} comparison for ${esc(row.type)}</p>
+              <p class="row-sub">See every local UK/EU/CA/AU supplier quote and VAT calculation on BestPrintOnDemand.</p>
+            </div>
+            <div class="row-right">
+              <a class="cta" href="${calcUrl}" target="_blank" rel="noopener">Open ${regionCode} calculator</a>
+            </div>
+          </div>
+        `;
+        note = market === "eu"
+          ? "Non-EU parcels sent to EU buyers face a 5 EUR charge per item kind (3 EUR customs duty + 2 EUR handling). Local EU printers (Printful Latvia/Spain, Gelato EU, Printify EU, Podbase Lithuania) avoid this charge."
+          : "Compare every supplier's local vs cross-border delivered price, VAT impact and fulfillment facility in the live Shipping & Tariff Calculator.";
+      }
+
+      document.getElementById("t-kpis").innerHTML = kpisHtml;
+      document.getElementById("t-rows").innerHTML = rowsHtml;
+      document.getElementById("t-note").textContent = note;
+    }
+
+    function renderShipping() {
+      const maxDays = Number(document.getElementById("s-days").value) || 7;
+      const speeds = DATA.shippingSpeeds || [];
+      const fmtR = (r, u) => r ? (r.min === r.max ? `${r.min} ${u}` : `${r.min}-${r.max} ${u}`) : "See quote";
+
+      document.getElementById("s-rows").innerHTML = speeds.map((s) => {
+        const stdMax = s.standardTotalDays?.max ?? null;
+        const fastMax = s.fastestTotalDays?.max ?? null;
+        const fitsStd = stdMax != null && stdMax <= maxDays;
+        const fitsFast = !fitsStd && fastMax != null && fastMax <= maxDays;
+        const badge = fitsStd ? "Fits standard" : fitsFast ? "Fits express" : "Slower";
+        const url = `https://bestprintondemand.co${s.detailPath}?utm_source=github&utm_medium=pages-shipping`;
+        return `
+          <div class="row ${(fitsStd || fitsFast) ? "best" : ""}">
+            <div class="row-main">
+              <p class="row-title">${esc(s.supplier)}<span class="badge">${badge}</span></p>
+              <p class="row-sub">${esc(s.facilityOrigin)} · Standard: ${esc(fmtR(s.standardTotalDays || s.standardTransitDays, s.unit))} · Fastest: ${esc(fmtR(s.fastestTotalDays, s.unit))}</p>
+              <p style="margin:4px 0 0;font-size:12px;color:var(--muted);">${esc([s.fastestOption, s.note].filter(Boolean).join(" | "))}</p>
+            </div>
+            <div class="row-right">
+              <a class="cta" href="${url}" target="_blank" rel="noopener">Delivery SLA</a>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    // Tabs
+    document.querySelectorAll(".tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const target = btn.dataset.tab;
+        document.querySelectorAll(".tab-btn").forEach((b) => b.setAttribute("aria-selected", String(b === btn)));
+        ["profit", "tariff", "shipping", "embed"].forEach((id) => {
+          document.getElementById("panel-" + id).classList.toggle("hidden", id !== target);
+        });
+      });
+    });
+
+    // Copy buttons
+    document.querySelectorAll(".btn-copy").forEach((btn) => {
+      btn.addEventListener("click", async () => {
+        const text = document.getElementById(btn.dataset.copy).textContent;
+        try {
+          await navigator.clipboard.writeText(text);
+          const orig = btn.textContent;
+          btn.textContent = "Copied!";
+          setTimeout(() => { btn.textContent = orig; }, 1800);
+        } catch (e) {}
+      });
+    });
+
+    loadData();
+  </script>
+</body>
+</html>

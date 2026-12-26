@@ -23,12 +23,13 @@ jobs:
           curl -fsSL -A "$UA" "$base/pod-benchmark-2027.md" -o benchmark.md.new
           python3 -c "import json; d=json.load(open('benchmark.json.new')); assert len(d['rows']) >= 10"
           mv benchmark.json.new benchmark.json
+          cp benchmark.json docs/benchmark.json
           mv benchmark.csv.new benchmark.csv
           mv benchmark.md.new benchmark.md
       - name: Commit when the prices changed
         run: |
           git config user.name "founden-bot"
           git config user.email "founden-bot@users.noreply.github.com"
-          git add benchmark.json benchmark.csv benchmark.md
+          git add benchmark.json docs/benchmark.json benchmark.csv benchmark.md
           git diff --cached --quiet || git commit -m "Refresh benchmark ($(date -u +%Y-%m-%d))"
           git push

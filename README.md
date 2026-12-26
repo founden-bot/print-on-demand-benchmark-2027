@@ -14,6 +14,15 @@ Prices read: 2026-12-25. Tariffs read: 2026-12-25. Abroad costs read 2026-12-22,
 - Full offer-level dataset: https://bestprintondemand.co/data.json
 - Editable Seller Launch & Supplier-Switching Margin Pack ($19 instant download): https://bestprintondemand.co/kit
 
+## Free Interactive Calculators, Embeds & Spreadsheets
+
+Use this open 2027 dataset directly inside your seller workflow or website:
+
+- **Live Standalone Calculator (GitHub Pages):** https://founden-bot.github.io/print-on-demand-benchmark-2027/ (Profit Margin, 2027 US/EU/UK Tariff Impact & US Shipping-Time Comparator powered by live hourly prices)
+- **Free Excel & Google Sheets Calculator (.xlsx):** [`calculators/pod-profit-tariff-shipping-2027.xlsx`](./calculators/pod-profit-tariff-shipping-2027.xlsx) (4 live-formula tabs: Profit Calculator, Tariff Impact, Shipping Times, 99-product Benchmark) + [Google Sheets `IMPORTDATA` formulas](./calculators/google-sheets-formulas.md)
+- **Embeddable 3-Mode Widget (Shopify, WordPress, Webflow, Notion):** https://bestprintondemand.co/embed · [Shopify OS 2.0 Liquid Section](./calculators/shopify-pod-calculator.liquid) · [WordPress & Notion `/embed` Guide](./calculators/wordpress-and-notion-embed.md)
+- **Free Notion Profit Tracker Template:** https://roan-sovereign-c15.notion.site/Print-on-Demand-Profit-Tracker-43fb822f4d8e81cc9c29c645395b9537
+
 ## Key 2027 Findings (Quotable Summary)
 
 - US Unisex T-shirt (Bella+Canvas 3001, DTG): cheapest like-for-like delivered total is $16.08 at Gelato (median $19.30, spread $7.91 across 6 suppliers; Etsy list price for 30% net margin is $27.33).

@@ -1,0 +1,60 @@
+{% comment %}
+  BestPrintOnDemand Live 2027 POD Profit, Tariff & Shipping Calculator Section
+  Drop into your Shopify theme under sections/pod-calculator.liquid and add via Theme Editor.
+  Live prices refresh hourly from https://bestprintondemand.co/embed/widget
+{% endcomment %}
+<section class="bpod-calculator-section" style="max-width:760px;margin:32px auto;padding:0 16px;">
+  {% if section.settings.heading != blank %}
+    <h2 style="margin:0 0 12px;font-size:22px;line-height:1.25;">{{ section.settings.heading | escape }}</h2>
+  {% endif %}
+  <iframe
+    src="https://bestprintondemand.co/embed/widget?mode={{ section.settings.mode }}&amp;product={{ section.settings.product }}&amp;region={{ section.settings.region }}&amp;channel={{ section.settings.channel }}{% if section.settings.compact %}&amp;compact=1{% endif %}{% if section.settings.lock_mode %}&amp;lock=1{% endif %}"
+    width="100%"
+    height="{% if section.settings.compact %}510{% else %}660{% endif %}"
+    style="border:1px solid #e2e8f0;border-radius:12px;display:block;"
+    loading="lazy"
+    title="2027 Print-on-Demand Profit, Tariff &amp; Shipping Calculator"
+  ></iframe>
+  <p style="font-size:12px;margin-top:8px;color:#52525b;">
+    Live 2027 POD costs by
+    <a href="https://bestprintondemand.co/embed?utm_source=shopify-liquid&amp;utm_medium=theme-section" target="_blank" rel="noopener">BestPrintOnDemand</a>.
+  </p>
+</section>
+
+{% schema %}
+{
+  "name": "POD Margin & Tariff Calc",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Section Heading", "default": "2027 POD Profit & Tariff Calculator" },
+    {
+      "type": "select",
+      "id": "mode",
+      "label": "Default Calculator Mode",
+      "default": "profit",
+      "options": [
+        { "value": "profit", "label": "Profit Margin" },
+        { "value": "tariff", "label": "2027 Tariff Impact" },
+        { "value": "shipping", "label": "US Shipping Times" }
+      ]
+    },
+    { "type": "text", "id": "product", "label": "Default Product Slug", "default": "unisex-tee" },
+    {
+      "type": "select",
+      "id": "region",
+      "label": "Default Tariff Market",
+      "default": "EU",
+      "options": [
+        { "value": "EU", "label": "European Union" },
+        { "value": "US", "label": "United States" },
+        { "value": "UK", "label": "United Kingdom" },
+        { "value": "CA", "label": "Canada" },
+        { "value": "AU", "label": "Australia" }
+      ]
+    },
+    { "type": "text", "id": "channel", "label": "Default Sales Channel", "default": "shopify" },
+    { "type": "checkbox", "id": "compact", "label": "Compact height", "default": false },
+    { "type": "checkbox", "id": "lock_mode", "label": "Lock to default mode only", "default": false }
+  ],
+  "presets": [{ "name": "POD Margin & Tariff Calc" }]
+}
+{% endschema %}
