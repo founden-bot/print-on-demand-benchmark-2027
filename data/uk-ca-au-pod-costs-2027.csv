@@ -1,0 +1,1723 @@
+product_key,blank_model,method,market,supplier,provider_name,makes_in_market,base_usd,shipping_usd,delivered_usd,avg_production_days,provider_score,as_of_date
+unisex-tee,Bella+Canvas 3001,DTG,uk,Printify,Shirt Monkey,United Kingdom,12.32,3.59,15.91,1.6,9.3,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,uk,Printify,T Shirt and Sons,United Kingdom,13.12,3.59,16.71,1.3,9.6,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,uk,Printify,Print Clever,United Kingdom,13.17,3.59,16.76,2.3,8.6,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,uk,Printify,Printful,United Kingdom,14.54,4.79,19.33,1.7,8.5,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,uk,Printify,Atelier Katanga,,13.72,7.79,21.51,2.6,7.4,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,uk,Printify,Printify Choice,United Kingdom,11.29,10.39,21.68,2.2,8.9,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,uk,Printify,Textildruck Europa,,13.95,7.79,21.74,1.5,8.4,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,uk,Printify,OPT OnDemand,,14.00,7.79,21.79,1.2,9.2,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,uk,Printify,Stakes Manufacturing,,11.43,10.39,21.82,2.7,7.8,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,uk,Printify,SwiftPOD,,11.75,10.39,22.14,2.5,7.3,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,uk,Printify,Monster Digital,,11.77,10.39,22.16,2.6,8.3,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,uk,Printify,Stacked Commerce,,13.28,10.39,23.67,0.7,9.5,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,uk,Printify,Dimona Tee,,13.38,10.39,23.77,2.4,7.3,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,uk,Printify,Marco Fine Arts,,13.78,10.39,24.17,3.5,8.4,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,uk,Printify,Underground Threads,,13.89,10.39,24.28,3.6,8.3,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,uk,Printify,Fulfill Engine,,14.98,10.39,25.37,2.2,7.6,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,uk,Printify,Duplium,,18.58,11.49,30.07,3,7.7,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,uk,Printify,The Print Bar,,15.06,15.09,30.15,1.7,9.2,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,uk,Gelato,Gelato Local,GB,12.24,4.45,16.69,7,,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,canada,Printify,Printify Choice,Canada,11.29,9.69,20.98,2.2,8.9,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,canada,Printify,Stakes Manufacturing,,11.43,9.69,21.12,2.7,7.8,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,canada,Printify,SwiftPOD,,11.75,9.69,21.44,2.5,7.3,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,canada,Printify,Monster Digital,,11.77,9.69,21.46,2.6,8.3,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,canada,Printify,Print Geek,Canada,15.00,7.09,22.09,2,9.4,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,canada,Printify,Stacked Commerce,,13.28,9.69,22.97,0.7,9.5,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,canada,Printify,Dimona Tee,,13.38,9.69,23.07,2.4,7.3,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,canada,Printify,Marco Fine Arts,,13.78,9.69,23.47,3.5,8.4,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,canada,Printify,Underground Threads,,13.89,9.69,23.58,3.6,8.3,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,canada,Printify,Shirt Monkey,,12.32,11.69,24.01,1.6,9.3,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,canada,Printify,Atelier Katanga,,13.72,10.39,24.11,2.6,7.4,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,canada,Printify,Printful,Canada,14.54,9.69,24.23,1.7,8.5,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,canada,Printify,Fulfill Engine,,14.98,9.69,24.67,2.2,7.6,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,canada,Printify,Print Clever,,13.17,11.69,24.86,2.3,8.6,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,canada,Printify,Textildruck Europa,,13.95,12.99,26.94,1.5,8.4,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,canada,Printify,OPT OnDemand,,14.00,12.99,26.99,1.2,9.2,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,canada,Printify,Duplium,Canada,18.58,8.59,27.17,3,7.7,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,canada,Printify,The Print Bar,,15.06,15.09,30.15,1.7,9.2,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,canada,Printify,T Shirt and Sons,,13.12,23.79,36.91,1.3,9.6,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,australia,Printify,The Print Bar,Australia,15.06,6.69,21.75,1.7,9.2,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,australia,Printify,Atelier Katanga,,13.72,10.39,24.11,2.6,7.4,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,australia,Printify,Printify Choice,Australia,11.29,12.99,24.28,2.2,8.9,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,australia,Printify,Stakes Manufacturing,,11.43,12.99,24.42,2.7,7.8,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,australia,Printify,SwiftPOD,,11.75,12.99,24.74,2.5,7.3,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,australia,Printify,Monster Digital,,11.77,12.99,24.76,2.6,8.3,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,australia,Printify,Shirt Monkey,,12.32,12.99,25.31,1.6,9.3,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,australia,Printify,Print Clever,,13.17,12.99,26.16,2.3,8.6,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,australia,Printify,Stacked Commerce,,13.28,12.99,26.27,0.7,9.5,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,australia,Printify,Dimona Tee,,13.38,12.99,26.37,2.4,7.3,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,australia,Printify,Marco Fine Arts,,13.78,12.99,26.77,3.5,8.4,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,australia,Printify,Underground Threads,,13.89,12.99,26.88,3.6,8.3,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,australia,Printify,Textildruck Europa,,13.95,12.99,26.94,1.5,8.4,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,australia,Printify,OPT OnDemand,,14.00,12.99,26.99,1.2,9.2,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,australia,Printify,Printful,,14.54,12.99,27.53,1.7,8.5,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,australia,Printify,Fulfill Engine,,14.98,12.99,27.97,2.2,7.6,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,australia,Printify,Duplium,,18.58,11.49,30.07,3,7.7,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,australia,Printify,T Shirt and Sons,,13.12,23.79,36.91,1.3,9.6,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,australia,Gelato,Gelato Local,AU,14.22,9.16,23.38,5,,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,europe,Printify,Atelier Katanga,France,13.72,3.89,17.61,2.6,7.4,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,europe,Printify,Textildruck Europa,Germany,13.95,3.89,17.84,1.5,8.4,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,europe,Printify,OPT OnDemand,Czech Republic,14.00,3.99,17.99,1.2,9.2,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,europe,Printify,Printful,Latvia;Spain,14.54,4.99,19.53,1.7,8.5,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,europe,Printify,Printify Choice,Czech Republic;Germany,11.29,10.39,21.68,2.2,8.9,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,europe,Printify,Shirt Monkey,,12.32,11.29,23.61,1.6,9.3,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,europe,Printify,Print Clever,,13.17,11.29,24.46,2.3,8.6,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,europe,Printify,Stakes Manufacturing,,11.43,13.49,24.92,2.7,7.8,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,europe,Printify,SwiftPOD,,11.75,13.49,25.24,2.5,7.3,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,europe,Printify,Monster Digital,,11.77,13.49,25.26,2.6,8.3,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,europe,Printify,T Shirt and Sons,,13.12,13.49,26.61,1.3,9.6,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,europe,Printify,Stacked Commerce,,13.28,13.49,26.77,0.7,9.5,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,europe,Printify,Dimona Tee,,13.38,13.49,26.87,2.4,7.3,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,europe,Printify,Marco Fine Arts,,13.78,13.49,27.27,3.5,8.4,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,europe,Printify,Underground Threads,,13.89,13.49,27.38,3.6,8.3,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,europe,Printify,Fulfill Engine,,14.98,13.49,28.47,2.2,7.6,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,europe,Printify,The Print Bar,,15.06,17.99,33.05,1.7,9.2,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,europe,Printify,Duplium,,18.58,14.49,33.07,3,7.7,2026-12-22
+unisex-tee,Bella+Canvas 3001,DTG,europe,Gelato,Gelato Local,PL,12.53,5.07,17.60,15,,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,uk,Printify,Printful,United Kingdom,19.86,7.29,27.15,1.3,8.5,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,uk,Printify,Atelier Katanga,,23.79,8.09,31.88,5.3,7.4,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,uk,Printify,Shirt Monkey,United Kingdom,27.73,4.69,32.42,2.6,9.3,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,uk,Printify,Textildruck Europa,,24.77,8.09,32.86,1.8,8.4,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,uk,Printify,Print Clever,United Kingdom,29.24,4.69,33.93,1.6,8.6,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,uk,Printify,T Shirt and Sons,United Kingdom,30.72,4.69,35.41,1.4,9.6,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,uk,Printify,Printify Choice,United Kingdom,21.58,15.59,37.17,2.6,8.9,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,uk,Printify,Stakes Manufacturing,,22.19,15.59,37.78,2.8,7.8,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,uk,Printify,SwiftPOD,,22.67,15.59,38.26,2.9,7.3,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,uk,Printify,Dimona Tee,,22.81,15.59,38.40,2.9,7.3,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,uk,Printify,Monster Digital,,23.55,15.59,39.14,3.1,8.3,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,uk,Printify,Fulfill Engine,,24.92,15.59,40.51,3.2,7.6,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,uk,Printify,The Print Bar,,25.55,15.09,40.64,2.5,9.2,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,uk,Printify,Underground Threads,,27.59,15.59,43.18,4.2,8.3,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,uk,Printify,Duplium,,27.07,16.69,43.76,2.7,7.7,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,uk,Printify,Marco Fine Arts,,30.35,15.59,45.94,4.5,8.4,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,uk,Printify,Prima Printing,,30.72,61.89,92.61,4.1,6.6,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,uk,Gelato,Gelato Local,GB,23.99,6.13,30.12,7,,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,canada,Printify,Printful,Canada,19.86,13.19,33.05,1.3,8.5,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,canada,Printify,Printify Choice,Canada,21.58,13.19,34.77,2.6,8.9,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,canada,Printify,Stakes Manufacturing,,22.19,13.19,35.38,2.8,7.8,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,canada,Printify,Print Geek,Canada,26.53,8.99,35.52,1.8,9.4,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,canada,Printify,SwiftPOD,,22.67,13.19,35.86,2.9,7.3,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,canada,Printify,Dimona Tee,,22.81,13.19,36.00,2.9,7.3,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,canada,Printify,Monster Digital,,23.55,13.19,36.74,3.1,8.3,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,canada,Printify,Duplium,Canada,27.07,9.69,36.76,2.7,7.7,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,canada,Printify,Fulfill Engine,,24.92,13.19,38.11,3.2,7.6,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,canada,Printify,Atelier Katanga,,23.79,15.59,39.38,5.3,7.4,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,canada,Printify,The Print Bar,,25.55,15.09,40.64,2.5,9.2,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,canada,Printify,Underground Threads,,27.59,13.19,40.78,4.2,8.3,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,canada,Printify,Textildruck Europa,,24.77,18.19,42.96,1.8,8.4,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,canada,Printify,Marco Fine Arts,,30.35,13.19,43.54,4.5,8.4,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,canada,Printify,Shirt Monkey,,27.73,16.99,44.72,2.6,9.3,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,canada,Printify,Print Clever,,29.24,16.99,46.23,1.6,8.6,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,canada,Printify,Prima Printing,,30.72,23.29,54.01,4.1,6.6,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,canada,Printify,T Shirt and Sons,,30.72,31.19,61.91,1.4,9.6,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,canada,Gelato,Gelato Local,CA,21.45,9.32,30.77,7,,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,australia,Printify,The Print Bar,Australia,25.55,10.39,35.94,2.5,9.2,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,australia,Printify,Prima Printing,Australia,30.72,7.29,38.01,4.1,6.6,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,australia,Printify,Atelier Katanga,,23.79,15.59,39.38,5.3,7.4,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,australia,Printify,Printful,,19.86,22.79,42.65,1.3,8.5,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,australia,Printify,Duplium,,27.07,16.69,43.76,2.7,7.7,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,australia,Printify,Printify Choice,Australia,21.58,22.79,44.37,2.6,8.9,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,australia,Printify,Stakes Manufacturing,,22.19,22.79,44.98,2.8,7.8,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,australia,Printify,SwiftPOD,,22.67,22.79,45.46,2.9,7.3,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,australia,Printify,Dimona Tee,,22.81,22.79,45.60,2.9,7.3,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,australia,Printify,Monster Digital,,23.55,22.79,46.34,3.1,8.3,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,australia,Printify,Shirt Monkey,,27.73,18.79,46.52,2.6,9.3,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,australia,Printify,Textildruck Europa,,24.77,22.89,47.66,1.8,8.4,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,australia,Printify,Fulfill Engine,,24.92,22.79,47.71,3.2,7.6,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,australia,Printify,Print Clever,,29.24,18.79,48.03,1.6,8.6,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,australia,Printify,Underground Threads,,27.59,22.79,50.38,4.2,8.3,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,australia,Printify,Marco Fine Arts,,30.35,22.79,53.14,4.5,8.4,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,australia,Printify,T Shirt and Sons,,30.72,31.19,61.91,1.4,9.6,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,australia,Gelato,Gelato Local,AU,23.90,8.71,32.61,8,,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,europe,Printify,Printful,Latvia;Spain,19.86,7.29,27.15,1.3,8.5,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,europe,Printify,Textildruck Europa,Germany,24.77,5.49,30.26,1.8,8.4,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,europe,Printify,Atelier Katanga,France,23.79,7.79,31.58,5.3,7.4,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,europe,Printify,Printify Choice,Czech Republic;Germany,21.58,15.59,37.17,2.6,8.9,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,europe,Printify,Stakes Manufacturing,,22.19,18.49,40.68,2.8,7.8,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,europe,Printify,SwiftPOD,,22.67,18.49,41.16,2.9,7.3,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,europe,Printify,Shirt Monkey,,27.73,13.49,41.22,2.6,9.3,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,europe,Printify,Dimona Tee,,22.81,18.49,41.30,2.9,7.3,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,europe,Printify,Monster Digital,,23.55,18.49,42.04,3.1,8.3,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,europe,Printify,Print Clever,,29.24,13.49,42.73,1.6,8.6,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,europe,Printify,Fulfill Engine,,24.92,18.49,43.41,3.2,7.6,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,europe,Printify,The Print Bar,,25.55,17.99,43.54,2.5,9.2,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,europe,Printify,Underground Threads,,27.59,18.49,46.08,4.2,8.3,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,europe,Printify,Duplium,,27.07,19.49,46.56,2.7,7.7,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,europe,Printify,T Shirt and Sons,,30.72,16.49,47.21,1.4,9.6,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,europe,Printify,Marco Fine Arts,,30.35,18.49,48.84,4.5,8.4,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,europe,Printify,Prima Printing,,30.72,62.99,93.71,4.1,6.6,2026-12-22
+pullover-hoodie,Gildan 18500,DTG,europe,Gelato,Gelato Local,PL,23.30,7.25,30.55,15,,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,uk,Printify,Shirt Monkey,United Kingdom,18.30,4.69,22.99,1.5,9.3,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,uk,Printify,Textildruck Europa,,19.68,8.09,27.77,1.9,8.4,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,uk,Printify,Printful,United Kingdom,20.79,7.29,28.08,1.6,8.5,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,uk,Printify,Atelier Katanga,,20.23,8.09,28.32,4.6,7.4,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,uk,Printify,Print Clever,United Kingdom,23.76,4.69,28.45,1.5,8.6,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,uk,Printify,T Shirt and Sons,United Kingdom,25.80,4.69,30.49,1.3,9.6,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,uk,Printify,The Print Bar,,15.53,15.09,30.62,2.6,9.2,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,uk,Printify,Stakes Manufacturing,,17.15,15.59,32.74,2.6,7.8,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,uk,Printify,Printify Choice,United Kingdom,17.87,15.59,33.46,2.4,8.9,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,uk,Printify,SwiftPOD,,18.70,15.59,34.29,2,7.3,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,uk,Printify,Dimona Tee,,19.15,15.59,34.74,2.7,7.3,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,uk,Printify,Monster Digital,,19.45,15.59,35.04,2.7,8.3,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,uk,Printify,Fulfill Engine,,19.69,15.59,35.28,3,7.6,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,uk,Printify,Underground Threads,,21.50,15.59,37.09,4.8,8.3,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,uk,Printify,Marco Fine Arts,,22.97,15.59,38.56,3.8,8.4,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,uk,Printify,Duplium,,24.12,16.69,40.81,2.8,7.7,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,uk,Printify,Prima Printing,,21.88,61.89,83.77,3.5,6.6,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,uk,Gelato,Gelato Local,GB,20.55,5.57,26.12,7,,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,canada,Printify,Print Geek,Canada,20.34,8.99,29.33,1.8,9.4,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,canada,Printify,Stakes Manufacturing,,17.15,13.19,30.34,2.6,7.8,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,canada,Printify,The Print Bar,,15.53,15.09,30.62,2.6,9.2,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,canada,Printify,Printify Choice,Canada,17.87,13.19,31.06,2.4,8.9,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,canada,Printify,SwiftPOD,,18.70,13.19,31.89,2,7.3,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,canada,Printify,Dimona Tee,,19.15,13.19,32.34,2.7,7.3,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,canada,Printify,Monster Digital,,19.45,13.19,32.64,2.7,8.3,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,canada,Printify,Fulfill Engine,,19.69,13.19,32.88,3,7.6,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,canada,Printify,Duplium,Canada,24.12,9.69,33.81,2.8,7.7,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,canada,Printify,Printful,Canada,20.79,13.19,33.98,1.6,8.5,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,canada,Printify,Underground Threads,,21.50,13.19,34.69,4.8,8.3,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,canada,Printify,Shirt Monkey,,18.30,16.99,35.29,1.5,9.3,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,canada,Printify,Atelier Katanga,,20.23,15.59,35.82,4.6,7.4,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,canada,Printify,Marco Fine Arts,,22.97,13.19,36.16,3.8,8.4,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,canada,Printify,Textildruck Europa,,19.68,18.19,37.87,1.9,8.4,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,canada,Printify,Print Clever,,23.76,16.99,40.75,1.5,8.6,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,canada,Printify,Prima Printing,,21.88,23.29,45.17,3.5,6.6,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,canada,Printify,T Shirt and Sons,,25.80,31.19,56.99,1.3,9.6,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,canada,Gelato,Gelato Local,CA,18.37,9.06,27.43,7,,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,australia,Printify,The Print Bar,Australia,15.53,10.39,25.92,2.6,9.2,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,australia,Printify,Prima Printing,Australia,21.88,7.29,29.17,3.5,6.6,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,australia,Printify,Atelier Katanga,,20.23,15.59,35.82,4.6,7.4,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,australia,Printify,Shirt Monkey,,18.30,18.79,37.09,1.5,9.3,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,australia,Printify,Stakes Manufacturing,,17.15,22.79,39.94,2.6,7.8,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,australia,Printify,Printify Choice,Australia,17.87,22.79,40.66,2.4,8.9,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,australia,Printify,Duplium,,24.12,16.69,40.81,2.8,7.7,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,australia,Printify,SwiftPOD,,18.70,22.79,41.49,2,7.3,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,australia,Printify,Dimona Tee,,19.15,22.79,41.94,2.7,7.3,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,australia,Printify,Monster Digital,,19.45,22.79,42.24,2.7,8.3,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,australia,Printify,Fulfill Engine,,19.69,22.79,42.48,3,7.6,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,australia,Printify,Print Clever,,23.76,18.79,42.55,1.5,8.6,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,australia,Printify,Textildruck Europa,,19.68,22.89,42.57,1.9,8.4,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,australia,Printify,Printful,,20.79,22.79,43.58,1.6,8.5,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,australia,Printify,Underground Threads,,21.50,22.79,44.29,4.8,8.3,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,australia,Printify,Marco Fine Arts,,22.97,22.79,45.76,3.8,8.4,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,australia,Printify,T Shirt and Sons,,25.80,31.19,56.99,1.3,9.6,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,australia,Gelato,Gelato Local,AU,19.51,10.59,30.10,5,,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,europe,Printify,Textildruck Europa,Germany,19.68,5.49,25.17,1.9,8.4,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,europe,Printify,Atelier Katanga,France,20.23,7.79,28.02,4.6,7.4,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,europe,Printify,Printful,Latvia;Spain,20.79,7.29,28.08,1.6,8.5,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,europe,Printify,Shirt Monkey,,18.30,13.49,31.79,1.5,9.3,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,europe,Printify,Printify Choice,Czech Republic;Germany,17.87,15.59,33.46,2.4,8.9,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,europe,Printify,The Print Bar,,15.53,17.99,33.52,2.6,9.2,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,europe,Printify,Stakes Manufacturing,,17.15,18.49,35.64,2.6,7.8,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,europe,Printify,SwiftPOD,,18.70,18.49,37.19,2,7.3,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,europe,Printify,Print Clever,,23.76,13.49,37.25,1.5,8.6,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,europe,Printify,Dimona Tee,,19.15,18.49,37.64,2.7,7.3,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,europe,Printify,Monster Digital,,19.45,18.49,37.94,2.7,8.3,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,europe,Printify,Fulfill Engine,,19.69,18.49,38.18,3,7.6,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,europe,Printify,Underground Threads,,21.50,18.49,39.99,4.8,8.3,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,europe,Printify,Marco Fine Arts,,22.97,18.49,41.46,3.8,8.4,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,europe,Printify,T Shirt and Sons,,25.80,16.49,42.29,1.3,9.6,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,europe,Printify,Duplium,,24.12,19.49,43.61,2.8,7.7,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,europe,Printify,Prima Printing,,21.88,62.99,84.87,3.5,6.6,2026-12-22
+crewneck-sweatshirt,Gildan 18000,DTG,europe,Gelato,Gelato Local,PL,19.97,6.79,26.76,15,,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,uk,Printify,Shirt Monkey,United Kingdom,17.44,3.59,21.03,1.5,9.3,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,uk,Printify,Printify Choice,United Kingdom,12.65,10.39,23.04,2.5,8.9,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,uk,Printify,Monster Digital,,13.04,10.39,23.43,2.7,8.3,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,uk,Printify,Printful,United Kingdom,20.92,4.79,25.71,2.1,8.5,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,uk,Printify,SwiftPOD,,15.65,10.39,26.04,1.9,7.3,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,uk,Printify,Dimona Tee,,17.79,10.39,28.18,3.7,7.3,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,uk,Printify,Stakes Manufacturing,,18.03,10.39,28.42,2.5,7.8,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,uk,Printify,Fulfill Engine,,18.24,10.39,28.63,2.7,7.6,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,uk,Printify,Marco Fine Arts,,24.16,10.39,34.55,4.1,8.4,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,uk,Printify,The Print Bar,,21.82,15.09,36.91,2.2,9.2,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,canada,Printify,Printify Choice,Canada,12.65,9.69,22.34,2.5,8.9,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,canada,Printify,Monster Digital,,13.04,9.69,22.73,2.7,8.3,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,canada,Printify,SwiftPOD,,15.65,9.69,25.34,1.9,7.3,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,canada,Printify,Dimona Tee,,17.79,9.69,27.48,3.7,7.3,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,canada,Printify,Print Geek,Canada,20.55,7.09,27.64,1.7,9.4,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,canada,Printify,Stakes Manufacturing,,18.03,9.69,27.72,2.5,7.8,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,canada,Printify,Fulfill Engine,,18.24,9.69,27.93,2.7,7.6,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,canada,Printify,Shirt Monkey,,17.44,11.69,29.13,1.5,9.3,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,canada,Printify,Printful,Canada,20.92,9.69,30.61,2.1,8.5,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,canada,Printify,Marco Fine Arts,,24.16,9.69,33.85,4.1,8.4,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,canada,Printify,The Print Bar,,21.82,15.09,36.91,2.2,9.2,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,canada,Gelato,Gelato Local,CA,18.30,9.62,27.92,5,,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,australia,Printify,Printify Choice,Australia,12.65,12.99,25.64,2.5,8.9,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,australia,Printify,Monster Digital,,13.04,12.99,26.03,2.7,8.3,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,australia,Printify,The Print Bar,Australia,21.82,6.69,28.51,2.2,9.2,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,australia,Printify,SwiftPOD,,15.65,12.99,28.64,1.9,7.3,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,australia,Printify,Shirt Monkey,,17.44,12.99,30.43,1.5,9.3,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,australia,Printify,Dimona Tee,,17.79,12.99,30.78,3.7,7.3,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,australia,Printify,Stakes Manufacturing,,18.03,12.99,31.02,2.5,7.8,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,australia,Printify,Fulfill Engine,,18.24,12.99,31.23,2.7,7.6,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,australia,Printify,Printful,,20.92,12.99,33.91,2.1,8.5,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,australia,Printify,Marco Fine Arts,,24.16,12.99,37.15,4.1,8.4,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,australia,Gelato,Gelato Local,AU,20.02,9.16,29.18,8,,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,europe,Printify,Printify Choice,Czech Republic;Germany,12.65,10.39,23.04,2.5,8.9,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,europe,Printify,Printful,Latvia,20.92,4.99,25.91,2.1,8.5,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,europe,Printify,Monster Digital,,13.04,13.49,26.53,2.7,8.3,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,europe,Printify,Shirt Monkey,,17.44,11.29,28.73,1.5,9.3,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,europe,Printify,SwiftPOD,,15.65,13.49,29.14,1.9,7.3,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,europe,Printify,Dimona Tee,,17.79,13.49,31.28,3.7,7.3,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,europe,Printify,Stakes Manufacturing,,18.03,13.49,31.52,2.5,7.8,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,europe,Printify,Fulfill Engine,,18.24,13.49,31.73,2.7,7.6,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,europe,Printify,Marco Fine Arts,,24.16,13.49,37.65,4.1,8.4,2026-12-22
+heavyweight-tee,Comfort Colors 1717,DTG,europe,Printify,The Print Bar,,21.82,17.99,39.81,2.2,9.2,2026-12-22
+mug-11oz,"White ceramic mug, 11oz",sublimation,uk,Printify,Monster Digital,,6.08,15.59,21.67,0.7,8.3,2026-12-22
+mug-11oz,"White ceramic mug, 11oz",sublimation,uk,Printify,District Photo,,5.09,16.69,21.78,1.6,8.9,2026-12-22
+mug-11oz,"White ceramic mug, 11oz",sublimation,uk,Printify,Printful,United Kingdom,5.02,22.09,27.11,1.2,8.5,2026-12-22
+mug-11oz,"White ceramic mug, 11oz",sublimation,uk,Printify,Printify Choice,,5.03,22.09,27.12,2.1,8.9,2026-12-22
+mug-11oz,"White ceramic mug, 11oz",sublimation,uk,Printify,SwiftPOD,,5.75,22.09,27.84,2.2,7.3,2026-12-22
+mug-11oz,"White ceramic mug, 11oz",sublimation,uk,Gelato,Gelato Local,GB,5.15,5.53,10.68,6,,2026-12-22
+mug-11oz,"White ceramic mug, 11oz",sublimation,canada,Printify,Monster Digital,,6.08,13.19,19.27,0.7,8.3,2026-12-22
+mug-11oz,"White ceramic mug, 11oz",sublimation,canada,Printify,District Photo,,5.09,15.29,20.38,1.6,8.9,2026-12-22
+mug-11oz,"White ceramic mug, 11oz",sublimation,canada,Printify,Printful,Canada,5.02,15.49,20.51,1.2,8.5,2026-12-22
+mug-11oz,"White ceramic mug, 11oz",sublimation,canada,Printify,Printify Choice,,5.03,15.49,20.52,2.1,8.9,2026-12-22
+mug-11oz,"White ceramic mug, 11oz",sublimation,canada,Printify,SwiftPOD,,5.75,15.49,21.24,2.2,7.3,2026-12-22
+mug-11oz,"White ceramic mug, 11oz",sublimation,canada,Gelato,Gelato Local,CA,6.03,8.53,14.56,6,,2026-12-22
+mug-11oz,"White ceramic mug, 11oz",sublimation,australia,Printify,District Photo,,5.09,16.69,21.78,1.6,8.9,2026-12-22
+mug-11oz,"White ceramic mug, 11oz",sublimation,australia,Printify,Printful,,5.02,22.09,27.11,1.2,8.5,2026-12-22
+mug-11oz,"White ceramic mug, 11oz",sublimation,australia,Printify,Printify Choice,,5.03,22.09,27.12,2.1,8.9,2026-12-22
+mug-11oz,"White ceramic mug, 11oz",sublimation,australia,Printify,SwiftPOD,,5.75,22.09,27.84,2.2,7.3,2026-12-22
+mug-11oz,"White ceramic mug, 11oz",sublimation,australia,Printify,Monster Digital,,6.08,22.79,28.87,0.7,8.3,2026-12-22
+mug-11oz,"White ceramic mug, 11oz",sublimation,australia,Gelato,Gelato Local,AU,8.24,9.06,17.30,6,,2026-12-22
+mug-11oz,"White ceramic mug, 11oz",sublimation,europe,Printify,Monster Digital,,6.08,18.49,24.57,0.7,8.3,2026-12-22
+mug-11oz,"White ceramic mug, 11oz",sublimation,europe,Printify,District Photo,,5.09,19.49,24.58,1.6,8.9,2026-12-22
+mug-11oz,"White ceramic mug, 11oz",sublimation,europe,Printify,Printful,Latvia;Spain,5.02,22.09,27.11,1.2,8.5,2026-12-22
+mug-11oz,"White ceramic mug, 11oz",sublimation,europe,Printify,Printify Choice,,5.03,22.09,27.12,2.1,8.9,2026-12-22
+mug-11oz,"White ceramic mug, 11oz",sublimation,europe,Printify,SwiftPOD,,5.75,24.69,30.44,2.2,7.3,2026-12-22
+mug-11oz,"White ceramic mug, 11oz",sublimation,europe,Gelato,Gelato Local,CZ,5.36,5.43,10.79,6,,2026-12-22
+poster-matte,"Rolled matte poster, 200 g/m², 8x10 in",giclee,uk,Printify,Jondo,United Kingdom,5.07,7.29,12.36,3,7.5,2026-12-22
+poster-matte,"Rolled matte poster, 200 g/m², 8x10 in",giclee,uk,Printify,Printify Choice,,4.87,12.19,17.06,1.3,8.9,2026-12-22
+poster-matte,"Rolled matte poster, 200 g/m², 8x10 in",giclee,uk,Gelato,Gelato Local,GB,6.41,7.05,13.46,5,,2026-12-22
+poster-matte,"Rolled matte poster, 200 g/m², 8x10 in",giclee,canada,Printify,Printify Choice,,4.87,12.09,16.96,1.3,8.9,2026-12-22
+poster-matte,"Rolled matte poster, 200 g/m², 8x10 in",giclee,canada,Printify,Jondo,Canada,5.07,14.19,19.26,3,7.5,2026-12-22
+poster-matte,"Rolled matte poster, 200 g/m², 8x10 in",giclee,canada,Gelato,Gelato Local,CA,9.03,6.56,15.59,5,,2026-12-22
+poster-matte,"Rolled matte poster, 200 g/m², 8x10 in",giclee,australia,Printify,Printify Choice,,4.87,12.19,17.06,1.3,8.9,2026-12-22
+poster-matte,"Rolled matte poster, 200 g/m², 8x10 in",giclee,australia,Printify,Jondo,Australia,5.07,16.49,21.56,3,7.5,2026-12-22
+poster-matte,"Rolled matte poster, 200 g/m², 8x10 in",giclee,australia,Gelato,Gelato Local,AU,6.96,8.03,14.99,5,,2026-12-22
+poster-matte,"Rolled matte poster, 200 g/m², 8x10 in",giclee,europe,Printify,Jondo,Spain,5.07,6.89,11.96,3,7.5,2026-12-22
+poster-matte,"Rolled matte poster, 200 g/m², 8x10 in",giclee,europe,Printify,Printify Choice,,4.87,12.19,17.06,1.3,8.9,2026-12-22
+poster-matte,"Rolled matte poster, 200 g/m², 8x10 in",giclee,europe,Gelato,Gelato Local,PL,7.25,6.88,14.13,5,,2026-12-22
+tote-bag,Cotton canvas tote bag,DTG,uk,Printify,Printify Choice,,9.67,10.39,20.06,2.5,8.9,2026-12-22
+tote-bag,Cotton canvas tote bag,DTG,uk,Printify,Monster Digital,,9.97,10.39,20.36,2.6,8.3,2026-12-22
+tote-bag,Cotton canvas tote bag,DTG,uk,Gelato,Gelato Local,GB,13.93,4.68,18.61,14,,2026-12-22
+tote-bag,Cotton canvas tote bag,DTG,canada,Printify,Printify Choice,,9.67,9.69,19.36,2.5,8.9,2026-12-22
+tote-bag,Cotton canvas tote bag,DTG,canada,Printify,Monster Digital,,9.97,9.69,19.66,2.6,8.3,2026-12-22
+tote-bag,Cotton canvas tote bag,DTG,canada,Gelato,Gelato Local,CA,11.64,5.95,17.59,7,,2026-12-22
+tote-bag,Cotton canvas tote bag,DTG,australia,Printify,Printify Choice,,9.67,12.99,22.66,2.5,8.9,2026-12-22
+tote-bag,Cotton canvas tote bag,DTG,australia,Printify,Monster Digital,,9.97,12.99,22.96,2.6,8.3,2026-12-22
+tote-bag,Cotton canvas tote bag,DTG,australia,Gelato,Gelato Local,AU,12.03,6.44,18.47,6,,2026-12-22
+tote-bag,Cotton canvas tote bag,DTG,europe,Printify,Printify Choice,,9.67,10.39,20.06,2.5,8.9,2026-12-22
+tote-bag,Cotton canvas tote bag,DTG,europe,Printify,Monster Digital,,9.97,13.49,23.46,2.6,8.3,2026-12-22
+tote-bag,Cotton canvas tote bag,DTG,europe,Gelato,Gelato Local,CZ,13.96,4.94,18.90,6,,2026-12-22
+dad-hat,Yupoong 6245CM dad cap,embroidery,uk,Printify,Printful,United Kingdom,21.36,4.59,25.95,1,8.5,2026-12-22
+dad-hat,Yupoong 6245CM dad cap,embroidery,uk,Printify,Fulfill Engine,,21.07,10.39,31.46,3.9,7.6,2026-12-22
+dad-hat,Yupoong 6245CM dad cap,embroidery,uk,Printify,Printify Choice,,21.36,10.39,31.75,1.2,8.9,2026-12-22
+dad-hat,Yupoong 6245CM dad cap,embroidery,canada,Printify,Fulfill Engine,,21.07,9.69,30.76,3.9,7.6,2026-12-22
+dad-hat,Yupoong 6245CM dad cap,embroidery,canada,Printify,Printful,Canada,21.36,9.69,31.05,1,8.5,2026-12-22
+dad-hat,Yupoong 6245CM dad cap,embroidery,canada,Printify,Printify Choice,,21.36,9.69,31.05,1.2,8.9,2026-12-22
+dad-hat,Yupoong 6245CM dad cap,embroidery,canada,Gelato,Gelato Local,CA,15.04,6.68,21.72,14,,2026-12-22
+dad-hat,Yupoong 6245CM dad cap,embroidery,australia,Printify,Fulfill Engine,,21.07,10.39,31.46,3.9,7.6,2026-12-22
+dad-hat,Yupoong 6245CM dad cap,embroidery,australia,Printify,Printful,,21.36,12.99,34.35,1,8.5,2026-12-22
+dad-hat,Yupoong 6245CM dad cap,embroidery,australia,Printify,Printify Choice,,21.36,12.99,34.35,1.2,8.9,2026-12-22
+dad-hat,Yupoong 6245CM dad cap,embroidery,europe,Printify,Printful,Latvia;Spain,21.36,4.79,26.15,1,8.5,2026-12-22
+dad-hat,Yupoong 6245CM dad cap,embroidery,europe,Printify,Printify Choice,,21.36,10.39,31.75,1.2,8.9,2026-12-22
+dad-hat,Yupoong 6245CM dad cap,embroidery,europe,Printify,Fulfill Engine,,21.07,13.49,34.56,3.9,7.6,2026-12-22
+kiss-cut-sticker,"Kiss-cut sticker, 3x3 in",print-cut,uk,Printify,Printify Choice,,1.58,10.99,12.57,0.9,8.9,2026-12-22
+kiss-cut-sticker,"Kiss-cut sticker, 3x3 in",print-cut,uk,Printify,SPOKE Custom Products,,1.66,11.49,13.15,0.6,7.8,2026-12-22
+kiss-cut-sticker,"Kiss-cut sticker, 3x3 in",print-cut,canada,Printify,Printify Choice,,1.58,8.79,10.37,0.9,8.9,2026-12-22
+kiss-cut-sticker,"Kiss-cut sticker, 3x3 in",print-cut,canada,Printify,SPOKE Custom Products,,1.66,9.19,10.85,0.6,7.8,2026-12-22
+kiss-cut-sticker,"Kiss-cut sticker, 3x3 in",print-cut,australia,Printify,Printify Choice,,1.58,10.99,12.57,0.9,8.9,2026-12-22
+kiss-cut-sticker,"Kiss-cut sticker, 3x3 in",print-cut,australia,Printify,SPOKE Custom Products,,1.66,11.49,13.15,0.6,7.8,2026-12-22
+kiss-cut-sticker,"Kiss-cut sticker, 3x3 in",print-cut,europe,Printify,Printify Choice,,1.58,14.49,16.07,0.9,8.9,2026-12-22
+kiss-cut-sticker,"Kiss-cut sticker, 3x3 in",print-cut,europe,Printify,SPOKE Custom Products,,1.66,14.49,16.15,0.6,7.8,2026-12-22
+phone-case,Tough phone case,sublimation,uk,Printify,WOYC,United Kingdom,14.77,3.29,18.06,1.7,8.6,2026-12-22
+phone-case,Tough phone case,sublimation,uk,Printify,Printify Choice,,11.48,12.99,24.47,0.9,8.9,2026-12-22
+phone-case,Tough phone case,sublimation,uk,Printify,SPOKE Custom Products,,11.51,12.99,24.50,0.8,7.8,2026-12-22
+phone-case,Tough phone case,sublimation,uk,Gelato,Gelato Local,GB,15.83,3.38,19.21,5,,2026-12-22
+phone-case,Tough phone case,sublimation,canada,Printify,Printify Choice,,11.48,9.39,20.87,0.9,8.9,2026-12-22
+phone-case,Tough phone case,sublimation,canada,Printify,SPOKE Custom Products,,11.51,9.39,20.90,0.8,7.8,2026-12-22
+phone-case,Tough phone case,sublimation,canada,Printify,WOYC,,14.77,18.79,33.56,1.7,8.6,2026-12-22
+phone-case,Tough phone case,sublimation,canada,Gelato,Gelato Local,US,13.23,10.13,23.36,9,,2026-12-22
+phone-case,Tough phone case,sublimation,australia,Printify,WOYC,Australia,14.77,9.69,24.46,1.7,8.6,2026-12-22
+phone-case,Tough phone case,sublimation,australia,Printify,Printify Choice,,11.48,12.99,24.47,0.9,8.9,2026-12-22
+phone-case,Tough phone case,sublimation,australia,Printify,SPOKE Custom Products,,11.51,12.99,24.50,0.8,7.8,2026-12-22
+phone-case,Tough phone case,sublimation,europe,Printify,WOYC,Italy,14.77,5.69,20.46,1.7,8.6,2026-12-22
+phone-case,Tough phone case,sublimation,europe,Printify,Printify Choice,,11.48,15.99,27.47,0.9,8.9,2026-12-22
+phone-case,Tough phone case,sublimation,europe,Printify,SPOKE Custom Products,,11.51,15.99,27.50,0.8,7.8,2026-12-22
+phone-case,Tough phone case,sublimation,europe,Gelato,Gelato Local,IT,14.63,4.35,18.98,8,,2026-12-22
+womens-tee,Bella+Canvas 6400,DTG,uk,Printify,Printify Choice,,12.40,10.39,22.79,2.5,8.9,2026-12-22
+womens-tee,Bella+Canvas 6400,DTG,uk,Printify,Monster Digital,,12.79,10.39,23.18,3,8.3,2026-12-22
+womens-tee,Bella+Canvas 6400,DTG,uk,Gelato,Gelato Local,GB,16.04,3.91,19.95,14,,2026-12-22
+womens-tee,Bella+Canvas 6400,DTG,canada,Printify,Printify Choice,,12.40,9.69,22.09,2.5,8.9,2026-12-22
+womens-tee,Bella+Canvas 6400,DTG,canada,Printify,Monster Digital,,12.79,9.69,22.48,3,8.3,2026-12-22
+womens-tee,Bella+Canvas 6400,DTG,australia,Printify,Printify Choice,,12.40,12.99,25.39,2.5,8.9,2026-12-22
+womens-tee,Bella+Canvas 6400,DTG,australia,Printify,Monster Digital,,12.79,12.99,25.78,3,8.3,2026-12-22
+womens-tee,Bella+Canvas 6400,DTG,europe,Printify,Printify Choice,,12.40,10.39,22.79,2.5,8.9,2026-12-22
+womens-tee,Bella+Canvas 6400,DTG,europe,Printify,Monster Digital,,12.79,13.49,26.28,3,8.3,2026-12-22
+long-sleeve-tee,Bella+Canvas 3501,DTG,uk,Printify,Print Clever,United Kingdom,17.96,3.59,21.55,3.2,8.7,2026-12-22
+long-sleeve-tee,Bella+Canvas 3501,DTG,uk,Printify,T Shirt and Sons,United Kingdom,19.43,3.59,23.02,1.1,9.6,2026-12-22
+long-sleeve-tee,Bella+Canvas 3501,DTG,uk,Printify,Printify Choice,,18.43,10.39,28.82,1.8,8.9,2026-12-22
+long-sleeve-tee,Bella+Canvas 3501,DTG,uk,Printify,Monster Digital,,18.46,10.39,28.85,2.9,8.3,2026-12-22
+long-sleeve-tee,Bella+Canvas 3501,DTG,uk,Printify,Marco Fine Arts,,19.75,10.39,30.14,3.8,8.4,2026-12-22
+long-sleeve-tee,Bella+Canvas 3501,DTG,uk,Printify,Duplium,,24.71,11.49,36.20,3.1,7.7,2026-12-22
+long-sleeve-tee,Bella+Canvas 3501,DTG,canada,Printify,Print Geek,Canada,19.98,7.09,27.07,1.8,9.3,2026-12-22
+long-sleeve-tee,Bella+Canvas 3501,DTG,canada,Printify,Printify Choice,,18.43,9.69,28.12,1.8,8.9,2026-12-22
+long-sleeve-tee,Bella+Canvas 3501,DTG,canada,Printify,Monster Digital,,18.46,9.69,28.15,2.9,8.3,2026-12-22
+long-sleeve-tee,Bella+Canvas 3501,DTG,canada,Printify,Marco Fine Arts,,19.75,9.69,29.44,3.8,8.4,2026-12-22
+long-sleeve-tee,Bella+Canvas 3501,DTG,canada,Printify,Print Clever,,17.96,11.69,29.65,3.2,8.7,2026-12-22
+long-sleeve-tee,Bella+Canvas 3501,DTG,canada,Printify,Duplium,Canada,24.71,8.59,33.30,3.1,7.7,2026-12-22
+long-sleeve-tee,Bella+Canvas 3501,DTG,canada,Printify,T Shirt and Sons,,19.43,23.79,43.22,1.1,9.6,2026-12-22
+long-sleeve-tee,Bella+Canvas 3501,DTG,australia,Printify,Print Clever,,17.96,12.99,30.95,3.2,8.7,2026-12-22
+long-sleeve-tee,Bella+Canvas 3501,DTG,australia,Printify,Printify Choice,,18.43,12.99,31.42,1.8,8.9,2026-12-22
+long-sleeve-tee,Bella+Canvas 3501,DTG,australia,Printify,Monster Digital,,18.46,12.99,31.45,2.9,8.3,2026-12-22
+long-sleeve-tee,Bella+Canvas 3501,DTG,australia,Printify,Marco Fine Arts,,19.75,12.99,32.74,3.8,8.4,2026-12-22
+long-sleeve-tee,Bella+Canvas 3501,DTG,australia,Printify,Duplium,,24.71,11.49,36.20,3.1,7.7,2026-12-22
+long-sleeve-tee,Bella+Canvas 3501,DTG,australia,Printify,T Shirt and Sons,,19.43,23.79,43.22,1.1,9.6,2026-12-22
+long-sleeve-tee,Bella+Canvas 3501,DTG,europe,Printify,Printify Choice,,18.43,10.39,28.82,1.8,8.9,2026-12-22
+long-sleeve-tee,Bella+Canvas 3501,DTG,europe,Printify,Print Clever,,17.96,11.29,29.25,3.2,8.7,2026-12-22
+long-sleeve-tee,Bella+Canvas 3501,DTG,europe,Printify,Monster Digital,,18.46,13.49,31.95,2.9,8.3,2026-12-22
+long-sleeve-tee,Bella+Canvas 3501,DTG,europe,Printify,T Shirt and Sons,,19.43,13.49,32.92,1.1,9.6,2026-12-22
+long-sleeve-tee,Bella+Canvas 3501,DTG,europe,Printify,Marco Fine Arts,,19.75,13.49,33.24,3.8,8.4,2026-12-22
+long-sleeve-tee,Bella+Canvas 3501,DTG,europe,Printify,Duplium,,24.71,14.49,39.20,3.1,7.7,2026-12-22
+zip-hoodie,Independent Trading SS4500Z,DTG,uk,Printify,Printify Choice,,36.35,15.59,51.94,2.9,8.9,2026-12-22
+zip-hoodie,Independent Trading SS4500Z,DTG,canada,Printify,Printify Choice,,36.35,13.19,49.54,2.9,8.9,2026-12-22
+zip-hoodie,Independent Trading SS4500Z,DTG,australia,Printify,Printify Choice,,36.35,22.79,59.14,2.9,8.9,2026-12-22
+zip-hoodie,Independent Trading SS4500Z,DTG,europe,Printify,Printify Choice,,36.35,15.59,51.94,2.9,8.9,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,uk,Printify,Print Clever,United Kingdom,15.44,3.59,19.03,2.9,8.7,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,uk,Printify,T Shirt and Sons,United Kingdom,16.78,3.59,20.37,1.1,9.6,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,uk,Printify,Printify Choice,,13.36,10.39,23.75,2.1,8.9,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,uk,Printify,SwiftPOD,,14.61,10.39,25.00,2.7,7.3,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,uk,Printify,Monster Digital,,14.65,10.39,25.04,2.7,8.3,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,uk,Printify,Textildruck Europa,,19.03,7.79,26.82,2.7,8.4,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,uk,Printify,Marco Fine Arts,,16.44,10.39,26.83,5.1,8.4,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,uk,Printify,OPT OnDemand,,19.87,7.79,27.66,1.8,9.1,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,canada,Printify,Printify Choice,,13.36,9.69,23.05,2.1,8.9,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,canada,Printify,SwiftPOD,,14.61,9.69,24.30,2.7,7.3,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,canada,Printify,Monster Digital,,14.65,9.69,24.34,2.7,8.3,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,canada,Printify,Print Geek,Canada,17.47,7.09,24.56,1.8,9.3,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,canada,Printify,Marco Fine Arts,,16.44,9.69,26.13,5.1,8.4,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,canada,Printify,Print Clever,,15.44,11.69,27.13,2.9,8.7,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,canada,Printify,Textildruck Europa,,19.03,12.99,32.02,2.7,8.4,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,canada,Printify,OPT OnDemand,,19.87,12.99,32.86,1.8,9.1,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,canada,Printify,T Shirt and Sons,,16.78,23.79,40.57,1.1,9.6,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,australia,Printify,Printify Choice,,13.36,12.99,26.35,2.1,8.9,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,australia,Printify,SwiftPOD,,14.61,12.99,27.60,2.7,7.3,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,australia,Printify,Monster Digital,,14.65,12.99,27.64,2.7,8.3,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,australia,Printify,Print Clever,,15.44,12.99,28.43,2.9,8.7,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,australia,Printify,Marco Fine Arts,,16.44,12.99,29.43,5.1,8.4,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,australia,Printify,Textildruck Europa,,19.03,12.99,32.02,2.7,8.4,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,australia,Printify,OPT OnDemand,,19.87,12.99,32.86,1.8,9.1,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,australia,Printify,T Shirt and Sons,,16.78,23.79,40.57,1.1,9.6,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,europe,Printify,Textildruck Europa,Germany,19.03,3.89,22.92,2.7,8.4,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,europe,Printify,Printify Choice,,13.36,10.39,23.75,2.1,8.9,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,europe,Printify,OPT OnDemand,Czech Republic,19.87,3.99,23.86,1.8,9.1,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,europe,Printify,Print Clever,,15.44,11.29,26.73,2.9,8.7,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,europe,Printify,SwiftPOD,,14.61,13.49,28.10,2.7,7.3,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,europe,Printify,Monster Digital,,14.65,13.49,28.14,2.7,8.3,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,europe,Printify,Marco Fine Arts,,16.44,13.49,29.93,5.1,8.4,2026-12-22
+tank-top,Bella+Canvas 3480,DTG,europe,Printify,T Shirt and Sons,,16.78,13.49,30.27,1.1,9.6,2026-12-22
+youth-tee,Bella+Canvas 3001Y,DTG,uk,Printify,T Shirt and Sons,United Kingdom,15.50,3.59,19.09,0.8,9.6,2026-12-22
+youth-tee,Bella+Canvas 3001Y,DTG,uk,Printify,Printify Choice,,11.66,10.39,22.05,2.6,8.9,2026-12-22
+youth-tee,Bella+Canvas 3001Y,DTG,uk,Printify,SwiftPOD,,12.02,10.39,22.41,2.5,7.3,2026-12-22
+youth-tee,Bella+Canvas 3001Y,DTG,uk,Printify,Monster Digital,,13.56,10.39,23.95,2.6,8.3,2026-12-22
+youth-tee,Bella+Canvas 3001Y,DTG,uk,Printify,Marco Fine Arts,,13.81,10.39,24.20,5.1,8.4,2026-12-22
+youth-tee,Bella+Canvas 3001Y,DTG,uk,Printify,Dimona Tee,,14.20,10.39,24.59,3.4,7.3,2026-12-22
+youth-tee,Bella+Canvas 3001Y,DTG,canada,Printify,Printify Choice,,11.66,9.69,21.35,2.6,8.9,2026-12-22
+youth-tee,Bella+Canvas 3001Y,DTG,canada,Printify,SwiftPOD,,12.02,9.69,21.71,2.5,7.3,2026-12-22
+youth-tee,Bella+Canvas 3001Y,DTG,canada,Printify,Monster Digital,,13.56,9.69,23.25,2.6,8.3,2026-12-22
+youth-tee,Bella+Canvas 3001Y,DTG,canada,Printify,Marco Fine Arts,,13.81,9.69,23.50,5.1,8.4,2026-12-22
+youth-tee,Bella+Canvas 3001Y,DTG,canada,Printify,Dimona Tee,,14.20,9.69,23.89,3.4,7.3,2026-12-22
+youth-tee,Bella+Canvas 3001Y,DTG,canada,Printify,T Shirt and Sons,,15.50,23.79,39.29,0.8,9.6,2026-12-22
+youth-tee,Bella+Canvas 3001Y,DTG,canada,Gelato,Gelato Local,CA,14.05,9.62,23.67,7,,2026-12-22
+youth-tee,Bella+Canvas 3001Y,DTG,australia,Printify,Printify Choice,,11.66,12.99,24.65,2.6,8.9,2026-12-22
+youth-tee,Bella+Canvas 3001Y,DTG,australia,Printify,SwiftPOD,,12.02,12.99,25.01,2.5,7.3,2026-12-22
+youth-tee,Bella+Canvas 3001Y,DTG,australia,Printify,Monster Digital,,13.56,12.99,26.55,2.6,8.3,2026-12-22
+youth-tee,Bella+Canvas 3001Y,DTG,australia,Printify,Marco Fine Arts,,13.81,12.99,26.80,5.1,8.4,2026-12-22
+youth-tee,Bella+Canvas 3001Y,DTG,australia,Printify,Dimona Tee,,14.20,12.99,27.19,3.4,7.3,2026-12-22
+youth-tee,Bella+Canvas 3001Y,DTG,australia,Printify,T Shirt and Sons,,15.50,23.79,39.29,0.8,9.6,2026-12-22
+youth-tee,Bella+Canvas 3001Y,DTG,europe,Printify,Printify Choice,,11.66,10.39,22.05,2.6,8.9,2026-12-22
+youth-tee,Bella+Canvas 3001Y,DTG,europe,Printify,SwiftPOD,,12.02,13.49,25.51,2.5,7.3,2026-12-22
+youth-tee,Bella+Canvas 3001Y,DTG,europe,Printify,Monster Digital,,13.56,13.49,27.05,2.6,8.3,2026-12-22
+youth-tee,Bella+Canvas 3001Y,DTG,europe,Printify,Marco Fine Arts,,13.81,13.49,27.30,5.1,8.4,2026-12-22
+youth-tee,Bella+Canvas 3001Y,DTG,europe,Printify,Dimona Tee,,14.20,13.49,27.69,3.4,7.3,2026-12-22
+youth-tee,Bella+Canvas 3001Y,DTG,europe,Printify,T Shirt and Sons,,15.50,13.49,28.99,0.8,9.6,2026-12-22
+canvas,"Stretched canvas, 1.25 in deep, 6x6 in",giclee,uk,Printify,Printify Choice,,10.82,8.39,19.21,3.2,8.9,2026-12-22
+canvas,"Stretched canvas, 1.25 in deep, 6x6 in",giclee,uk,Printify,Jondo,United Kingdom,12.50,8.39,20.89,2.5,7.5,2026-12-22
+canvas,"Stretched canvas, 1.25 in deep, 6x6 in",giclee,canada,Printify,Printify Choice,,10.82,15.69,26.51,3.2,8.9,2026-12-22
+canvas,"Stretched canvas, 1.25 in deep, 6x6 in",giclee,canada,Printify,Jondo,Canada,12.50,15.69,28.19,2.5,7.5,2026-12-22
+canvas,"Stretched canvas, 1.25 in deep, 6x6 in",giclee,australia,Printify,Printify Choice,,10.82,18.29,29.11,3.2,8.9,2026-12-22
+canvas,"Stretched canvas, 1.25 in deep, 6x6 in",giclee,australia,Printify,Jondo,Australia,12.50,18.29,30.79,2.5,7.5,2026-12-22
+canvas,"Stretched canvas, 1.25 in deep, 6x6 in",giclee,europe,Printify,Printify Choice,,10.82,8.09,18.91,3.2,8.9,2026-12-22
+canvas,"Stretched canvas, 1.25 in deep, 6x6 in",giclee,europe,Printify,Jondo,Spain,12.50,8.09,20.59,2.5,7.5,2026-12-22
+framed-poster,"Framed poster, 11x14 in",framed,uk,Printify,Printify Choice,,35.89,57.19,93.08,4.1,8.9,2026-12-22
+framed-poster,"Framed poster, 11x14 in",framed,uk,Printify,Sensaria,,42.98,61.09,104.07,3.6,8.4,2026-12-22
+framed-poster,"Framed poster, 11x14 in",framed,uk,Gelato,Gelato Local,GB,26.26,6.97,33.23,7,,2026-12-22
+framed-poster,"Framed poster, 11x14 in",framed,canada,Printify,Printify Choice,,35.89,48.19,84.08,4.1,8.9,2026-12-22
+framed-poster,"Framed poster, 11x14 in",framed,canada,Printify,Sensaria,,42.98,50.59,93.57,3.6,8.4,2026-12-22
+framed-poster,"Framed poster, 11x14 in",framed,canada,Gelato,Gelato Local,CA,33.56,17.90,51.46,4,,2026-12-22
+framed-poster,"Framed poster, 11x14 in",framed,australia,Printify,Printify Choice,,35.89,57.19,93.08,4.1,8.9,2026-12-22
+framed-poster,"Framed poster, 11x14 in",framed,australia,Printify,Sensaria,,42.98,61.09,104.07,3.6,8.4,2026-12-22
+framed-poster,"Framed poster, 11x14 in",framed,australia,Gelato,Gelato Local,AU,38.58,9.23,47.81,6,,2026-12-22
+framed-poster,"Framed poster, 11x14 in",framed,europe,Printify,Printify Choice,,35.89,57.89,93.78,4.1,8.9,2026-12-22
+framed-poster,"Framed poster, 11x14 in",framed,europe,Printify,Sensaria,,42.98,61.69,104.67,3.6,8.4,2026-12-22
+framed-poster,"Framed poster, 11x14 in",framed,europe,Gelato,Gelato Local,NL,27.06,8.46,35.52,6,,2026-12-22
+beanie,Yupoong 1501KC cuffed beanie,embroidery,uk,Printify,Printful,United Kingdom,15.26,4.59,19.85,1.1,8.5,2026-12-22
+beanie,Yupoong 1501KC cuffed beanie,embroidery,uk,Printify,Printify Choice,,15.26,10.39,25.65,1.5,8.9,2026-12-22
+beanie,Yupoong 1501KC cuffed beanie,embroidery,uk,Gelato,Gelato Local,GB,16.41,4.40,20.81,16,,2026-12-22
+beanie,Yupoong 1501KC cuffed beanie,embroidery,canada,Printify,Printful,Canada,15.26,9.69,24.95,1.1,8.5,2026-12-22
+beanie,Yupoong 1501KC cuffed beanie,embroidery,canada,Printify,Printify Choice,,15.26,9.69,24.95,1.5,8.9,2026-12-22
+beanie,Yupoong 1501KC cuffed beanie,embroidery,australia,Printify,Printful,,15.26,12.99,28.25,1.1,8.5,2026-12-22
+beanie,Yupoong 1501KC cuffed beanie,embroidery,australia,Printify,Printify Choice,,15.26,12.99,28.25,1.5,8.9,2026-12-22
+beanie,Yupoong 1501KC cuffed beanie,embroidery,europe,Printify,Printful,Latvia;Spain,15.26,4.79,20.05,1.1,8.5,2026-12-22
+beanie,Yupoong 1501KC cuffed beanie,embroidery,europe,Printify,Printify Choice,,15.26,10.39,25.65,1.5,8.9,2026-12-22
+beanie,Yupoong 1501KC cuffed beanie,embroidery,europe,Gelato,Gelato Local,NL,13.73,4.83,18.56,7,,2026-12-22
+socks,Sublimation crew socks,sublimation,uk,Printify,SPOKE Custom Products,,7.39,14.69,22.08,1.2,7.8,2026-12-22
+socks,Sublimation crew socks,sublimation,canada,Printify,SPOKE Custom Products,,7.39,9.19,16.58,1.2,7.8,2026-12-22
+socks,Sublimation crew socks,sublimation,australia,Printify,SPOKE Custom Products,,7.39,14.69,22.08,1.2,7.8,2026-12-22
+socks,Sublimation crew socks,sublimation,europe,Printify,SPOKE Custom Products,,7.39,17.59,24.98,1.2,7.8,2026-12-22
+leggings,All-over-print spandex leggings,cut-sew,uk,Printify,Printify Choice,,36.74,5.69,42.43,1.2,8.9,2026-12-22
+leggings,All-over-print spandex leggings,cut-sew,uk,Printify,Colorway,United Kingdom,36.77,5.69,42.46,2,6.4,2026-12-22
+leggings,All-over-print spandex leggings,cut-sew,canada,Printify,Printify Choice,,36.74,23.79,60.53,1.2,8.9,2026-12-22
+leggings,All-over-print spandex leggings,cut-sew,canada,Printify,Colorway,,36.77,23.79,60.56,2,6.4,2026-12-22
+leggings,All-over-print spandex leggings,cut-sew,australia,Printify,Printify Choice,,36.74,12.89,49.63,1.2,8.9,2026-12-22
+leggings,All-over-print spandex leggings,cut-sew,australia,Printify,Colorway,Australia,36.77,12.89,49.66,2,6.4,2026-12-22
+leggings,All-over-print spandex leggings,cut-sew,europe,Printify,Printify Choice,,36.74,24.49,61.23,1.2,8.9,2026-12-22
+leggings,All-over-print spandex leggings,cut-sew,europe,Printify,Colorway,,36.77,24.49,61.26,2,6.4,2026-12-22
+throw-pillow,"Spun polyester square pillow, 14x14 in",cut-sew,uk,Printify,Printify Choice,,16.64,12.79,29.43,1.7,8.9,2026-12-22
+throw-pillow,"Spun polyester square pillow, 14x14 in",cut-sew,uk,Printify,MWW On Demand,,16.67,12.79,29.46,1.5,8.2,2026-12-22
+throw-pillow,"Spun polyester square pillow, 14x14 in",cut-sew,canada,Printify,Printify Choice,,16.64,12.09,28.73,1.7,8.9,2026-12-22
+throw-pillow,"Spun polyester square pillow, 14x14 in",cut-sew,canada,Printify,MWW On Demand,,16.67,12.09,28.76,1.5,8.2,2026-12-22
+throw-pillow,"Spun polyester square pillow, 14x14 in",cut-sew,australia,Printify,Printify Choice,,16.64,12.79,29.43,1.7,8.9,2026-12-22
+throw-pillow,"Spun polyester square pillow, 14x14 in",cut-sew,australia,Printify,MWW On Demand,,16.67,12.79,29.46,1.5,8.2,2026-12-22
+throw-pillow,"Spun polyester square pillow, 14x14 in",cut-sew,europe,Printify,Printify Choice,,16.64,12.79,29.43,1.7,8.9,2026-12-22
+throw-pillow,"Spun polyester square pillow, 14x14 in",cut-sew,europe,Printify,MWW On Demand,Germany,16.67,12.79,29.46,1.5,8.2,2026-12-22
+blanket,"Velveteen plush throw blanket, 50x60 in",sublimation,uk,Printify,Smart Printee,,11.82,18.69,30.51,2.7,9.5,2026-12-22
+blanket,"Velveteen plush throw blanket, 50x60 in",sublimation,canada,Printify,Smart Printee,,11.82,25.69,37.51,2.7,9.5,2026-12-22
+blanket,"Velveteen plush throw blanket, 50x60 in",sublimation,australia,Printify,Smart Printee,,11.82,25.69,37.51,2.7,9.5,2026-12-22
+blanket,"Velveteen plush throw blanket, 50x60 in",sublimation,europe,Printify,Smart Printee,,11.82,21.39,33.21,2.7,9.5,2026-12-22
+tumbler-20oz,"Stainless steel tumbler with straw, 20oz",UV,uk,Printify,Printful,,21.79,7.29,29.08,3.3,8.5,2026-12-22
+tumbler-20oz,"Stainless steel tumbler with straw, 20oz",UV,uk,Printify,Printify Choice,,21.79,20.79,42.58,3.2,8.9,2026-12-22
+tumbler-20oz,"Stainless steel tumbler with straw, 20oz",UV,canada,Printify,Printful,,21.79,11.89,33.68,3.3,8.5,2026-12-22
+tumbler-20oz,"Stainless steel tumbler with straw, 20oz",UV,canada,Printify,Printify Choice,,21.79,14.09,35.88,3.2,8.9,2026-12-22
+tumbler-20oz,"Stainless steel tumbler with straw, 20oz",UV,australia,Printify,Printful,,21.79,9.59,31.38,3.3,8.5,2026-12-22
+tumbler-20oz,"Stainless steel tumbler with straw, 20oz",UV,australia,Printify,Printify Choice,,21.79,20.79,42.58,3.2,8.9,2026-12-22
+tumbler-20oz,"Stainless steel tumbler with straw, 20oz",UV,europe,Printify,Printful,Latvia,21.79,7.79,29.58,3.3,8.5,2026-12-22
+tumbler-20oz,"Stainless steel tumbler with straw, 20oz",UV,europe,Printify,Printify Choice,,21.79,20.79,42.58,3.2,8.9,2026-12-22
+tumbler-20oz,"Stainless steel tumbler with straw, 20oz",UV,europe,Gelato,Gelato Local,NL,24.06,8.27,32.33,7,,2026-12-22
+ceramic-ornament,"Ceramic ornament, one-sided print",sublimation,uk,Printify,Printify Choice,,6.31,9.89,16.20,0.6,8.9,2026-12-22
+ceramic-ornament,"Ceramic ornament, one-sided print",sublimation,uk,Printify,Imagine Your Photos,,6.34,9.89,16.23,0.6,9.3,2026-12-22
+ceramic-ornament,"Ceramic ornament, one-sided print",sublimation,canada,Printify,Printify Choice,,6.31,9.89,16.20,0.6,8.9,2026-12-22
+ceramic-ornament,"Ceramic ornament, one-sided print",sublimation,canada,Printify,Imagine Your Photos,,6.34,9.89,16.23,0.6,9.3,2026-12-22
+ceramic-ornament,"Ceramic ornament, one-sided print",sublimation,australia,Printify,Printify Choice,,6.31,9.89,16.20,0.6,8.9,2026-12-22
+ceramic-ornament,"Ceramic ornament, one-sided print",sublimation,australia,Printify,Imagine Your Photos,,6.34,9.89,16.23,0.6,9.3,2026-12-22
+ceramic-ornament,"Ceramic ornament, one-sided print",sublimation,europe,Printify,Printify Choice,,6.31,9.49,15.80,0.6,8.9,2026-12-22
+ceramic-ornament,"Ceramic ornament, one-sided print",sublimation,europe,Printify,Imagine Your Photos,,6.34,9.49,15.83,0.6,9.3,2026-12-22
+greeting-card,"Folded greeting card with envelope, 270 gsm, 5x7 in",print,canada,Printify,Printify Choice,,4.32,20.79,25.11,1.8,8.9,2026-12-22
+greeting-card,"Folded greeting card with envelope, 270 gsm, 5x7 in",print,canada,Printify,Taylor,,4.35,20.79,25.14,1.7,7.3,2026-12-22
+bucket-hat,Big Accessories BX003 bucket hat,embroidery,uk,Printify,Printful,,18.82,4.59,23.41,1.1,8.5,2026-12-22
+bucket-hat,Big Accessories BX003 bucket hat,embroidery,uk,Printify,Printify Choice,,18.82,10.39,29.21,1.5,8.9,2026-12-22
+bucket-hat,Big Accessories BX003 bucket hat,embroidery,canada,Printify,Printful,,18.82,9.69,28.51,1.1,8.5,2026-12-22
+bucket-hat,Big Accessories BX003 bucket hat,embroidery,canada,Printify,Printify Choice,,18.82,9.69,28.51,1.5,8.9,2026-12-22
+bucket-hat,Big Accessories BX003 bucket hat,embroidery,australia,Printify,Printful,,18.82,12.99,31.81,1.1,8.5,2026-12-22
+bucket-hat,Big Accessories BX003 bucket hat,embroidery,australia,Printify,Printify Choice,,18.82,12.99,31.81,1.5,8.9,2026-12-22
+bucket-hat,Big Accessories BX003 bucket hat,embroidery,europe,Printify,Printful,,18.82,4.79,23.61,1.1,8.5,2026-12-22
+bucket-hat,Big Accessories BX003 bucket hat,embroidery,europe,Printify,Printify Choice,,18.82,10.39,29.21,1.5,8.9,2026-12-22
+water-bottle,"Stainless steel water bottle, 17oz",UV,uk,Printify,Printful,,24.42,7.29,31.71,1.2,8.5,2026-12-22
+water-bottle,"Stainless steel water bottle, 17oz",UV,uk,Printify,Printify Choice,,24.39,20.79,45.18,3.7,8.9,2026-12-22
+water-bottle,"Stainless steel water bottle, 17oz",UV,uk,Gelato,Gelato Local,GB,18.83,10.44,29.27,7,,2026-12-22
+water-bottle,"Stainless steel water bottle, 17oz",UV,canada,Printify,Printful,,24.42,11.89,36.31,1.2,8.5,2026-12-22
+water-bottle,"Stainless steel water bottle, 17oz",UV,canada,Printify,Printify Choice,,24.39,14.09,38.48,3.7,8.9,2026-12-22
+water-bottle,"Stainless steel water bottle, 17oz",UV,canada,Gelato,Gelato Local,CA,16.45,12.54,28.99,6,,2026-12-22
+water-bottle,"Stainless steel water bottle, 17oz",UV,australia,Printify,Printful,,24.42,9.59,34.01,1.2,8.5,2026-12-22
+water-bottle,"Stainless steel water bottle, 17oz",UV,australia,Printify,Printify Choice,,24.39,20.79,45.18,3.7,8.9,2026-12-22
+water-bottle,"Stainless steel water bottle, 17oz",UV,australia,Gelato,Gelato Local,AU,22.53,8.92,31.45,6,,2026-12-22
+water-bottle,"Stainless steel water bottle, 17oz",UV,europe,Printify,Printful,Latvia,24.42,7.79,32.21,1.2,8.5,2026-12-22
+water-bottle,"Stainless steel water bottle, 17oz",UV,europe,Printify,Printify Choice,,24.39,20.79,45.18,3.7,8.9,2026-12-22
+water-bottle,"Stainless steel water bottle, 17oz",UV,europe,Gelato,Gelato Local,SE,18.28,9.50,27.78,7,,2026-12-22
+jigsaw-puzzle,"Jigsaw puzzle with tin, 8x10 in",sublimation,uk,Printify,Printify Choice,,17.97,12.49,30.46,1.6,8.9,2026-12-22
+jigsaw-puzzle,"Jigsaw puzzle with tin, 8x10 in",sublimation,uk,Printify,Imagine Your Photos,,18.00,12.49,30.49,1.7,9.3,2026-12-22
+jigsaw-puzzle,"Jigsaw puzzle with tin, 8x10 in",sublimation,canada,Printify,Printify Choice,,17.97,10.29,28.26,1.6,8.9,2026-12-22
+jigsaw-puzzle,"Jigsaw puzzle with tin, 8x10 in",sublimation,canada,Printify,Imagine Your Photos,,18.00,10.29,28.29,1.7,9.3,2026-12-22
+jigsaw-puzzle,"Jigsaw puzzle with tin, 8x10 in",sublimation,australia,Printify,Printify Choice,,17.97,12.49,30.46,1.6,8.9,2026-12-22
+jigsaw-puzzle,"Jigsaw puzzle with tin, 8x10 in",sublimation,australia,Printify,Imagine Your Photos,,18.00,12.49,30.49,1.7,9.3,2026-12-22
+jigsaw-puzzle,"Jigsaw puzzle with tin, 8x10 in",sublimation,europe,Printify,Printify Choice,,17.97,11.99,29.96,1.6,8.9,2026-12-22
+jigsaw-puzzle,"Jigsaw puzzle with tin, 8x10 in",sublimation,europe,Printify,Imagine Your Photos,,18.00,11.99,29.99,1.7,9.3,2026-12-22
+mousepad,"Stitched-edge gaming mouse pad, 18x16 in",sublimation,uk,Printify,Printify Choice,,9.84,14.89,24.73,1.2,8.9,2026-12-22
+mousepad,"Stitched-edge gaming mouse pad, 18x16 in",sublimation,uk,Printify,SPOKE Custom Products,,9.87,14.89,24.76,1.3,7.8,2026-12-22
+mousepad,"Stitched-edge gaming mouse pad, 18x16 in",sublimation,canada,Printify,Printify Choice,,9.84,14.09,23.93,1.2,8.9,2026-12-22
+mousepad,"Stitched-edge gaming mouse pad, 18x16 in",sublimation,canada,Printify,SPOKE Custom Products,,9.87,14.09,23.96,1.3,7.8,2026-12-22
+mousepad,"Stitched-edge gaming mouse pad, 18x16 in",sublimation,australia,Printify,Printify Choice,,9.84,14.89,24.73,1.2,8.9,2026-12-22
+mousepad,"Stitched-edge gaming mouse pad, 18x16 in",sublimation,australia,Printify,SPOKE Custom Products,,9.87,14.89,24.76,1.3,7.8,2026-12-22
+mousepad,"Stitched-edge gaming mouse pad, 18x16 in",sublimation,europe,Printify,Printify Choice,,9.84,17.79,27.63,1.2,8.9,2026-12-22
+mousepad,"Stitched-edge gaming mouse pad, 18x16 in",sublimation,europe,Printify,SPOKE Custom Products,,9.87,17.79,27.66,1.3,7.8,2026-12-22
+infant-bodysuit,Rabbit Skins 4424,DTG,uk,Printify,T Shirt and Sons,United Kingdom,13.43,3.59,17.02,1.1,9.6,2026-12-22
+infant-bodysuit,Rabbit Skins 4424,DTG,uk,Printify,Printify Choice,,10.77,10.39,21.16,2.5,8.9,2026-12-22
+infant-bodysuit,Rabbit Skins 4424,DTG,uk,Printify,Monster Digital,,11.08,10.39,21.47,2.4,8.3,2026-12-22
+infant-bodysuit,Rabbit Skins 4424,DTG,uk,Printify,SwiftPOD,,11.10,10.39,21.49,2.8,7.3,2026-12-22
+infant-bodysuit,Rabbit Skins 4424,DTG,uk,Printify,Dimona Tee,,17.90,10.39,28.29,2.8,7.3,2026-12-22
+infant-bodysuit,Rabbit Skins 4424,DTG,uk,Printify,Duplium,,18.39,11.49,29.88,2.1,7.7,2026-12-22
+infant-bodysuit,Rabbit Skins 4424,DTG,canada,Printify,Printify Choice,,10.77,9.69,20.46,2.5,8.9,2026-12-22
+infant-bodysuit,Rabbit Skins 4424,DTG,canada,Printify,Monster Digital,,11.08,9.69,20.77,2.4,8.3,2026-12-22
+infant-bodysuit,Rabbit Skins 4424,DTG,canada,Printify,SwiftPOD,,11.10,9.69,20.79,2.8,7.3,2026-12-22
+infant-bodysuit,Rabbit Skins 4424,DTG,canada,Printify,Print Geek,Canada,14.29,7.09,21.38,2.1,9.3,2026-12-22
+infant-bodysuit,Rabbit Skins 4424,DTG,canada,Printify,Duplium,Canada,18.39,8.59,26.98,2.1,7.7,2026-12-22
+infant-bodysuit,Rabbit Skins 4424,DTG,canada,Printify,Dimona Tee,,17.90,9.69,27.59,2.8,7.3,2026-12-22
+infant-bodysuit,Rabbit Skins 4424,DTG,canada,Printify,T Shirt and Sons,,13.43,23.79,37.22,1.1,9.6,2026-12-22
+infant-bodysuit,Rabbit Skins 4424,DTG,australia,Printify,Printify Choice,,10.77,12.99,23.76,2.5,8.9,2026-12-22
+infant-bodysuit,Rabbit Skins 4424,DTG,australia,Printify,Monster Digital,,11.08,12.99,24.07,2.4,8.3,2026-12-22
+infant-bodysuit,Rabbit Skins 4424,DTG,australia,Printify,SwiftPOD,,11.10,12.99,24.09,2.8,7.3,2026-12-22
+infant-bodysuit,Rabbit Skins 4424,DTG,australia,Printify,Duplium,,18.39,11.49,29.88,2.1,7.7,2026-12-22
+infant-bodysuit,Rabbit Skins 4424,DTG,australia,Printify,Dimona Tee,,17.90,12.99,30.89,2.8,7.3,2026-12-22
+infant-bodysuit,Rabbit Skins 4424,DTG,australia,Printify,T Shirt and Sons,,13.43,23.79,37.22,1.1,9.6,2026-12-22
+infant-bodysuit,Rabbit Skins 4424,DTG,europe,Printify,Printify Choice,,10.77,10.39,21.16,2.5,8.9,2026-12-22
+infant-bodysuit,Rabbit Skins 4424,DTG,europe,Printify,Monster Digital,,11.08,13.49,24.57,2.4,8.3,2026-12-22
+infant-bodysuit,Rabbit Skins 4424,DTG,europe,Printify,SwiftPOD,,11.10,13.49,24.59,2.8,7.3,2026-12-22
+infant-bodysuit,Rabbit Skins 4424,DTG,europe,Printify,T Shirt and Sons,,13.43,13.49,26.92,1.1,9.6,2026-12-22
+infant-bodysuit,Rabbit Skins 4424,DTG,europe,Printify,Dimona Tee,,17.90,13.49,31.39,2.8,7.3,2026-12-22
+infant-bodysuit,Rabbit Skins 4424,DTG,europe,Printify,Duplium,,18.39,14.49,32.88,2.1,7.7,2026-12-22
+backpack,All-over-print backpack,cut-sew,uk,Printify,Printify Choice,,44.12,10.39,54.51,2,8.9,2026-12-22
+backpack,All-over-print backpack,cut-sew,uk,Printify,MWW On Demand,,44.15,20.79,64.94,1.7,8.3,2026-12-22
+backpack,All-over-print backpack,cut-sew,canada,Printify,Printify Choice,,44.12,9.69,53.81,2,8.9,2026-12-22
+backpack,All-over-print backpack,cut-sew,canada,Printify,MWW On Demand,,44.15,14.99,59.14,1.7,8.3,2026-12-22
+backpack,All-over-print backpack,cut-sew,australia,Printify,Printify Choice,,44.12,12.99,57.11,2,8.9,2026-12-22
+backpack,All-over-print backpack,cut-sew,australia,Printify,MWW On Demand,,44.15,20.79,64.94,1.7,8.3,2026-12-22
+backpack,All-over-print backpack,cut-sew,europe,Printify,MWW On Demand,,44.15,6.69,50.84,1.7,8.3,2026-12-22
+backpack,All-over-print backpack,cut-sew,europe,Printify,Printify Choice,,44.12,10.39,54.51,2,8.9,2026-12-22
+wall-calendar,"2027 wall calendar, 10.8x8.4 in, 270 gsm semi-gloss",print,uk,Printify,Printify Choice,,11.87,29.19,41.06,2.4,8.9,2026-12-22
+wall-calendar,"2027 wall calendar, 10.8x8.4 in, 270 gsm semi-gloss",print,uk,Printify,Today's Graphics,,11.90,41.99,53.89,2.4,9.3,2026-12-22
+wall-calendar,"2027 wall calendar, 10.8x8.4 in, 270 gsm semi-gloss",print,uk,Gelato,Gelato Local,GB,9.51,7.40,16.91,7,,2026-12-22
+wall-calendar,"2027 wall calendar, 10.8x8.4 in, 270 gsm semi-gloss",print,canada,Printify,Printify Choice,,11.87,23.09,34.96,2.4,8.9,2026-12-22
+wall-calendar,"2027 wall calendar, 10.8x8.4 in, 270 gsm semi-gloss",print,canada,Printify,Today's Graphics,,11.90,23.09,34.99,2.4,9.3,2026-12-22
+wall-calendar,"2027 wall calendar, 10.8x8.4 in, 270 gsm semi-gloss",print,canada,Gelato,Gelato Local,CA,9.59,9.69,19.28,5,,2026-12-22
+wall-calendar,"2027 wall calendar, 10.8x8.4 in, 270 gsm semi-gloss",print,australia,Printify,Printify Choice,,11.87,29.19,41.06,2.4,8.9,2026-12-22
+wall-calendar,"2027 wall calendar, 10.8x8.4 in, 270 gsm semi-gloss",print,australia,Printify,Today's Graphics,,11.90,41.99,53.89,2.4,9.3,2026-12-22
+wall-calendar,"2027 wall calendar, 10.8x8.4 in, 270 gsm semi-gloss",print,australia,Gelato,Gelato Local,AU,10.39,8.21,18.60,6,,2026-12-22
+wall-calendar,"2027 wall calendar, 10.8x8.4 in, 270 gsm semi-gloss",print,europe,Printify,Printify Choice,,11.87,31.49,43.36,2.4,8.9,2026-12-22
+wall-calendar,"2027 wall calendar, 10.8x8.4 in, 270 gsm semi-gloss",print,europe,Printify,Today's Graphics,,11.90,43.49,55.39,2.4,9.3,2026-12-22
+wall-calendar,"2027 wall calendar, 10.8x8.4 in, 270 gsm semi-gloss",print,europe,Gelato,Gelato Local,DE,10.37,7.63,18.00,5,,2026-12-22
+embroidered-polo,Port Authority K500,embroidery,uk,Printify,Printful,,23.02,4.79,27.81,2.2,8.5,2026-12-22
+embroidered-polo,Port Authority K500,embroidery,uk,Printify,Printify Choice,,23.02,10.39,33.41,1.8,8.9,2026-12-22
+embroidered-polo,Port Authority K500,embroidery,canada,Printify,Printful,,23.02,9.69,32.71,2.2,8.5,2026-12-22
+embroidered-polo,Port Authority K500,embroidery,canada,Printify,Printify Choice,,23.02,9.69,32.71,1.8,8.9,2026-12-22
+embroidered-polo,Port Authority K500,embroidery,australia,Printify,Printful,,23.02,12.99,36.01,2.2,8.5,2026-12-22
+embroidered-polo,Port Authority K500,embroidery,australia,Printify,Printify Choice,,23.02,12.99,36.01,1.8,8.9,2026-12-22
+embroidered-polo,Port Authority K500,embroidery,europe,Printify,Printful,,23.02,4.99,28.01,2.2,8.5,2026-12-22
+embroidered-polo,Port Authority K500,embroidery,europe,Printify,Printify Choice,,23.02,10.39,33.41,1.8,8.9,2026-12-22
+heavyweight-sweatpant,Bella+Canvas 4737,DTG,uk,Printify,Printify Choice,,42.88,15.59,58.47,3.1,8.9,2026-12-22
+heavyweight-sweatpant,Bella+Canvas 4737,DTG,canada,Printify,Printify Choice,,42.88,13.19,56.07,3.1,8.9,2026-12-22
+heavyweight-sweatpant,Bella+Canvas 4737,DTG,australia,Printify,Printify Choice,,42.88,22.79,65.67,3.1,8.9,2026-12-22
+heavyweight-sweatpant,Bella+Canvas 4737,DTG,europe,Printify,Printify Choice,,42.88,15.59,58.47,3.1,8.9,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,uk,Printify,Shirt Monkey,United Kingdom,9.36,3.59,12.95,1.1,9.3,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,uk,Printify,T Shirt and Sons,United Kingdom,9.45,3.59,13.04,1.2,9.6,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,uk,Printify,Printful,United Kingdom,8.55,4.79,13.34,1.2,8.5,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,uk,Printify,Print Clever,United Kingdom,10.88,3.59,14.47,1.5,8.6,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,uk,Printify,OPT OnDemand,,8.97,7.79,16.76,1,9.2,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,uk,Printify,Atelier Katanga,,9.24,7.79,17.03,2.9,7.4,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,uk,Printify,Textildruck Europa,,9.44,7.79,17.23,1.1,8.4,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,uk,Printify,Stacked Commerce,,9.42,10.39,19.81,0.7,9.5,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,uk,Printify,Stakes Manufacturing,,9.55,10.39,19.94,2.9,7.8,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,uk,Printify,Printify Choice,United Kingdom,9.68,10.39,20.07,2.1,8.9,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,uk,Printify,SwiftPOD,,9.98,10.39,20.37,1.5,7.3,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,uk,Printify,Monster Digital,,10.05,10.39,20.44,2.5,8.3,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,uk,Printify,Marco Fine Arts,,10.51,10.39,20.90,2.6,8.4,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,uk,Printify,Dimona Tee,,10.88,10.39,21.27,2,7.3,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,uk,Printify,Underground Threads,,11.56,10.39,21.95,4.1,8.3,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,uk,Printify,Fulfill Engine,,12.20,10.39,22.59,2.3,7.6,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,uk,Printify,Duplium,,14.28,11.49,25.77,2.7,7.7,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,uk,Printify,QTCo,,11.32,15.09,26.41,0.3,9.5,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,uk,Printify,The Print Bar,,12.43,15.09,27.52,1.7,9.2,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,uk,Printify,Prima Printing,,11.43,41.79,53.22,2.5,6.6,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,uk,Gelato,Gelato Local,GB,10.18,4.45,14.63,7,,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,canada,Printify,Printful,Canada,8.55,9.69,18.24,1.2,8.5,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,canada,Printify,Stacked Commerce,,9.42,9.69,19.11,0.7,9.5,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,canada,Printify,Stakes Manufacturing,,9.55,9.69,19.24,2.9,7.8,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,canada,Printify,Printify Choice,Canada,9.68,9.69,19.37,2.1,8.9,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,canada,Printify,Atelier Katanga,,9.24,10.39,19.63,2.9,7.4,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,canada,Printify,SwiftPOD,,9.98,9.69,19.67,1.5,7.3,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,canada,Printify,Monster Digital,,10.05,9.69,19.74,2.5,8.3,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,canada,Printify,Print Geek,Canada,12.96,7.09,20.05,1.6,9.4,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,canada,Printify,Marco Fine Arts,,10.51,9.69,20.20,2.6,8.4,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,canada,Printify,Dimona Tee,,10.88,9.69,20.57,2,7.3,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,canada,Printify,Shirt Monkey,,9.36,11.69,21.05,1.1,9.3,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,canada,Printify,Underground Threads,,11.56,9.69,21.25,4.1,8.3,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,canada,Printify,Fulfill Engine,,12.20,9.69,21.89,2.3,7.6,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,canada,Printify,OPT OnDemand,,8.97,12.99,21.96,1,9.2,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,canada,Printify,Textildruck Europa,,9.44,12.99,22.43,1.1,8.4,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,canada,Printify,Print Clever,,10.88,11.69,22.57,1.5,8.6,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,canada,Printify,Duplium,Canada,14.28,8.59,22.87,2.7,7.7,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,canada,Printify,QTCo,,11.32,15.09,26.41,0.3,9.5,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,canada,Printify,Prima Printing,,11.43,15.69,27.12,2.5,6.6,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,canada,Printify,The Print Bar,,12.43,15.09,27.52,1.7,9.2,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,canada,Printify,T Shirt and Sons,,9.45,23.79,33.24,1.2,9.6,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,canada,Gelato,Gelato Local,CA,11.42,9.62,21.04,7,,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,australia,Printify,QTCo,Australia,11.32,6.69,18.01,0.3,9.5,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,australia,Printify,Prima Printing,Australia,11.43,6.69,18.12,2.5,6.6,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,australia,Printify,The Print Bar,Australia,12.43,6.69,19.12,1.7,9.2,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,australia,Printify,Atelier Katanga,,9.24,10.39,19.63,2.9,7.4,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,australia,Printify,Printful,,8.55,12.99,21.54,1.2,8.5,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,australia,Printify,OPT OnDemand,,8.97,12.99,21.96,1,9.2,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,australia,Printify,Shirt Monkey,,9.36,12.99,22.35,1.1,9.3,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,australia,Printify,Stacked Commerce,,9.42,12.99,22.41,0.7,9.5,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,australia,Printify,Textildruck Europa,,9.44,12.99,22.43,1.1,8.4,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,australia,Printify,Stakes Manufacturing,,9.55,12.99,22.54,2.9,7.8,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,australia,Printify,Printify Choice,Australia,9.68,12.99,22.67,2.1,8.9,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,australia,Printify,SwiftPOD,,9.98,12.99,22.97,1.5,7.3,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,australia,Printify,Monster Digital,,10.05,12.99,23.04,2.5,8.3,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,australia,Printify,Marco Fine Arts,,10.51,12.99,23.50,2.6,8.4,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,australia,Printify,Dimona Tee,,10.88,12.99,23.87,2,7.3,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,australia,Printify,Print Clever,,10.88,12.99,23.87,1.5,8.6,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,australia,Printify,Underground Threads,,11.56,12.99,24.55,4.1,8.3,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,australia,Printify,Fulfill Engine,,12.20,12.99,25.19,2.3,7.6,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,australia,Printify,Duplium,,14.28,11.49,25.77,2.7,7.7,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,australia,Printify,T Shirt and Sons,,9.45,23.79,33.24,1.2,9.6,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,australia,Gelato,Gelato Local,AU,12.72,9.16,21.88,8,,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,europe,Printify,OPT OnDemand,Czech Republic,8.97,3.99,12.96,1,9.2,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,europe,Printify,Atelier Katanga,France,9.24,3.89,13.13,2.9,7.4,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,europe,Printify,Textildruck Europa,Germany,9.44,3.89,13.33,1.1,8.4,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,europe,Printify,Printful,Latvia;Spain,8.55,4.99,13.54,1.2,8.5,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,europe,Printify,Printify Choice,Czech Republic;Germany,9.68,10.39,20.07,2.1,8.9,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,europe,Printify,Shirt Monkey,,9.36,11.29,20.65,1.1,9.3,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,europe,Printify,Print Clever,,10.88,11.29,22.17,1.5,8.6,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,europe,Printify,Stacked Commerce,,9.42,13.49,22.91,0.7,9.5,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,europe,Printify,T Shirt and Sons,,9.45,13.49,22.94,1.2,9.6,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,europe,Printify,Stakes Manufacturing,,9.55,13.49,23.04,2.9,7.8,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,europe,Printify,SwiftPOD,,9.98,13.49,23.47,1.5,7.3,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,europe,Printify,Monster Digital,,10.05,13.49,23.54,2.5,8.3,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,europe,Printify,Marco Fine Arts,,10.51,13.49,24.00,2.6,8.4,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,europe,Printify,Dimona Tee,,10.88,13.49,24.37,2,7.3,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,europe,Printify,Underground Threads,,11.56,13.49,25.05,4.1,8.3,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,europe,Printify,Fulfill Engine,,12.20,13.49,25.69,2.3,7.6,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,europe,Printify,Duplium,,14.28,14.49,28.77,2.7,7.7,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,europe,Printify,QTCo,,11.32,17.99,29.31,0.3,9.5,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,europe,Printify,The Print Bar,,12.43,17.99,30.42,1.7,9.2,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,europe,Printify,Prima Printing,,11.43,43.69,55.12,2.5,6.6,2026-12-22
+gildan-classic-tee,Gildan 5000,DTG,europe,Gelato,Gelato Local,PL,8.94,5.07,14.01,15,,2026-12-22
+next-level-tee,Next Level 3600,DTG,uk,Printify,Printify Choice,,11.31,10.39,21.70,2.6,8.9,2026-12-22
+next-level-tee,Next Level 3600,DTG,uk,Printify,Monster Digital,,11.66,10.39,22.05,3.1,8.3,2026-12-22
+next-level-tee,Next Level 3600,DTG,uk,Printify,SwiftPOD,,12.22,10.39,22.61,2.6,7.3,2026-12-22
+next-level-tee,Next Level 3600,DTG,uk,Printify,Marco Fine Arts,,13.65,10.39,24.04,4,8.4,2026-12-22
+next-level-tee,Next Level 3600,DTG,uk,Printify,Underground Threads,,14.83,10.39,25.22,3,8.3,2026-12-22
+next-level-tee,Next Level 3600,DTG,uk,Printify,Dimona Tee,,15.55,10.39,25.94,1.2,7.3,2026-12-22
+next-level-tee,Next Level 3600,DTG,uk,Printify,Duplium,,19.89,11.49,31.38,3.6,7.7,2026-12-22
+next-level-tee,Next Level 3600,DTG,uk,Printify,The Print Bar,,22.22,15.09,37.31,3.2,9.2,2026-12-22
+next-level-tee,Next Level 3600,DTG,canada,Printify,Printify Choice,,11.31,9.69,21.00,2.6,8.9,2026-12-22
+next-level-tee,Next Level 3600,DTG,canada,Printify,Monster Digital,,11.66,9.69,21.35,3.1,8.3,2026-12-22
+next-level-tee,Next Level 3600,DTG,canada,Printify,SwiftPOD,,12.22,9.69,21.91,2.6,7.3,2026-12-22
+next-level-tee,Next Level 3600,DTG,canada,Printify,Marco Fine Arts,,13.65,9.69,23.34,4,8.4,2026-12-22
+next-level-tee,Next Level 3600,DTG,canada,Printify,Underground Threads,,14.83,9.69,24.52,3,8.3,2026-12-22
+next-level-tee,Next Level 3600,DTG,canada,Printify,Dimona Tee,,15.55,9.69,25.24,1.2,7.3,2026-12-22
+next-level-tee,Next Level 3600,DTG,canada,Printify,Duplium,Canada,19.89,8.59,28.48,3.6,7.7,2026-12-22
+next-level-tee,Next Level 3600,DTG,canada,Printify,The Print Bar,,22.22,15.09,37.31,3.2,9.2,2026-12-22
+next-level-tee,Next Level 3600,DTG,canada,Gelato,Gelato Local,CA,14.58,9.62,24.20,7,,2026-12-22
+next-level-tee,Next Level 3600,DTG,australia,Printify,Printify Choice,,11.31,12.99,24.30,2.6,8.9,2026-12-22
+next-level-tee,Next Level 3600,DTG,australia,Printify,Monster Digital,,11.66,12.99,24.65,3.1,8.3,2026-12-22
+next-level-tee,Next Level 3600,DTG,australia,Printify,SwiftPOD,,12.22,12.99,25.21,2.6,7.3,2026-12-22
+next-level-tee,Next Level 3600,DTG,australia,Printify,Marco Fine Arts,,13.65,12.99,26.64,4,8.4,2026-12-22
+next-level-tee,Next Level 3600,DTG,australia,Printify,Underground Threads,,14.83,12.99,27.82,3,8.3,2026-12-22
+next-level-tee,Next Level 3600,DTG,australia,Printify,Dimona Tee,,15.55,12.99,28.54,1.2,7.3,2026-12-22
+next-level-tee,Next Level 3600,DTG,australia,Printify,The Print Bar,Australia,22.22,6.69,28.91,3.2,9.2,2026-12-22
+next-level-tee,Next Level 3600,DTG,australia,Printify,Duplium,,19.89,11.49,31.38,3.6,7.7,2026-12-22
+next-level-tee,Next Level 3600,DTG,australia,Gelato,Gelato Local,AU,15.55,9.16,24.71,5,,2026-12-22
+next-level-tee,Next Level 3600,DTG,europe,Printify,Printify Choice,,11.31,10.39,21.70,2.6,8.9,2026-12-22
+next-level-tee,Next Level 3600,DTG,europe,Printify,Monster Digital,,11.66,13.49,25.15,3.1,8.3,2026-12-22
+next-level-tee,Next Level 3600,DTG,europe,Printify,SwiftPOD,,12.22,13.49,25.71,2.6,7.3,2026-12-22
+next-level-tee,Next Level 3600,DTG,europe,Printify,Marco Fine Arts,,13.65,13.49,27.14,4,8.4,2026-12-22
+next-level-tee,Next Level 3600,DTG,europe,Printify,Underground Threads,,14.83,13.49,28.32,3,8.3,2026-12-22
+next-level-tee,Next Level 3600,DTG,europe,Printify,Dimona Tee,,15.55,13.49,29.04,1.2,7.3,2026-12-22
+next-level-tee,Next Level 3600,DTG,europe,Printify,Duplium,,19.89,14.49,34.38,3.6,7.7,2026-12-22
+next-level-tee,Next Level 3600,DTG,europe,Printify,The Print Bar,,22.22,17.99,40.21,3.2,9.2,2026-12-22
+softstyle-tee,Gildan 64000,DTG,uk,Printify,Print Clever,United Kingdom,11.12,3.59,14.71,1.5,8.6,2026-12-22
+softstyle-tee,Gildan 64000,DTG,uk,Printify,Shirt Monkey,United Kingdom,11.34,3.59,14.93,1.4,9.3,2026-12-22
+softstyle-tee,Gildan 64000,DTG,uk,Printify,Atelier Katanga,,8.11,7.79,15.90,2.5,7.4,2026-12-22
+softstyle-tee,Gildan 64000,DTG,uk,Printify,OPT OnDemand,,8.66,7.79,16.45,1,9.2,2026-12-22
+softstyle-tee,Gildan 64000,DTG,uk,Printify,Textildruck Europa,,9.28,7.79,17.07,1.1,8.4,2026-12-22
+softstyle-tee,Gildan 64000,DTG,uk,Printify,T Shirt and Sons,United Kingdom,14.58,3.59,18.17,1.2,9.6,2026-12-22
+softstyle-tee,Gildan 64000,DTG,uk,Printify,Stakes Manufacturing,,9.31,10.39,19.70,2.5,7.8,2026-12-22
+softstyle-tee,Gildan 64000,DTG,uk,Printify,Stacked Commerce,,9.81,10.39,20.20,0.8,9.5,2026-12-22
+softstyle-tee,Gildan 64000,DTG,uk,Printify,Printify Choice,United Kingdom,10.10,10.39,20.49,2.5,8.9,2026-12-22
+softstyle-tee,Gildan 64000,DTG,uk,Printify,SwiftPOD,,10.29,10.39,20.68,2.5,7.3,2026-12-22
+softstyle-tee,Gildan 64000,DTG,uk,Printify,Dimona Tee,,10.31,10.39,20.70,3.2,7.3,2026-12-22
+softstyle-tee,Gildan 64000,DTG,uk,Printify,Monster Digital,,10.31,10.39,20.70,3,8.3,2026-12-22
+softstyle-tee,Gildan 64000,DTG,uk,Printify,Fulfill Engine,,11.33,10.39,21.72,4.1,7.6,2026-12-22
+softstyle-tee,Gildan 64000,DTG,uk,Printify,Underground Threads,,11.53,10.39,21.92,4.2,8.3,2026-12-22
+softstyle-tee,Gildan 64000,DTG,uk,Printify,Marco Fine Arts,,13.20,10.39,23.59,3,8.4,2026-12-22
+softstyle-tee,Gildan 64000,DTG,uk,Printify,Duplium,,13.84,11.49,25.33,2.5,7.7,2026-12-22
+softstyle-tee,Gildan 64000,DTG,uk,Printify,The Print Bar,,12.44,15.09,27.53,2.2,9.2,2026-12-22
+softstyle-tee,Gildan 64000,DTG,uk,Printify,Prima Printing,,9.54,41.79,51.33,2.4,6.6,2026-12-22
+softstyle-tee,Gildan 64000,DTG,uk,Gelato,Gelato Local,GB,11.71,4.45,16.16,7,,2026-12-22
+softstyle-tee,Gildan 64000,DTG,canada,Printify,Atelier Katanga,,8.11,10.39,18.50,2.5,7.4,2026-12-22
+softstyle-tee,Gildan 64000,DTG,canada,Printify,Stakes Manufacturing,,9.31,9.69,19.00,2.5,7.8,2026-12-22
+softstyle-tee,Gildan 64000,DTG,canada,Printify,Stacked Commerce,,9.81,9.69,19.50,0.8,9.5,2026-12-22
+softstyle-tee,Gildan 64000,DTG,canada,Printify,Print Geek,Canada,12.50,7.09,19.59,1.8,9.4,2026-12-22
+softstyle-tee,Gildan 64000,DTG,canada,Printify,Printify Choice,Canada,10.10,9.69,19.79,2.5,8.9,2026-12-22
+softstyle-tee,Gildan 64000,DTG,canada,Printify,SwiftPOD,,10.29,9.69,19.98,2.5,7.3,2026-12-22
+softstyle-tee,Gildan 64000,DTG,canada,Printify,Dimona Tee,,10.31,9.69,20.00,3.2,7.3,2026-12-22
+softstyle-tee,Gildan 64000,DTG,canada,Printify,Monster Digital,,10.31,9.69,20.00,3,8.3,2026-12-22
+softstyle-tee,Gildan 64000,DTG,canada,Printify,Fulfill Engine,,11.33,9.69,21.02,4.1,7.6,2026-12-22
+softstyle-tee,Gildan 64000,DTG,canada,Printify,Underground Threads,,11.53,9.69,21.22,4.2,8.3,2026-12-22
+softstyle-tee,Gildan 64000,DTG,canada,Printify,OPT OnDemand,,8.66,12.99,21.65,1,9.2,2026-12-22
+softstyle-tee,Gildan 64000,DTG,canada,Printify,Textildruck Europa,,9.28,12.99,22.27,1.1,8.4,2026-12-22
+softstyle-tee,Gildan 64000,DTG,canada,Printify,Duplium,Canada,13.84,8.59,22.43,2.5,7.7,2026-12-22
+softstyle-tee,Gildan 64000,DTG,canada,Printify,Print Clever,,11.12,11.69,22.81,1.5,8.6,2026-12-22
+softstyle-tee,Gildan 64000,DTG,canada,Printify,Marco Fine Arts,,13.20,9.69,22.89,3,8.4,2026-12-22
+softstyle-tee,Gildan 64000,DTG,canada,Printify,Shirt Monkey,,11.34,11.69,23.03,1.4,9.3,2026-12-22
+softstyle-tee,Gildan 64000,DTG,canada,Printify,Prima Printing,,9.54,15.69,25.23,2.4,6.6,2026-12-22
+softstyle-tee,Gildan 64000,DTG,canada,Printify,The Print Bar,,12.44,15.09,27.53,2.2,9.2,2026-12-22
+softstyle-tee,Gildan 64000,DTG,canada,Printify,T Shirt and Sons,,14.58,23.79,38.37,1.2,9.6,2026-12-22
+softstyle-tee,Gildan 64000,DTG,canada,Gelato,Gelato Local,CA,9.93,9.62,19.55,5,,2026-12-22
+softstyle-tee,Gildan 64000,DTG,australia,Printify,Prima Printing,Australia,9.54,6.69,16.23,2.4,6.6,2026-12-22
+softstyle-tee,Gildan 64000,DTG,australia,Printify,Atelier Katanga,,8.11,10.39,18.50,2.5,7.4,2026-12-22
+softstyle-tee,Gildan 64000,DTG,australia,Printify,The Print Bar,Australia,12.44,6.69,19.13,2.2,9.2,2026-12-22
+softstyle-tee,Gildan 64000,DTG,australia,Printify,OPT OnDemand,,8.66,12.99,21.65,1,9.2,2026-12-22
+softstyle-tee,Gildan 64000,DTG,australia,Printify,Textildruck Europa,,9.28,12.99,22.27,1.1,8.4,2026-12-22
+softstyle-tee,Gildan 64000,DTG,australia,Printify,Stakes Manufacturing,,9.31,12.99,22.30,2.5,7.8,2026-12-22
+softstyle-tee,Gildan 64000,DTG,australia,Printify,Stacked Commerce,,9.81,12.99,22.80,0.8,9.5,2026-12-22
+softstyle-tee,Gildan 64000,DTG,australia,Printify,Printify Choice,Australia,10.10,12.99,23.09,2.5,8.9,2026-12-22
+softstyle-tee,Gildan 64000,DTG,australia,Printify,SwiftPOD,,10.29,12.99,23.28,2.5,7.3,2026-12-22
+softstyle-tee,Gildan 64000,DTG,australia,Printify,Dimona Tee,,10.31,12.99,23.30,3.2,7.3,2026-12-22
+softstyle-tee,Gildan 64000,DTG,australia,Printify,Monster Digital,,10.31,12.99,23.30,3,8.3,2026-12-22
+softstyle-tee,Gildan 64000,DTG,australia,Printify,Print Clever,,11.12,12.99,24.11,1.5,8.6,2026-12-22
+softstyle-tee,Gildan 64000,DTG,australia,Printify,Fulfill Engine,,11.33,12.99,24.32,4.1,7.6,2026-12-22
+softstyle-tee,Gildan 64000,DTG,australia,Printify,Shirt Monkey,,11.34,12.99,24.33,1.4,9.3,2026-12-22
+softstyle-tee,Gildan 64000,DTG,australia,Printify,Underground Threads,,11.53,12.99,24.52,4.2,8.3,2026-12-22
+softstyle-tee,Gildan 64000,DTG,australia,Printify,Duplium,,13.84,11.49,25.33,2.5,7.7,2026-12-22
+softstyle-tee,Gildan 64000,DTG,australia,Printify,Marco Fine Arts,,13.20,12.99,26.19,3,8.4,2026-12-22
+softstyle-tee,Gildan 64000,DTG,australia,Printify,T Shirt and Sons,,14.58,23.79,38.37,1.2,9.6,2026-12-22
+softstyle-tee,Gildan 64000,DTG,australia,Gelato,Gelato Local,AU,11.07,9.16,20.23,9,,2026-12-22
+softstyle-tee,Gildan 64000,DTG,europe,Printify,Atelier Katanga,France,8.11,3.89,12.00,2.5,7.4,2026-12-22
+softstyle-tee,Gildan 64000,DTG,europe,Printify,OPT OnDemand,Czech Republic,8.66,3.99,12.65,1,9.2,2026-12-22
+softstyle-tee,Gildan 64000,DTG,europe,Printify,Textildruck Europa,Germany,9.28,3.89,13.17,1.1,8.4,2026-12-22
+softstyle-tee,Gildan 64000,DTG,europe,Printify,Printify Choice,Czech Republic;Germany,10.10,10.39,20.49,2.5,8.9,2026-12-22
+softstyle-tee,Gildan 64000,DTG,europe,Printify,Print Clever,,11.12,11.29,22.41,1.5,8.6,2026-12-22
+softstyle-tee,Gildan 64000,DTG,europe,Printify,Shirt Monkey,,11.34,11.29,22.63,1.4,9.3,2026-12-22
+softstyle-tee,Gildan 64000,DTG,europe,Printify,Stakes Manufacturing,,9.31,13.49,22.80,2.5,7.8,2026-12-22
+softstyle-tee,Gildan 64000,DTG,europe,Printify,Stacked Commerce,,9.81,13.49,23.30,0.8,9.5,2026-12-22
+softstyle-tee,Gildan 64000,DTG,europe,Printify,SwiftPOD,,10.29,13.49,23.78,2.5,7.3,2026-12-22
+softstyle-tee,Gildan 64000,DTG,europe,Printify,Dimona Tee,,10.31,13.49,23.80,3.2,7.3,2026-12-22
+softstyle-tee,Gildan 64000,DTG,europe,Printify,Monster Digital,,10.31,13.49,23.80,3,8.3,2026-12-22
+softstyle-tee,Gildan 64000,DTG,europe,Printify,Fulfill Engine,,11.33,13.49,24.82,4.1,7.6,2026-12-22
+softstyle-tee,Gildan 64000,DTG,europe,Printify,Underground Threads,,11.53,13.49,25.02,4.2,8.3,2026-12-22
+softstyle-tee,Gildan 64000,DTG,europe,Printify,Marco Fine Arts,,13.20,13.49,26.69,3,8.4,2026-12-22
+softstyle-tee,Gildan 64000,DTG,europe,Printify,T Shirt and Sons,,14.58,13.49,28.07,1.2,9.6,2026-12-22
+softstyle-tee,Gildan 64000,DTG,europe,Printify,Duplium,,13.84,14.49,28.33,2.5,7.7,2026-12-22
+softstyle-tee,Gildan 64000,DTG,europe,Printify,The Print Bar,,12.44,17.99,30.43,2.2,9.2,2026-12-22
+softstyle-tee,Gildan 64000,DTG,europe,Printify,Prima Printing,,9.54,43.69,53.23,2.4,6.6,2026-12-22
+softstyle-tee,Gildan 64000,DTG,europe,Gelato,Gelato Local,CZ,9.67,5.07,14.74,9,,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,uk,Printify,Printful,United Kingdom,11.26,4.79,16.05,1.2,8.5,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,uk,Printify,Atelier Katanga,,10.05,7.79,17.84,4.1,7.4,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,uk,Printify,Textildruck Europa,,11.58,7.79,19.37,1.1,8.4,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,uk,Printify,OPT OnDemand,,11.72,7.79,19.51,1.2,9.2,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,uk,Printify,T Shirt and Sons,United Kingdom,16.26,3.59,19.85,1.3,9.6,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,uk,Printify,Printify Choice,,10.81,10.39,21.20,2.5,8.9,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,uk,Printify,Monster Digital,,11.31,10.39,21.70,3.5,8.3,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,uk,Printify,SwiftPOD,,11.72,10.39,22.11,2.4,7.3,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,uk,Printify,Dimona Tee,,14.79,10.39,25.18,3.6,7.3,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,uk,Printify,Duplium,,15.96,11.49,27.45,3,7.7,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,uk,Printify,The Print Bar,,15.22,15.09,30.31,2.8,9.2,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,uk,Gelato,Gelato Local,GB,11.44,4.45,15.89,7,,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,canada,Printify,Atelier Katanga,,10.05,10.39,20.44,4.1,7.4,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,canada,Printify,Printify Choice,,10.81,9.69,20.50,2.5,8.9,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,canada,Printify,Printful,,11.26,9.69,20.95,1.2,8.5,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,canada,Printify,Monster Digital,,11.31,9.69,21.00,3.5,8.3,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,canada,Printify,SwiftPOD,,11.72,9.69,21.41,2.4,7.3,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,canada,Printify,Dimona Tee,,14.79,9.69,24.48,3.6,7.3,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,canada,Printify,Duplium,Canada,15.96,8.59,24.55,3,7.7,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,canada,Printify,Textildruck Europa,,11.58,12.99,24.57,1.1,8.4,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,canada,Printify,OPT OnDemand,,11.72,12.99,24.71,1.2,9.2,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,canada,Printify,The Print Bar,,15.22,15.09,30.31,2.8,9.2,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,canada,Printify,T Shirt and Sons,,16.26,23.79,40.05,1.3,9.6,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,canada,Gelato,Gelato Local,CA,11.48,9.62,21.10,7,,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,australia,Printify,Atelier Katanga,,10.05,10.39,20.44,4.1,7.4,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,australia,Printify,The Print Bar,Australia,15.22,6.69,21.91,2.8,9.2,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,australia,Printify,Printify Choice,,10.81,12.99,23.80,2.5,8.9,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,australia,Printify,Printful,,11.26,12.99,24.25,1.2,8.5,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,australia,Printify,Monster Digital,,11.31,12.99,24.30,3.5,8.3,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,australia,Printify,Textildruck Europa,,11.58,12.99,24.57,1.1,8.4,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,australia,Printify,OPT OnDemand,,11.72,12.99,24.71,1.2,9.2,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,australia,Printify,SwiftPOD,,11.72,12.99,24.71,2.4,7.3,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,australia,Printify,Duplium,,15.96,11.49,27.45,3,7.7,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,australia,Printify,Dimona Tee,,14.79,12.99,27.78,3.6,7.3,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,australia,Printify,T Shirt and Sons,,16.26,23.79,40.05,1.3,9.6,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,australia,Gelato,Gelato Local,AU,14.71,9.16,23.87,5,,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,europe,Printify,Atelier Katanga,France,10.05,3.89,13.94,4.1,7.4,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,europe,Printify,Textildruck Europa,Germany,11.58,3.89,15.47,1.1,8.4,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,europe,Printify,OPT OnDemand,Czech Republic,11.72,3.99,15.71,1.2,9.2,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,europe,Printify,Printful,Latvia,11.26,4.99,16.25,1.2,8.5,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,europe,Printify,Printify Choice,,10.81,10.39,21.20,2.5,8.9,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,europe,Printify,Monster Digital,,11.31,13.49,24.80,3.5,8.3,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,europe,Printify,SwiftPOD,,11.72,13.49,25.21,2.4,7.3,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,europe,Printify,Dimona Tee,,14.79,13.49,28.28,3.6,7.3,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,europe,Printify,T Shirt and Sons,,16.26,13.49,29.75,1.3,9.6,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,europe,Printify,Duplium,,15.96,14.49,30.45,3,7.7,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,europe,Printify,The Print Bar,,15.22,17.99,33.21,2.8,9.2,2026-12-22
+gildan-64000l,Gildan 64000L,DTG,europe,Gelato,Gelato Local,PL,11.15,5.07,16.22,15,,2026-12-22
+next-level-6210,Next Level 6210,DTG,uk,Printify,Printify Choice,,12.74,10.39,23.13,2.5,8.9,2026-12-22
+next-level-6210,Next Level 6210,DTG,uk,Printify,Monster Digital,,12.85,10.39,23.24,3.4,8.3,2026-12-22
+next-level-6210,Next Level 6210,DTG,uk,Printify,SwiftPOD,,13.84,10.39,24.23,2.5,7.3,2026-12-22
+next-level-6210,Next Level 6210,DTG,uk,Printify,Underground Threads,,15.00,10.39,25.39,4.6,8.3,2026-12-22
+next-level-6210,Next Level 6210,DTG,uk,Printify,Fulfill Engine,,16.06,10.39,26.45,2.9,7.6,2026-12-22
+next-level-6210,Next Level 6210,DTG,canada,Printify,Printify Choice,,12.74,9.69,22.43,2.5,8.9,2026-12-22
+next-level-6210,Next Level 6210,DTG,canada,Printify,Monster Digital,,12.85,9.69,22.54,3.4,8.3,2026-12-22
+next-level-6210,Next Level 6210,DTG,canada,Printify,SwiftPOD,,13.84,9.69,23.53,2.5,7.3,2026-12-22
+next-level-6210,Next Level 6210,DTG,canada,Printify,Underground Threads,,15.00,9.69,24.69,4.6,8.3,2026-12-22
+next-level-6210,Next Level 6210,DTG,canada,Printify,Fulfill Engine,,16.06,9.69,25.75,2.9,7.6,2026-12-22
+next-level-6210,Next Level 6210,DTG,canada,Gelato,Gelato Local,CA,16.14,9.62,25.76,7,,2026-12-22
+next-level-6210,Next Level 6210,DTG,australia,Printify,Printify Choice,,12.74,12.99,25.73,2.5,8.9,2026-12-22
+next-level-6210,Next Level 6210,DTG,australia,Printify,Monster Digital,,12.85,12.99,25.84,3.4,8.3,2026-12-22
+next-level-6210,Next Level 6210,DTG,australia,Printify,SwiftPOD,,13.84,12.99,26.83,2.5,7.3,2026-12-22
+next-level-6210,Next Level 6210,DTG,australia,Printify,Underground Threads,,15.00,12.99,27.99,4.6,8.3,2026-12-22
+next-level-6210,Next Level 6210,DTG,australia,Printify,Fulfill Engine,,16.06,12.99,29.05,2.9,7.6,2026-12-22
+next-level-6210,Next Level 6210,DTG,australia,Gelato,Gelato Local,AU,17.97,9.16,27.13,5,,2026-12-22
+next-level-6210,Next Level 6210,DTG,europe,Printify,Printify Choice,,12.74,10.39,23.13,2.5,8.9,2026-12-22
+next-level-6210,Next Level 6210,DTG,europe,Printify,Monster Digital,,12.85,13.49,26.34,3.4,8.3,2026-12-22
+next-level-6210,Next Level 6210,DTG,europe,Printify,SwiftPOD,,13.84,13.49,27.33,2.5,7.3,2026-12-22
+next-level-6210,Next Level 6210,DTG,europe,Printify,Underground Threads,,15.00,13.49,28.49,4.6,8.3,2026-12-22
+next-level-6210,Next Level 6210,DTG,europe,Printify,Fulfill Engine,,16.06,13.49,29.55,2.9,7.6,2026-12-22
+sponge-fleece-hoodie,Bella+Canvas 3719,DTG,uk,Printify,Printify Choice,,37.55,15.59,53.14,3.3,8.9,2026-12-22
+sponge-fleece-hoodie,Bella+Canvas 3719,DTG,uk,Printify,Dimona Tee,,38.33,15.59,53.92,3.3,7.3,2026-12-22
+sponge-fleece-hoodie,Bella+Canvas 3719,DTG,uk,Printify,Marco Fine Arts,,43.45,15.59,59.04,4.3,8.4,2026-12-22
+sponge-fleece-hoodie,Bella+Canvas 3719,DTG,canada,Printify,Printify Choice,,37.55,13.19,50.74,3.3,8.9,2026-12-22
+sponge-fleece-hoodie,Bella+Canvas 3719,DTG,canada,Printify,Dimona Tee,,38.33,13.19,51.52,3.3,7.3,2026-12-22
+sponge-fleece-hoodie,Bella+Canvas 3719,DTG,canada,Printify,Marco Fine Arts,,43.45,13.19,56.64,4.3,8.4,2026-12-22
+sponge-fleece-hoodie,Bella+Canvas 3719,DTG,canada,Gelato,Gelato Local,CA,35.34,9.32,44.66,7,,2026-12-22
+sponge-fleece-hoodie,Bella+Canvas 3719,DTG,australia,Printify,Printify Choice,,37.55,22.79,60.34,3.3,8.9,2026-12-22
+sponge-fleece-hoodie,Bella+Canvas 3719,DTG,australia,Printify,Dimona Tee,,38.33,22.79,61.12,3.3,7.3,2026-12-22
+sponge-fleece-hoodie,Bella+Canvas 3719,DTG,australia,Printify,Marco Fine Arts,,43.45,22.79,66.24,4.3,8.4,2026-12-22
+sponge-fleece-hoodie,Bella+Canvas 3719,DTG,europe,Printify,Printify Choice,,37.55,15.59,53.14,3.3,8.9,2026-12-22
+sponge-fleece-hoodie,Bella+Canvas 3719,DTG,europe,Printify,Dimona Tee,,38.33,18.49,56.82,3.3,7.3,2026-12-22
+sponge-fleece-hoodie,Bella+Canvas 3719,DTG,europe,Printify,Marco Fine Arts,,43.45,18.49,61.94,4.3,8.4,2026-12-22
+sponge-fleece-hoodie,Bella+Canvas 3719,DTG,europe,Gelato,Gelato Local,IT,41.72,7.25,48.97,7,,2026-12-22
+independent-ss4500,Independent Trading SS4500,DTG,uk,Printify,SwiftPOD,,23.28,15.59,38.87,3.2,7.3,2026-12-22
+independent-ss4500,Independent Trading SS4500,DTG,uk,Printify,Printify Choice,,32.22,15.59,47.81,3.1,8.9,2026-12-22
+independent-ss4500,Independent Trading SS4500,DTG,canada,Printify,SwiftPOD,,23.28,13.19,36.47,3.2,7.3,2026-12-22
+independent-ss4500,Independent Trading SS4500,DTG,canada,Printify,Printify Choice,,32.22,13.19,45.41,3.1,8.9,2026-12-22
+independent-ss4500,Independent Trading SS4500,DTG,canada,Gelato,Gelato Local,CA,32.21,9.32,41.53,7,,2026-12-22
+independent-ss4500,Independent Trading SS4500,DTG,australia,Printify,SwiftPOD,,23.28,22.79,46.07,3.2,7.3,2026-12-22
+independent-ss4500,Independent Trading SS4500,DTG,australia,Printify,Printify Choice,,32.22,22.79,55.01,3.1,8.9,2026-12-22
+independent-ss4500,Independent Trading SS4500,DTG,europe,Printify,SwiftPOD,,23.28,18.49,41.77,3.2,7.3,2026-12-22
+independent-ss4500,Independent Trading SS4500,DTG,europe,Printify,Printify Choice,,32.22,15.59,47.81,3.1,8.9,2026-12-22
+tri-blend-tee,Bella+Canvas 3413,DTG,uk,Printify,Marco Fine Arts,,17.44,10.39,27.83,5,8.4,2026-12-22
+tri-blend-tee,Bella+Canvas 3413,DTG,uk,Printify,Printify Choice,,25.88,10.39,36.27,2.6,8.9,2026-12-22
+tri-blend-tee,Bella+Canvas 3413,DTG,uk,Printify,Dimona Tee,,26.44,10.39,36.83,3.1,7.3,2026-12-22
+tri-blend-tee,Bella+Canvas 3413,DTG,canada,Printify,Marco Fine Arts,,17.44,9.69,27.13,5,8.4,2026-12-22
+tri-blend-tee,Bella+Canvas 3413,DTG,canada,Printify,Printify Choice,,25.88,9.69,35.57,2.6,8.9,2026-12-22
+tri-blend-tee,Bella+Canvas 3413,DTG,canada,Printify,Dimona Tee,,26.44,9.69,36.13,3.1,7.3,2026-12-22
+tri-blend-tee,Bella+Canvas 3413,DTG,australia,Printify,Marco Fine Arts,,17.44,12.99,30.43,5,8.4,2026-12-22
+tri-blend-tee,Bella+Canvas 3413,DTG,australia,Printify,Printify Choice,,25.88,12.99,38.87,2.6,8.9,2026-12-22
+tri-blend-tee,Bella+Canvas 3413,DTG,australia,Printify,Dimona Tee,,26.44,12.99,39.43,3.1,7.3,2026-12-22
+tri-blend-tee,Bella+Canvas 3413,DTG,europe,Printify,Marco Fine Arts,,17.44,13.49,30.93,5,8.4,2026-12-22
+tri-blend-tee,Bella+Canvas 3413,DTG,europe,Printify,Printify Choice,,25.88,10.39,36.27,2.6,8.9,2026-12-22
+tri-blend-tee,Bella+Canvas 3413,DTG,europe,Printify,Dimona Tee,,26.44,13.49,39.93,3.1,7.3,2026-12-22
+v-neck-tee,Bella+Canvas 3005,DTG,uk,Printify,T Shirt and Sons,United Kingdom,17.08,3.59,20.67,1,9.6,2026-12-22
+v-neck-tee,Bella+Canvas 3005,DTG,uk,Printify,Printify Choice,,14.56,10.39,24.95,2.9,8.9,2026-12-22
+v-neck-tee,Bella+Canvas 3005,DTG,uk,Printify,SwiftPOD,,15.01,10.39,25.40,2.6,7.3,2026-12-22
+v-neck-tee,Bella+Canvas 3005,DTG,uk,Printify,Monster Digital,,15.02,10.39,25.41,2.7,8.3,2026-12-22
+v-neck-tee,Bella+Canvas 3005,DTG,uk,Printify,Marco Fine Arts,,15.76,10.39,26.15,4.3,8.4,2026-12-22
+v-neck-tee,Bella+Canvas 3005,DTG,uk,Printify,Underground Threads,,17.49,10.39,27.88,3,8.3,2026-12-22
+v-neck-tee,Bella+Canvas 3005,DTG,canada,Printify,Print Geek,Canada,16.80,7.09,23.89,1.8,9.3,2026-12-22
+v-neck-tee,Bella+Canvas 3005,DTG,canada,Printify,Printify Choice,,14.56,9.69,24.25,2.9,8.9,2026-12-22
+v-neck-tee,Bella+Canvas 3005,DTG,canada,Printify,SwiftPOD,,15.01,9.69,24.70,2.6,7.3,2026-12-22
+v-neck-tee,Bella+Canvas 3005,DTG,canada,Printify,Monster Digital,,15.02,9.69,24.71,2.7,8.3,2026-12-22
+v-neck-tee,Bella+Canvas 3005,DTG,canada,Printify,Marco Fine Arts,,15.76,9.69,25.45,4.3,8.4,2026-12-22
+v-neck-tee,Bella+Canvas 3005,DTG,canada,Printify,Underground Threads,,17.49,9.69,27.18,3,8.3,2026-12-22
+v-neck-tee,Bella+Canvas 3005,DTG,canada,Printify,T Shirt and Sons,,17.08,23.79,40.87,1,9.6,2026-12-22
+v-neck-tee,Bella+Canvas 3005,DTG,australia,Printify,Printify Choice,,14.56,12.99,27.55,2.9,8.9,2026-12-22
+v-neck-tee,Bella+Canvas 3005,DTG,australia,Printify,SwiftPOD,,15.01,12.99,28.00,2.6,7.3,2026-12-22
+v-neck-tee,Bella+Canvas 3005,DTG,australia,Printify,Monster Digital,,15.02,12.99,28.01,2.7,8.3,2026-12-22
+v-neck-tee,Bella+Canvas 3005,DTG,australia,Printify,Marco Fine Arts,,15.76,12.99,28.75,4.3,8.4,2026-12-22
+v-neck-tee,Bella+Canvas 3005,DTG,australia,Printify,Underground Threads,,17.49,12.99,30.48,3,8.3,2026-12-22
+v-neck-tee,Bella+Canvas 3005,DTG,australia,Printify,T Shirt and Sons,,17.08,23.79,40.87,1,9.6,2026-12-22
+v-neck-tee,Bella+Canvas 3005,DTG,europe,Printify,Printify Choice,,14.56,10.39,24.95,2.9,8.9,2026-12-22
+v-neck-tee,Bella+Canvas 3005,DTG,europe,Printify,SwiftPOD,,15.01,13.49,28.50,2.6,7.3,2026-12-22
+v-neck-tee,Bella+Canvas 3005,DTG,europe,Printify,Monster Digital,,15.02,13.49,28.51,2.7,8.3,2026-12-22
+v-neck-tee,Bella+Canvas 3005,DTG,europe,Printify,Marco Fine Arts,,15.76,13.49,29.25,4.3,8.4,2026-12-22
+v-neck-tee,Bella+Canvas 3005,DTG,europe,Printify,T Shirt and Sons,,17.08,13.49,30.57,1,9.6,2026-12-22
+v-neck-tee,Bella+Canvas 3005,DTG,europe,Printify,Underground Threads,,17.49,13.49,30.98,3,8.3,2026-12-22
+garment-dye-tee,Bella+Canvas 4810,DTG,uk,Printify,Printify Choice,,19.38,10.39,29.77,1.8,8.9,2026-12-22
+garment-dye-tee,Bella+Canvas 4810,DTG,canada,Printify,Printify Choice,,19.38,9.69,29.07,1.8,8.9,2026-12-22
+garment-dye-tee,Bella+Canvas 4810,DTG,australia,Printify,Printify Choice,,19.38,12.99,32.37,1.8,8.9,2026-12-22
+garment-dye-tee,Bella+Canvas 4810,DTG,europe,Printify,Printify Choice,,19.38,10.39,29.77,1.8,8.9,2026-12-22
+organic-tee,Stanley/Stella SATU007,DTG,uk,Printify,Printify Choice,,16.60,10.39,26.99,1.1,8.9,2026-12-22
+organic-tee,Stanley/Stella SATU007,DTG,canada,Printify,Printify Choice,,16.60,9.69,26.29,1.1,8.9,2026-12-22
+organic-tee,Stanley/Stella SATU007,DTG,australia,Printify,Printify Choice,,16.60,12.99,29.59,1.1,8.9,2026-12-22
+organic-tee,Stanley/Stella SATU007,DTG,europe,Printify,Printify Choice,,16.60,10.39,26.99,1.1,8.9,2026-12-22
+womens-boxy-tee,Comfort Colors 3023CL,DTG,uk,Printify,Ink Blot,,18.34,10.39,28.73,3.3,8.3,2026-12-22
+womens-boxy-tee,Comfort Colors 3023CL,DTG,uk,Printify,Printify Choice,,18.73,10.39,29.12,2.2,8.9,2026-12-22
+womens-boxy-tee,Comfort Colors 3023CL,DTG,uk,Printify,SwiftPOD,,18.77,10.39,29.16,1.9,7.3,2026-12-22
+womens-boxy-tee,Comfort Colors 3023CL,DTG,canada,Printify,Ink Blot,,18.34,9.69,28.03,3.3,8.3,2026-12-22
+womens-boxy-tee,Comfort Colors 3023CL,DTG,canada,Printify,Printify Choice,,18.73,9.69,28.42,2.2,8.9,2026-12-22
+womens-boxy-tee,Comfort Colors 3023CL,DTG,canada,Printify,SwiftPOD,,18.77,9.69,28.46,1.9,7.3,2026-12-22
+womens-boxy-tee,Comfort Colors 3023CL,DTG,canada,Gelato,Gelato Local,CA,18.07,9.62,27.69,7,,2026-12-22
+womens-boxy-tee,Comfort Colors 3023CL,DTG,australia,Printify,Ink Blot,,18.34,12.99,31.33,3.3,8.3,2026-12-22
+womens-boxy-tee,Comfort Colors 3023CL,DTG,australia,Printify,Printify Choice,,18.73,12.99,31.72,2.2,8.9,2026-12-22
+womens-boxy-tee,Comfort Colors 3023CL,DTG,australia,Printify,SwiftPOD,,18.77,12.99,31.76,1.9,7.3,2026-12-22
+womens-boxy-tee,Comfort Colors 3023CL,DTG,europe,Printify,Printify Choice,,18.73,10.39,29.12,2.2,8.9,2026-12-22
+womens-boxy-tee,Comfort Colors 3023CL,DTG,europe,Printify,Ink Blot,,18.34,13.49,31.83,3.3,8.3,2026-12-22
+womens-boxy-tee,Comfort Colors 3023CL,DTG,europe,Printify,SwiftPOD,,18.77,13.49,32.26,1.9,7.3,2026-12-22
+ringer-tee,Next Level 3604,DTG,uk,Printify,Printify Choice,,17.59,10.39,27.98,2.1,8.9,2026-12-22
+ringer-tee,Next Level 3604,DTG,uk,Printify,SwiftPOD,,17.62,10.39,28.01,2.1,7.3,2026-12-22
+ringer-tee,Next Level 3604,DTG,canada,Printify,Printify Choice,,17.59,9.69,27.28,2.1,8.9,2026-12-22
+ringer-tee,Next Level 3604,DTG,canada,Printify,SwiftPOD,,17.62,9.69,27.31,2.1,7.3,2026-12-22
+ringer-tee,Next Level 3604,DTG,canada,Gelato,Gelato Local,CA,16.32,9.62,25.94,7,,2026-12-22
+ringer-tee,Next Level 3604,DTG,australia,Printify,Printify Choice,,17.59,12.99,30.58,2.1,8.9,2026-12-22
+ringer-tee,Next Level 3604,DTG,australia,Printify,SwiftPOD,,17.62,12.99,30.61,2.1,7.3,2026-12-22
+ringer-tee,Next Level 3604,DTG,europe,Printify,Printify Choice,,17.59,10.39,27.98,2.1,8.9,2026-12-22
+ringer-tee,Next Level 3604,DTG,europe,Printify,SwiftPOD,,17.62,13.49,31.11,2.1,7.3,2026-12-22
+pocket-tee,Comfort Colors 6030,DTF,uk,Printify,Printify Choice,,18.78,10.39,29.17,2.6,8.9,2026-12-22
+pocket-tee,Comfort Colors 6030,DTF,uk,Printify,Dimona Tee,,19.57,10.39,29.96,2.8,7.3,2026-12-22
+pocket-tee,Comfort Colors 6030,DTF,uk,Printify,SwiftPOD,,19.61,10.39,30.00,3.1,7.3,2026-12-22
+pocket-tee,Comfort Colors 6030,DTF,uk,Printify,Fulfill Engine,,21.66,10.39,32.05,3.4,7.6,2026-12-22
+pocket-tee,Comfort Colors 6030,DTF,canada,Printify,Printify Choice,,18.78,9.69,28.47,2.6,8.9,2026-12-22
+pocket-tee,Comfort Colors 6030,DTF,canada,Printify,Dimona Tee,,19.57,9.69,29.26,2.8,7.3,2026-12-22
+pocket-tee,Comfort Colors 6030,DTF,canada,Printify,SwiftPOD,,19.61,9.69,29.30,3.1,7.3,2026-12-22
+pocket-tee,Comfort Colors 6030,DTF,canada,Printify,Fulfill Engine,,21.66,9.69,31.35,3.4,7.6,2026-12-22
+pocket-tee,Comfort Colors 6030,DTF,australia,Printify,Printify Choice,,18.78,12.99,31.77,2.6,8.9,2026-12-22
+pocket-tee,Comfort Colors 6030,DTF,australia,Printify,Dimona Tee,,19.57,12.99,32.56,2.8,7.3,2026-12-22
+pocket-tee,Comfort Colors 6030,DTF,australia,Printify,SwiftPOD,,19.61,12.99,32.60,3.1,7.3,2026-12-22
+pocket-tee,Comfort Colors 6030,DTF,australia,Printify,Fulfill Engine,,21.66,12.99,34.65,3.4,7.6,2026-12-22
+pocket-tee,Comfort Colors 6030,DTF,europe,Printify,Printify Choice,,18.78,10.39,29.17,2.6,8.9,2026-12-22
+pocket-tee,Comfort Colors 6030,DTF,europe,Printify,Dimona Tee,,19.57,13.49,33.06,2.8,7.3,2026-12-22
+pocket-tee,Comfort Colors 6030,DTF,europe,Printify,SwiftPOD,,19.61,13.49,33.10,3.1,7.3,2026-12-22
+pocket-tee,Comfort Colors 6030,DTF,europe,Printify,Fulfill Engine,,21.66,13.49,35.15,3.4,7.6,2026-12-22
+womens-cropped-hoodie,Bella+Canvas 7502,DTG,uk,Printify,Printify Choice,,33.16,15.59,48.75,1.7,8.9,2026-12-22
+womens-cropped-hoodie,Bella+Canvas 7502,DTG,canada,Printify,Printify Choice,,33.16,13.19,46.35,1.7,8.9,2026-12-22
+womens-cropped-hoodie,Bella+Canvas 7502,DTG,australia,Printify,Printify Choice,,33.16,22.79,55.95,1.7,8.9,2026-12-22
+womens-cropped-hoodie,Bella+Canvas 7502,DTG,europe,Printify,Printify Choice,,33.16,15.59,48.75,1.7,8.9,2026-12-22
+womens-racerback-tank,Next Level 6733,DTG,uk,Printify,Marco Fine Arts,,16.11,10.39,26.50,5.3,8.4,2026-12-22
+womens-racerback-tank,Next Level 6733,DTG,uk,Printify,Printify Choice,,17.68,10.39,28.07,2,8.9,2026-12-22
+womens-racerback-tank,Next Level 6733,DTG,uk,Printify,Monster Digital,,18.23,10.39,28.62,1.9,8.3,2026-12-22
+womens-racerback-tank,Next Level 6733,DTG,canada,Printify,Marco Fine Arts,,16.11,9.69,25.80,5.3,8.4,2026-12-22
+womens-racerback-tank,Next Level 6733,DTG,canada,Printify,Printify Choice,,17.68,9.69,27.37,2,8.9,2026-12-22
+womens-racerback-tank,Next Level 6733,DTG,canada,Printify,Monster Digital,,18.23,9.69,27.92,1.9,8.3,2026-12-22
+womens-racerback-tank,Next Level 6733,DTG,canada,Gelato,Gelato Local,CA,17.90,9.62,27.52,5,,2026-12-22
+womens-racerback-tank,Next Level 6733,DTG,australia,Printify,Marco Fine Arts,,16.11,12.99,29.10,5.3,8.4,2026-12-22
+womens-racerback-tank,Next Level 6733,DTG,australia,Printify,Printify Choice,,17.68,12.99,30.67,2,8.9,2026-12-22
+womens-racerback-tank,Next Level 6733,DTG,australia,Printify,Monster Digital,,18.23,12.99,31.22,1.9,8.3,2026-12-22
+womens-racerback-tank,Next Level 6733,DTG,europe,Printify,Printify Choice,,17.68,10.39,28.07,2,8.9,2026-12-22
+womens-racerback-tank,Next Level 6733,DTG,europe,Printify,Marco Fine Arts,,16.11,13.49,29.60,5.3,8.4,2026-12-22
+womens-racerback-tank,Next Level 6733,DTG,europe,Printify,Monster Digital,,18.23,13.49,31.72,1.9,8.3,2026-12-22
+muscle-tank,Bella+Canvas 3483,DTG,uk,Printify,Monster Digital,,15.47,10.39,25.86,3,8.3,2026-12-22
+muscle-tank,Bella+Canvas 3483,DTG,canada,Printify,Monster Digital,,15.47,9.69,25.16,3,8.3,2026-12-22
+muscle-tank,Bella+Canvas 3483,DTG,australia,Printify,Monster Digital,,15.47,12.99,28.46,3,8.3,2026-12-22
+muscle-tank,Bella+Canvas 3483,DTG,europe,Printify,Monster Digital,,15.47,13.49,28.96,3,8.3,2026-12-22
+black-ceramic-mug,"Black ceramic mug, 11oz",sublimation,uk,Printify,Harrier,United Kingdom,10.36,3.89,14.25,1.7,8.5,2026-12-22
+black-ceramic-mug,"Black ceramic mug, 11oz",sublimation,uk,Printify,Colorway,United Kingdom,10.77,5.69,16.46,3.1,6.4,2026-12-22
+black-ceramic-mug,"Black ceramic mug, 11oz",sublimation,uk,Printify,District Photo,,7.41,16.69,24.10,1.5,9,2026-12-22
+black-ceramic-mug,"Black ceramic mug, 11oz",sublimation,uk,Printify,Monster Digital,,9.85,15.59,25.44,0.6,8.3,2026-12-22
+black-ceramic-mug,"Black ceramic mug, 11oz",sublimation,uk,Printify,Printify Choice,,7.11,22.09,29.20,2.1,8.9,2026-12-22
+black-ceramic-mug,"Black ceramic mug, 11oz",sublimation,canada,Printify,Printify Choice,,7.11,15.49,22.60,2.1,8.9,2026-12-22
+black-ceramic-mug,"Black ceramic mug, 11oz",sublimation,canada,Printify,District Photo,,7.41,15.29,22.70,1.5,9,2026-12-22
+black-ceramic-mug,"Black ceramic mug, 11oz",sublimation,canada,Printify,Monster Digital,,9.85,13.19,23.04,0.6,8.3,2026-12-22
+black-ceramic-mug,"Black ceramic mug, 11oz",sublimation,canada,Printify,Colorway,,10.77,15.49,26.26,3.1,6.4,2026-12-22
+black-ceramic-mug,"Black ceramic mug, 11oz",sublimation,canada,Printify,Harrier,,10.36,31.19,41.55,1.7,8.5,2026-12-22
+black-ceramic-mug,"Black ceramic mug, 11oz",sublimation,australia,Printify,Colorway,,10.77,8.99,19.76,3.1,6.4,2026-12-22
+black-ceramic-mug,"Black ceramic mug, 11oz",sublimation,australia,Printify,District Photo,,7.41,16.69,24.10,1.5,9,2026-12-22
+black-ceramic-mug,"Black ceramic mug, 11oz",sublimation,australia,Printify,Printify Choice,,7.11,22.09,29.20,2.1,8.9,2026-12-22
+black-ceramic-mug,"Black ceramic mug, 11oz",sublimation,australia,Printify,Monster Digital,,9.85,22.79,32.64,0.6,8.3,2026-12-22
+black-ceramic-mug,"Black ceramic mug, 11oz",sublimation,australia,Printify,Harrier,,10.36,31.19,41.55,1.7,8.5,2026-12-22
+black-ceramic-mug,"Black ceramic mug, 11oz",sublimation,europe,Printify,Harrier,Czech Republic,10.36,6.19,16.55,1.7,8.5,2026-12-22
+black-ceramic-mug,"Black ceramic mug, 11oz",sublimation,europe,Printify,District Photo,,7.41,19.49,26.90,1.5,9,2026-12-22
+black-ceramic-mug,"Black ceramic mug, 11oz",sublimation,europe,Printify,Monster Digital,,9.85,18.49,28.34,0.6,8.3,2026-12-22
+black-ceramic-mug,"Black ceramic mug, 11oz",sublimation,europe,Printify,Printify Choice,,7.11,22.09,29.20,2.1,8.9,2026-12-22
+black-ceramic-mug,"Black ceramic mug, 11oz",sublimation,europe,Printify,Colorway,,10.77,23.29,34.06,3.1,6.4,2026-12-22
+color-accent-mug,"Accent coffee mug, 11oz",sublimation,uk,Printify,Harrier,United Kingdom,7.91,3.89,11.80,1.4,8.4,2026-12-22
+color-accent-mug,"Accent coffee mug, 11oz",sublimation,uk,Printify,District Photo,,6.45,16.69,23.14,1.1,8.9,2026-12-22
+color-accent-mug,"Accent coffee mug, 11oz",sublimation,uk,Printify,Printify Choice,,6.40,22.09,28.49,2.1,8.9,2026-12-22
+color-accent-mug,"Accent coffee mug, 11oz",sublimation,uk,Printify,SwiftPOD,,6.41,22.09,28.50,1.8,7.3,2026-12-22
+color-accent-mug,"Accent coffee mug, 11oz",sublimation,uk,Gelato,Gelato Local,GB,7.39,5.53,12.92,6,,2026-12-22
+color-accent-mug,"Accent coffee mug, 11oz",sublimation,canada,Printify,District Photo,,6.45,15.29,21.74,1.1,8.9,2026-12-22
+color-accent-mug,"Accent coffee mug, 11oz",sublimation,canada,Printify,Printify Choice,,6.40,15.49,21.89,2.1,8.9,2026-12-22
+color-accent-mug,"Accent coffee mug, 11oz",sublimation,canada,Printify,SwiftPOD,,6.41,15.49,21.90,1.8,7.3,2026-12-22
+color-accent-mug,"Accent coffee mug, 11oz",sublimation,canada,Printify,Harrier,,7.91,31.19,39.10,1.4,8.4,2026-12-22
+color-accent-mug,"Accent coffee mug, 11oz",sublimation,canada,Gelato,Gelato Local,CA,7.67,8.53,16.20,6,,2026-12-22
+color-accent-mug,"Accent coffee mug, 11oz",sublimation,australia,Printify,District Photo,,6.45,16.69,23.14,1.1,8.9,2026-12-22
+color-accent-mug,"Accent coffee mug, 11oz",sublimation,australia,Printify,Printify Choice,,6.40,22.09,28.49,2.1,8.9,2026-12-22
+color-accent-mug,"Accent coffee mug, 11oz",sublimation,australia,Printify,SwiftPOD,,6.41,22.09,28.50,1.8,7.3,2026-12-22
+color-accent-mug,"Accent coffee mug, 11oz",sublimation,australia,Printify,Harrier,,7.91,31.19,39.10,1.4,8.4,2026-12-22
+color-accent-mug,"Accent coffee mug, 11oz",sublimation,australia,Gelato,Gelato Local,AU,10.51,9.06,19.57,6,,2026-12-22
+color-accent-mug,"Accent coffee mug, 11oz",sublimation,europe,Printify,Harrier,Czech Republic,7.91,6.19,14.10,1.4,8.4,2026-12-22
+color-accent-mug,"Accent coffee mug, 11oz",sublimation,europe,Printify,District Photo,,6.45,19.49,25.94,1.1,8.9,2026-12-22
+color-accent-mug,"Accent coffee mug, 11oz",sublimation,europe,Printify,Printify Choice,,6.40,22.09,28.49,2.1,8.9,2026-12-22
+color-accent-mug,"Accent coffee mug, 11oz",sublimation,europe,Printify,SwiftPOD,,6.41,24.69,31.10,1.8,7.3,2026-12-22
+color-accent-mug,"Accent coffee mug, 11oz",sublimation,europe,Gelato,Gelato Local,SE,8.52,5.43,13.95,7,,2026-12-22
+enamel-mug,"Enamel camping mug, 12oz",sublimation,uk,Printify,Colorway,United Kingdom,11.61,5.49,17.10,2.7,6.4,2026-12-22
+enamel-mug,"Enamel camping mug, 12oz",sublimation,uk,Printify,Printful,United Kingdom,13.55,4.59,18.14,1.5,8.5,2026-12-22
+enamel-mug,"Enamel camping mug, 12oz",sublimation,uk,Printify,District Photo,,11.41,16.69,28.10,1.4,9,2026-12-22
+enamel-mug,"Enamel camping mug, 12oz",sublimation,uk,Gelato,Gelato Local,GB,12.27,5.53,17.80,5,,2026-12-22
+enamel-mug,"Enamel camping mug, 12oz",sublimation,canada,Printify,Printful,Canada,13.55,7.29,20.84,1.5,8.5,2026-12-22
+enamel-mug,"Enamel camping mug, 12oz",sublimation,canada,Printify,District Photo,,11.41,15.29,26.70,1.4,9,2026-12-22
+enamel-mug,"Enamel camping mug, 12oz",sublimation,canada,Printify,Colorway,,11.61,19.79,31.40,2.7,6.4,2026-12-22
+enamel-mug,"Enamel camping mug, 12oz",sublimation,canada,Gelato,Gelato Local,CA,9.32,8.53,17.85,5,,2026-12-22
+enamel-mug,"Enamel camping mug, 12oz",sublimation,australia,Printify,Printful,,13.55,7.49,21.04,1.5,8.5,2026-12-22
+enamel-mug,"Enamel camping mug, 12oz",sublimation,australia,Printify,Colorway,,11.61,10.99,22.60,2.7,6.4,2026-12-22
+enamel-mug,"Enamel camping mug, 12oz",sublimation,australia,Printify,District Photo,,11.41,16.69,28.10,1.4,9,2026-12-22
+enamel-mug,"Enamel camping mug, 12oz",sublimation,australia,Gelato,Gelato Local,AU,12.79,9.06,21.85,5,,2026-12-22
+enamel-mug,"Enamel camping mug, 12oz",sublimation,europe,Printify,Printful,Latvia;Spain,13.55,4.79,18.34,1.5,8.5,2026-12-22
+enamel-mug,"Enamel camping mug, 12oz",sublimation,europe,Printify,District Photo,,11.41,19.49,30.90,1.4,9,2026-12-22
+enamel-mug,"Enamel camping mug, 12oz",sublimation,europe,Printify,Colorway,,11.61,21.89,33.50,2.7,6.4,2026-12-22
+enamel-mug,"Enamel camping mug, 12oz",sublimation,europe,Gelato,Gelato Local,NL,11.50,5.19,16.69,5,,2026-12-22
+thin-canvas,"Stretched canvas, 0.75 in deep, 8x10 in",giclee,uk,Printify,Printify Choice,,15.21,7.79,23.00,3.3,8.9,2026-12-22
+thin-canvas,"Stretched canvas, 0.75 in deep, 8x10 in",giclee,uk,Printify,Jondo,United Kingdom,15.76,7.79,23.55,3.4,7.5,2026-12-22
+thin-canvas,"Stretched canvas, 0.75 in deep, 8x10 in",giclee,uk,Printify,SwiftPOD,,13.57,22.39,35.96,1.4,7.3,2026-12-22
+thin-canvas,"Stretched canvas, 0.75 in deep, 8x10 in",giclee,uk,Gelato,Gelato Local,GB,10.04,7.11,17.15,5,,2026-12-22
+thin-canvas,"Stretched canvas, 0.75 in deep, 8x10 in",giclee,canada,Printify,SwiftPOD,,13.57,14.89,28.46,1.4,7.3,2026-12-22
+thin-canvas,"Stretched canvas, 0.75 in deep, 8x10 in",giclee,canada,Printify,Printify Choice,,15.21,14.89,30.10,3.3,8.9,2026-12-22
+thin-canvas,"Stretched canvas, 0.75 in deep, 8x10 in",giclee,canada,Printify,Jondo,Canada,15.76,14.89,30.65,3.4,7.5,2026-12-22
+thin-canvas,"Stretched canvas, 0.75 in deep, 8x10 in",giclee,canada,Gelato,Gelato Local,CA,15.06,12.90,27.96,5,,2026-12-22
+thin-canvas,"Stretched canvas, 0.75 in deep, 8x10 in",giclee,australia,Printify,Printify Choice,,15.21,17.39,32.60,3.3,8.9,2026-12-22
+thin-canvas,"Stretched canvas, 0.75 in deep, 8x10 in",giclee,australia,Printify,Jondo,Australia,15.76,17.39,33.15,3.4,7.5,2026-12-22
+thin-canvas,"Stretched canvas, 0.75 in deep, 8x10 in",giclee,australia,Printify,SwiftPOD,,13.57,22.39,35.96,1.4,7.3,2026-12-22
+thin-canvas,"Stretched canvas, 0.75 in deep, 8x10 in",giclee,australia,Gelato,Gelato Local,AU,14.07,10.94,25.01,5,,2026-12-22
+thin-canvas,"Stretched canvas, 0.75 in deep, 8x10 in",giclee,europe,Printify,Printify Choice,,15.21,7.39,22.60,3.3,8.9,2026-12-22
+thin-canvas,"Stretched canvas, 0.75 in deep, 8x10 in",giclee,europe,Printify,Jondo,Spain,15.76,7.39,23.15,3.4,7.5,2026-12-22
+thin-canvas,"Stretched canvas, 0.75 in deep, 8x10 in",giclee,europe,Printify,SwiftPOD,,13.57,24.79,38.36,1.4,7.3,2026-12-22
+thin-canvas,"Stretched canvas, 0.75 in deep, 8x10 in",giclee,europe,Gelato,Gelato Local,DE,11.72,7.00,18.72,5,,2026-12-22
+framed-canvas,"Framed canvas, 8x10 in",framed,uk,Printify,Printify Choice,,23.97,13.09,37.06,4.1,8.9,2026-12-22
+framed-canvas,"Framed canvas, 8x10 in",framed,uk,Printify,Jondo,United Kingdom,28.15,13.09,41.24,4.6,7.5,2026-12-22
+framed-canvas,"Framed canvas, 8x10 in",framed,uk,Gelato,Gelato Local,GB,25.82,11.06,36.88,5,,2026-12-22
+framed-canvas,"Framed canvas, 8x10 in",framed,canada,Printify,Printify Choice,,23.97,19.89,43.86,4.1,8.9,2026-12-22
+framed-canvas,"Framed canvas, 8x10 in",framed,canada,Printify,Jondo,Canada,28.15,19.89,48.04,4.6,7.5,2026-12-22
+framed-canvas,"Framed canvas, 8x10 in",framed,canada,Gelato,Gelato Local,CA,34.19,13.64,47.83,5,,2026-12-22
+framed-canvas,"Framed canvas, 8x10 in",framed,australia,Printify,Printify Choice,,23.97,23.09,47.06,4.1,8.9,2026-12-22
+framed-canvas,"Framed canvas, 8x10 in",framed,australia,Printify,Jondo,Australia,28.15,23.09,51.24,4.6,7.5,2026-12-22
+framed-canvas,"Framed canvas, 8x10 in",framed,australia,Gelato,Gelato Local,NZ,50.84,18.26,69.10,6,,2026-12-22
+framed-canvas,"Framed canvas, 8x10 in",framed,europe,Printify,Printify Choice,,23.97,12.49,36.46,4.1,8.9,2026-12-22
+framed-canvas,"Framed canvas, 8x10 in",framed,europe,Printify,Jondo,Spain,28.15,12.49,40.64,4.6,7.5,2026-12-22
+framed-canvas,"Framed canvas, 8x10 in",framed,europe,Gelato,Gelato Local,NL,39.77,10.15,49.92,5,,2026-12-22
+oversized-boxy-tee,Bella+Canvas 3010 oversized boxy tee,DTG,uk,Printify,Monster Digital,,17.83,10.39,28.22,2.8,8.3,2026-12-22
+oversized-boxy-tee,Bella+Canvas 3010 oversized boxy tee,DTG,uk,Printify,Printify Choice,,18.58,10.39,28.97,2.5,8.9,2026-12-22
+oversized-boxy-tee,Bella+Canvas 3010 oversized boxy tee,DTG,uk,Printify,SwiftPOD,,19.18,10.39,29.57,2.3,7.3,2026-12-22
+oversized-boxy-tee,Bella+Canvas 3010 oversized boxy tee,DTG,canada,Printify,Monster Digital,,17.83,9.69,27.52,2.8,8.3,2026-12-22
+oversized-boxy-tee,Bella+Canvas 3010 oversized boxy tee,DTG,canada,Printify,Printify Choice,,18.58,9.69,28.27,2.5,8.9,2026-12-22
+oversized-boxy-tee,Bella+Canvas 3010 oversized boxy tee,DTG,canada,Printify,SwiftPOD,,19.18,9.69,28.87,2.3,7.3,2026-12-22
+oversized-boxy-tee,Bella+Canvas 3010 oversized boxy tee,DTG,canada,Gelato,Gelato Local,CA,17.75,9.62,27.37,7,,2026-12-22
+oversized-boxy-tee,Bella+Canvas 3010 oversized boxy tee,DTG,australia,Printify,Monster Digital,,17.83,12.99,30.82,2.8,8.3,2026-12-22
+oversized-boxy-tee,Bella+Canvas 3010 oversized boxy tee,DTG,australia,Printify,Printify Choice,,18.58,12.99,31.57,2.5,8.9,2026-12-22
+oversized-boxy-tee,Bella+Canvas 3010 oversized boxy tee,DTG,australia,Printify,SwiftPOD,,19.18,12.99,32.17,2.3,7.3,2026-12-22
+oversized-boxy-tee,Bella+Canvas 3010 oversized boxy tee,DTG,europe,Printify,Printify Choice,,18.58,10.39,28.97,2.5,8.9,2026-12-22
+oversized-boxy-tee,Bella+Canvas 3010 oversized boxy tee,DTG,europe,Printify,Monster Digital,,17.83,13.49,31.32,2.8,8.3,2026-12-22
+oversized-boxy-tee,Bella+Canvas 3010 oversized boxy tee,DTG,europe,Printify,SwiftPOD,,19.18,13.49,32.67,2.3,7.3,2026-12-22
+heavy-faded-tee,AS Colour 5082 heavy faded tee,DTG,uk,Printify,The Print Bar,,24.14,15.09,39.23,3.6,9.2,2026-12-22
+heavy-faded-tee,AS Colour 5082 heavy faded tee,DTG,uk,Printify,Printify Choice,,29.97,10.39,40.36,2.6,8.9,2026-12-22
+heavy-faded-tee,AS Colour 5082 heavy faded tee,DTG,uk,Printify,Fulfill Engine,,30.00,10.39,40.39,2.3,7.6,2026-12-22
+heavy-faded-tee,AS Colour 5082 heavy faded tee,DTG,canada,Printify,The Print Bar,,24.14,15.09,39.23,3.6,9.2,2026-12-22
+heavy-faded-tee,AS Colour 5082 heavy faded tee,DTG,canada,Printify,Printify Choice,,29.97,9.69,39.66,2.6,8.9,2026-12-22
+heavy-faded-tee,AS Colour 5082 heavy faded tee,DTG,canada,Printify,Fulfill Engine,,30.00,9.69,39.69,2.3,7.6,2026-12-22
+heavy-faded-tee,AS Colour 5082 heavy faded tee,DTG,australia,Printify,The Print Bar,Australia,24.14,6.69,30.83,3.6,9.2,2026-12-22
+heavy-faded-tee,AS Colour 5082 heavy faded tee,DTG,australia,Printify,Printify Choice,,29.97,12.99,42.96,2.6,8.9,2026-12-22
+heavy-faded-tee,AS Colour 5082 heavy faded tee,DTG,australia,Printify,Fulfill Engine,,30.00,12.99,42.99,2.3,7.6,2026-12-22
+heavy-faded-tee,AS Colour 5082 heavy faded tee,DTG,europe,Printify,Printify Choice,,29.97,10.39,40.36,2.6,8.9,2026-12-22
+heavy-faded-tee,AS Colour 5082 heavy faded tee,DTG,europe,Printify,The Print Bar,,24.14,17.99,42.13,3.6,9.2,2026-12-22
+heavy-faded-tee,AS Colour 5082 heavy faded tee,DTG,europe,Printify,Fulfill Engine,,30.00,13.49,43.49,2.3,7.6,2026-12-22
+oversized-sweatshirt,Stanley/Stella SASU025 Radder 2.0 oversized sweatshirt,DTG,uk,Printify,Printify Choice,,46.25,15.59,61.84,1.7,8.9,2026-12-22
+oversized-sweatshirt,Stanley/Stella SASU025 Radder 2.0 oversized sweatshirt,DTG,canada,Printify,Printify Choice,,46.25,13.19,59.44,1.7,8.9,2026-12-22
+oversized-sweatshirt,Stanley/Stella SASU025 Radder 2.0 oversized sweatshirt,DTG,australia,Printify,Printify Choice,,46.25,22.79,69.04,1.7,8.9,2026-12-22
+oversized-sweatshirt,Stanley/Stella SASU025 Radder 2.0 oversized sweatshirt,DTG,europe,Printify,Printify Choice,,46.25,15.59,61.84,1.7,8.9,2026-12-22
+lane-seven-heavyweight-hoodie,Lane Seven LS19001 heavyweight pullover hoodie,DTG,uk,Printify,Printify Choice,,28.66,15.59,44.25,4.1,8.9,2026-12-22
+lane-seven-heavyweight-hoodie,Lane Seven LS19001 heavyweight pullover hoodie,DTG,uk,Printify,Monster Digital,,28.69,15.59,44.28,3.9,8.3,2026-12-22
+lane-seven-heavyweight-hoodie,Lane Seven LS19001 heavyweight pullover hoodie,DTG,canada,Printify,Printify Choice,,28.66,13.19,41.85,4.1,8.9,2026-12-22
+lane-seven-heavyweight-hoodie,Lane Seven LS19001 heavyweight pullover hoodie,DTG,canada,Printify,Monster Digital,,28.69,13.19,41.88,3.9,8.3,2026-12-22
+lane-seven-heavyweight-hoodie,Lane Seven LS19001 heavyweight pullover hoodie,DTG,australia,Printify,Printify Choice,,28.66,22.79,51.45,4.1,8.9,2026-12-22
+lane-seven-heavyweight-hoodie,Lane Seven LS19001 heavyweight pullover hoodie,DTG,australia,Printify,Monster Digital,,28.69,22.79,51.48,3.9,8.3,2026-12-22
+lane-seven-heavyweight-hoodie,Lane Seven LS19001 heavyweight pullover hoodie,DTG,europe,Printify,Printify Choice,,28.66,15.59,44.25,4.1,8.9,2026-12-22
+lane-seven-heavyweight-hoodie,Lane Seven LS19001 heavyweight pullover hoodie,DTG,europe,Printify,Monster Digital,,28.69,18.49,47.18,3.9,8.3,2026-12-22
+relaxed-hoodie,AS Colour 5161 relaxed hoodie,DTG,uk,Printify,Printify Choice,,47.57,15.59,63.16,2.3,8.9,2026-12-22
+relaxed-hoodie,AS Colour 5161 relaxed hoodie,DTG,uk,Gelato,Gelato Local,GB,38.59,4.45,43.04,14,,2026-12-22
+relaxed-hoodie,AS Colour 5161 relaxed hoodie,DTG,canada,Printify,Printify Choice,,47.57,13.19,60.76,2.3,8.9,2026-12-22
+relaxed-hoodie,AS Colour 5161 relaxed hoodie,DTG,australia,Printify,Printify Choice,,47.57,22.79,70.36,2.3,8.9,2026-12-22
+relaxed-hoodie,AS Colour 5161 relaxed hoodie,DTG,australia,Gelato,Gelato Local,AU,37.65,9.16,46.81,6,,2026-12-22
+relaxed-hoodie,AS Colour 5161 relaxed hoodie,DTG,europe,Printify,Printify Choice,,47.57,15.59,63.16,2.3,8.9,2026-12-22
+relaxed-hoodie,AS Colour 5161 relaxed hoodie,DTG,europe,Gelato,Gelato Local,DE,40.06,5.07,45.13,7,,2026-12-22
+embroidered-hoodie,Independent Trading Co. PRM4500 pigment-dyed hoodie,embroidery,uk,Printify,Printful,,49.06,7.29,56.35,1.6,8.5,2026-12-22
+embroidered-hoodie,Independent Trading Co. PRM4500 pigment-dyed hoodie,embroidery,uk,Printify,Printify Choice,,49.06,15.59,64.65,1.6,8.9,2026-12-22
+embroidered-hoodie,Independent Trading Co. PRM4500 pigment-dyed hoodie,embroidery,canada,Printify,Printful,,49.06,13.19,62.25,1.6,8.5,2026-12-22
+embroidered-hoodie,Independent Trading Co. PRM4500 pigment-dyed hoodie,embroidery,canada,Printify,Printify Choice,,49.06,13.19,62.25,1.6,8.9,2026-12-22
+embroidered-hoodie,Independent Trading Co. PRM4500 pigment-dyed hoodie,embroidery,australia,Printify,Printful,,49.06,22.79,71.85,1.6,8.5,2026-12-22
+embroidered-hoodie,Independent Trading Co. PRM4500 pigment-dyed hoodie,embroidery,australia,Printify,Printify Choice,,49.06,22.79,71.85,1.6,8.9,2026-12-22
+embroidered-hoodie,Independent Trading Co. PRM4500 pigment-dyed hoodie,embroidery,europe,Printify,Printful,,49.06,7.29,56.35,1.6,8.5,2026-12-22
+embroidered-hoodie,Independent Trading Co. PRM4500 pigment-dyed hoodie,embroidery,europe,Printify,Printify Choice,,49.06,15.59,64.65,1.6,8.9,2026-12-22
+youth-hoodie,Gildan 18500B youth hoodie,DTG,uk,Printify,Monster Digital,,21.89,10.39,32.28,3.1,8.3,2026-12-22
+youth-hoodie,Gildan 18500B youth hoodie,DTG,uk,Printify,Printify Choice,,24.19,10.39,34.58,2.9,8.9,2026-12-22
+youth-hoodie,Gildan 18500B youth hoodie,DTG,uk,Printify,SwiftPOD,,24.22,10.39,34.61,2.7,7.3,2026-12-22
+youth-hoodie,Gildan 18500B youth hoodie,DTG,uk,Printify,Fulfill Engine,,28.64,10.39,39.03,3.2,8.2,2026-12-22
+youth-hoodie,Gildan 18500B youth hoodie,DTG,uk,Printify,Duplium,,28.16,11.49,39.65,2.9,7.7,2026-12-22
+youth-hoodie,Gildan 18500B youth hoodie,DTG,uk,Printify,The Print Bar,,30.26,15.09,45.35,3.3,9.1,2026-12-22
+youth-hoodie,Gildan 18500B youth hoodie,DTG,uk,Gelato,Gelato Local,GB,23.04,6.13,29.17,7,,2026-12-22
+youth-hoodie,Gildan 18500B youth hoodie,DTG,canada,Printify,Monster Digital,,21.89,9.69,31.58,3.1,8.3,2026-12-22
+youth-hoodie,Gildan 18500B youth hoodie,DTG,canada,Printify,Printify Choice,,24.19,9.69,33.88,2.9,8.9,2026-12-22
+youth-hoodie,Gildan 18500B youth hoodie,DTG,canada,Printify,SwiftPOD,,24.22,9.69,33.91,2.7,7.3,2026-12-22
+youth-hoodie,Gildan 18500B youth hoodie,DTG,canada,Printify,Duplium,Canada,28.16,8.59,36.75,2.9,7.7,2026-12-22
+youth-hoodie,Gildan 18500B youth hoodie,DTG,canada,Printify,Fulfill Engine,,28.64,9.69,38.33,3.2,8.2,2026-12-22
+youth-hoodie,Gildan 18500B youth hoodie,DTG,canada,Printify,The Print Bar,,30.26,15.09,45.35,3.3,9.1,2026-12-22
+youth-hoodie,Gildan 18500B youth hoodie,DTG,canada,Gelato,Gelato Local,CA,20.60,9.32,29.92,7,,2026-12-22
+youth-hoodie,Gildan 18500B youth hoodie,DTG,australia,Printify,Monster Digital,,21.89,12.99,34.88,3.1,8.3,2026-12-22
+youth-hoodie,Gildan 18500B youth hoodie,DTG,australia,Printify,The Print Bar,Australia,30.26,6.69,36.95,3.3,9.1,2026-12-22
+youth-hoodie,Gildan 18500B youth hoodie,DTG,australia,Printify,Printify Choice,,24.19,12.99,37.18,2.9,8.9,2026-12-22
+youth-hoodie,Gildan 18500B youth hoodie,DTG,australia,Printify,SwiftPOD,,24.22,12.99,37.21,2.7,7.3,2026-12-22
+youth-hoodie,Gildan 18500B youth hoodie,DTG,australia,Printify,Duplium,,28.16,11.49,39.65,2.9,7.7,2026-12-22
+youth-hoodie,Gildan 18500B youth hoodie,DTG,australia,Printify,Fulfill Engine,,28.64,12.99,41.63,3.2,8.2,2026-12-22
+youth-hoodie,Gildan 18500B youth hoodie,DTG,australia,Gelato,Gelato Local,AU,21.86,8.71,30.57,6,,2026-12-22
+youth-hoodie,Gildan 18500B youth hoodie,DTG,europe,Printify,Printify Choice,,24.19,10.39,34.58,2.9,8.9,2026-12-22
+youth-hoodie,Gildan 18500B youth hoodie,DTG,europe,Printify,Monster Digital,,21.89,13.49,35.38,3.1,8.3,2026-12-22
+youth-hoodie,Gildan 18500B youth hoodie,DTG,europe,Printify,SwiftPOD,,24.22,13.49,37.71,2.7,7.3,2026-12-22
+youth-hoodie,Gildan 18500B youth hoodie,DTG,europe,Printify,Fulfill Engine,,28.64,13.49,42.13,3.2,8.2,2026-12-22
+youth-hoodie,Gildan 18500B youth hoodie,DTG,europe,Printify,Duplium,,28.16,14.49,42.65,2.9,7.7,2026-12-22
+youth-hoodie,Gildan 18500B youth hoodie,DTG,europe,Printify,The Print Bar,,30.26,17.99,48.25,3.3,9.1,2026-12-22
+youth-hoodie,Gildan 18500B youth hoodie,DTG,europe,Gelato,Gelato Local,DE,22.38,7.25,29.63,7,,2026-12-22
+toddler-tee,Bella+Canvas 3001T toddler tee,DTG,uk,Printify,Printify Choice,,10.63,10.39,21.02,2.3,8.9,2026-12-22
+toddler-tee,Bella+Canvas 3001T toddler tee,DTG,uk,Printify,SwiftPOD,,11.02,10.39,21.41,2.4,7.3,2026-12-22
+toddler-tee,Bella+Canvas 3001T toddler tee,DTG,uk,Printify,Dimona Tee,,14.31,10.39,24.70,3.8,7.3,2026-12-22
+toddler-tee,Bella+Canvas 3001T toddler tee,DTG,canada,Printify,Printify Choice,,10.63,9.69,20.32,2.3,8.9,2026-12-22
+toddler-tee,Bella+Canvas 3001T toddler tee,DTG,canada,Printify,SwiftPOD,,11.02,9.69,20.71,2.4,7.3,2026-12-22
+toddler-tee,Bella+Canvas 3001T toddler tee,DTG,canada,Printify,Dimona Tee,,14.31,9.69,24.00,3.8,7.3,2026-12-22
+toddler-tee,Bella+Canvas 3001T toddler tee,DTG,canada,Gelato,Gelato Local,CA,14.02,9.62,23.64,7,,2026-12-22
+toddler-tee,Bella+Canvas 3001T toddler tee,DTG,australia,Printify,Printify Choice,,10.63,12.99,23.62,2.3,8.9,2026-12-22
+toddler-tee,Bella+Canvas 3001T toddler tee,DTG,australia,Printify,SwiftPOD,,11.02,12.99,24.01,2.4,7.3,2026-12-22
+toddler-tee,Bella+Canvas 3001T toddler tee,DTG,australia,Printify,Dimona Tee,,14.31,12.99,27.30,3.8,7.3,2026-12-22
+toddler-tee,Bella+Canvas 3001T toddler tee,DTG,europe,Printify,Printify Choice,,10.63,10.39,21.02,2.3,8.9,2026-12-22
+toddler-tee,Bella+Canvas 3001T toddler tee,DTG,europe,Printify,SwiftPOD,,11.02,13.49,24.51,2.4,7.3,2026-12-22
+toddler-tee,Bella+Canvas 3001T toddler tee,DTG,europe,Printify,Dimona Tee,,14.31,13.49,27.80,3.8,7.3,2026-12-22
+toddler-hoodie,Rabbit Skins 3326 toddler fleece hoodie,DTG,uk,Printify,Printify Choice,,23.78,10.39,34.17,2.6,8.9,2026-12-22
+toddler-hoodie,Rabbit Skins 3326 toddler fleece hoodie,DTG,uk,Printify,SwiftPOD,,23.81,10.39,34.20,2.6,7.3,2026-12-22
+toddler-hoodie,Rabbit Skins 3326 toddler fleece hoodie,DTG,canada,Printify,Printify Choice,,23.78,9.69,33.47,2.6,8.9,2026-12-22
+toddler-hoodie,Rabbit Skins 3326 toddler fleece hoodie,DTG,canada,Printify,SwiftPOD,,23.81,9.69,33.50,2.6,7.3,2026-12-22
+toddler-hoodie,Rabbit Skins 3326 toddler fleece hoodie,DTG,australia,Printify,Printify Choice,,23.78,12.99,36.77,2.6,8.9,2026-12-22
+toddler-hoodie,Rabbit Skins 3326 toddler fleece hoodie,DTG,australia,Printify,SwiftPOD,,23.81,12.99,36.80,2.6,7.3,2026-12-22
+toddler-hoodie,Rabbit Skins 3326 toddler fleece hoodie,DTG,europe,Printify,Printify Choice,,23.78,10.39,34.17,2.6,8.9,2026-12-22
+toddler-hoodie,Rabbit Skins 3326 toddler fleece hoodie,DTG,europe,Printify,SwiftPOD,,23.81,13.49,37.30,2.6,7.3,2026-12-22
+letterman-jacket,AWDis JH043 heavyweight letterman jacket,DTF,uk,Printify,Printify Choice,,47.18,15.59,62.77,2.6,8.9,2026-12-22
+letterman-jacket,AWDis JH043 heavyweight letterman jacket,DTF,uk,Printify,Dimona Tee,,47.21,15.59,62.80,3.5,7.3,2026-12-22
+letterman-jacket,AWDis JH043 heavyweight letterman jacket,DTF,canada,Printify,Printify Choice,,47.18,12.49,59.67,2.6,8.9,2026-12-22
+letterman-jacket,AWDis JH043 heavyweight letterman jacket,DTF,canada,Printify,Dimona Tee,,47.21,12.49,59.70,3.5,7.3,2026-12-22
+letterman-jacket,AWDis JH043 heavyweight letterman jacket,DTF,australia,Printify,Printify Choice,,47.18,15.59,62.77,2.6,8.9,2026-12-22
+letterman-jacket,AWDis JH043 heavyweight letterman jacket,DTF,australia,Printify,Dimona Tee,,47.21,15.59,62.80,3.5,7.3,2026-12-22
+letterman-jacket,AWDis JH043 heavyweight letterman jacket,DTF,europe,Printify,Printify Choice,,47.18,18.49,65.67,2.6,8.9,2026-12-22
+letterman-jacket,AWDis JH043 heavyweight letterman jacket,DTF,europe,Printify,Dimona Tee,,47.21,18.49,65.70,3.5,7.3,2026-12-22
+one-piece-swimsuit,All-over-print one-piece swimsuit,cut-sew,uk,Printify,ArtsAdd,,18.97,3.69,22.66,1.7,9.4,2026-12-22
+one-piece-swimsuit,All-over-print one-piece swimsuit,cut-sew,canada,Printify,ArtsAdd,,18.97,3.69,22.66,1.7,9.4,2026-12-22
+one-piece-swimsuit,All-over-print one-piece swimsuit,cut-sew,australia,Printify,ArtsAdd,,18.97,9.89,28.86,1.7,9.4,2026-12-22
+one-piece-swimsuit,All-over-print one-piece swimsuit,cut-sew,europe,Printify,ArtsAdd,,18.97,7.09,26.06,1.7,9.4,2026-12-22
+bikini,All-over-print two-piece bikini,cut-sew,uk,Printify,ArtsAdd,,20.53,3.69,24.22,2.8,9.4,2026-12-22
+bikini,All-over-print two-piece bikini,cut-sew,canada,Printify,ArtsAdd,,20.53,3.69,24.22,2.8,9.4,2026-12-22
+bikini,All-over-print two-piece bikini,cut-sew,australia,Printify,ArtsAdd,,20.53,9.89,30.42,2.8,9.4,2026-12-22
+bikini,All-over-print two-piece bikini,cut-sew,europe,Printify,ArtsAdd,,20.53,7.09,27.62,2.8,9.4,2026-12-22
+swim-trunks,All-over-print swim trunks,cut-sew,uk,Printify,Subliminator,,30.38,18.29,48.67,3.4,9.8,2026-12-22
+swim-trunks,All-over-print swim trunks,cut-sew,canada,Printify,Subliminator,,30.38,20.19,50.57,3.4,9.8,2026-12-22
+swim-trunks,All-over-print swim trunks,cut-sew,australia,Printify,Subliminator,,30.38,12.39,42.77,3.4,9.8,2026-12-22
+swim-trunks,All-over-print swim trunks,cut-sew,europe,Printify,Subliminator,,30.38,14.79,45.17,3.4,9.8,2026-12-22
+board-shorts,All-over-print board shorts,cut-sew,uk,Printify,Smart Printee,,19.70,6.49,26.19,3.5,9.5,2026-12-22
+board-shorts,All-over-print board shorts,cut-sew,canada,Printify,Smart Printee,,19.70,10.29,29.99,3.5,9.5,2026-12-22
+board-shorts,All-over-print board shorts,cut-sew,australia,Printify,Smart Printee,,19.70,10.29,29.99,3.5,9.5,2026-12-22
+board-shorts,All-over-print board shorts,cut-sew,europe,Printify,Smart Printee,,19.70,9.69,29.39,3.5,9.5,2026-12-22
+yoga-shorts,All-over-print yoga shorts,cut-sew,uk,Printify,Printdoors,,9.52,8.49,18.01,3,8.5,2026-12-22
+yoga-shorts,All-over-print yoga shorts,cut-sew,canada,Printify,Printdoors,,9.52,10.29,19.81,3,8.5,2026-12-22
+yoga-shorts,All-over-print yoga shorts,cut-sew,australia,Printify,Printdoors,,9.52,11.99,21.51,3,8.5,2026-12-22
+yoga-shorts,All-over-print yoga shorts,cut-sew,europe,Printify,Printdoors,,9.52,11.99,21.51,3,8.5,2026-12-22
+athletic-shorts,All-over-print athletic shorts,cut-sew,uk,Printify,Printify Choice,,28.71,20.79,49.50,4.8,8.9,2026-12-22
+athletic-shorts,All-over-print athletic shorts,cut-sew,uk,Printify,Miami Sublimation,,28.74,20.79,49.53,5.1,9.6,2026-12-22
+athletic-shorts,All-over-print athletic shorts,cut-sew,canada,Printify,Printify Choice,,28.71,17.69,46.40,4.8,8.9,2026-12-22
+athletic-shorts,All-over-print athletic shorts,cut-sew,canada,Printify,Miami Sublimation,,28.74,17.69,46.43,5.1,9.6,2026-12-22
+athletic-shorts,All-over-print athletic shorts,cut-sew,australia,Printify,Printify Choice,,28.71,20.79,49.50,4.8,8.9,2026-12-22
+athletic-shorts,All-over-print athletic shorts,cut-sew,australia,Printify,Miami Sublimation,,28.74,20.79,49.53,5.1,9.6,2026-12-22
+athletic-shorts,All-over-print athletic shorts,cut-sew,europe,Printify,Printify Choice,,28.71,23.49,52.20,4.8,8.9,2026-12-22
+athletic-shorts,All-over-print athletic shorts,cut-sew,europe,Printify,Miami Sublimation,,28.74,23.49,52.23,5.1,9.6,2026-12-22
+aop-windbreaker,All-over-print windbreaker,cut-sew,uk,Printify,Printify Choice,,56.82,15.59,72.41,4.6,8.9,2026-12-22
+aop-windbreaker,All-over-print windbreaker,cut-sew,uk,Printify,MWW On Demand,,56.85,15.59,72.44,4.1,8.3,2026-12-22
+aop-windbreaker,All-over-print windbreaker,cut-sew,canada,Printify,Printify Choice,,56.82,12.49,69.31,4.6,8.9,2026-12-22
+aop-windbreaker,All-over-print windbreaker,cut-sew,canada,Printify,MWW On Demand,,56.85,12.49,69.34,4.1,8.3,2026-12-22
+aop-windbreaker,All-over-print windbreaker,cut-sew,australia,Printify,Printify Choice,,56.82,15.59,72.41,4.6,8.9,2026-12-22
+aop-windbreaker,All-over-print windbreaker,cut-sew,australia,Printify,MWW On Demand,,56.85,15.59,72.44,4.1,8.3,2026-12-22
+aop-windbreaker,All-over-print windbreaker,cut-sew,europe,Printify,Printify Choice,,56.82,15.59,72.41,4.6,8.9,2026-12-22
+aop-windbreaker,All-over-print windbreaker,cut-sew,europe,Printify,MWW On Demand,,56.85,15.59,72.44,4.1,8.3,2026-12-22
+snapback-trucker-cap,Richardson 112 snapback trucker cap,embroidery,uk,Printify,Printful,,20.46,4.59,25.05,1.1,8.5,2026-12-22
+snapback-trucker-cap,Richardson 112 snapback trucker cap,embroidery,uk,Printify,Printify Choice,,20.46,10.39,30.85,1.4,8.9,2026-12-22
+snapback-trucker-cap,Richardson 112 snapback trucker cap,embroidery,canada,Printify,Printful,Canada,20.46,9.69,30.15,1.1,8.5,2026-12-22
+snapback-trucker-cap,Richardson 112 snapback trucker cap,embroidery,canada,Printify,Printify Choice,,20.46,9.69,30.15,1.4,8.9,2026-12-22
+snapback-trucker-cap,Richardson 112 snapback trucker cap,embroidery,canada,Gelato,Gelato Local,CA,16.89,6.68,23.57,7,,2026-12-22
+snapback-trucker-cap,Richardson 112 snapback trucker cap,embroidery,australia,Printify,Printful,,20.46,12.99,33.45,1.1,8.5,2026-12-22
+snapback-trucker-cap,Richardson 112 snapback trucker cap,embroidery,australia,Printify,Printify Choice,,20.46,12.99,33.45,1.4,8.9,2026-12-22
+snapback-trucker-cap,Richardson 112 snapback trucker cap,embroidery,europe,Printify,Printful,,20.46,4.79,25.25,1.1,8.5,2026-12-22
+snapback-trucker-cap,Richardson 112 snapback trucker cap,embroidery,europe,Printify,Printify Choice,,20.46,10.39,30.85,1.4,8.9,2026-12-22
+foam-trucker-hat,Otto Cap 39-165 foam trucker hat,embroidery,uk,Printify,Printful,,14.96,4.59,19.55,0.7,8.5,2026-12-22
+foam-trucker-hat,Otto Cap 39-165 foam trucker hat,embroidery,uk,Printify,Printify Choice,,14.96,10.39,25.35,0.8,8.9,2026-12-22
+foam-trucker-hat,Otto Cap 39-165 foam trucker hat,embroidery,canada,Printify,Printful,Canada,14.96,9.69,24.65,0.7,8.5,2026-12-22
+foam-trucker-hat,Otto Cap 39-165 foam trucker hat,embroidery,canada,Printify,Printify Choice,,14.96,9.69,24.65,0.8,8.9,2026-12-22
+foam-trucker-hat,Otto Cap 39-165 foam trucker hat,embroidery,australia,Printify,Printful,,14.96,12.99,27.95,0.7,8.5,2026-12-22
+foam-trucker-hat,Otto Cap 39-165 foam trucker hat,embroidery,australia,Printify,Printify Choice,,14.96,12.99,27.95,0.8,8.9,2026-12-22
+foam-trucker-hat,Otto Cap 39-165 foam trucker hat,embroidery,europe,Printify,Printful,,14.96,4.79,19.75,0.7,8.5,2026-12-22
+foam-trucker-hat,Otto Cap 39-165 foam trucker hat,embroidery,europe,Printify,Printify Choice,,14.96,10.39,25.35,0.8,8.9,2026-12-22
+five-panel-trucker-cap,Yupoong 6006 5-panel trucker cap,embroidery,uk,Printify,Printify Choice,,17.29,10.39,27.68,1.1,8.9,2026-12-22
+five-panel-trucker-cap,Yupoong 6006 5-panel trucker cap,embroidery,uk,Gelato,Gelato Local,GB,14.85,4.40,19.25,14,,2026-12-22
+five-panel-trucker-cap,Yupoong 6006 5-panel trucker cap,embroidery,canada,Printify,Printify Choice,,17.29,9.69,26.98,1.1,8.9,2026-12-22
+five-panel-trucker-cap,Yupoong 6006 5-panel trucker cap,embroidery,canada,Gelato,Gelato Local,CA,14.85,6.68,21.53,7,,2026-12-22
+five-panel-trucker-cap,Yupoong 6006 5-panel trucker cap,embroidery,australia,Printify,Printify Choice,,17.29,12.99,30.28,1.1,8.9,2026-12-22
+five-panel-trucker-cap,Yupoong 6006 5-panel trucker cap,embroidery,europe,Printify,Printify Choice,,17.29,10.39,27.68,1.1,8.9,2026-12-22
+snapback-hat,Otto Cap 125-978 snapback,embroidery,uk,Printify,Printful,United Kingdom,19.59,4.59,24.18,1.3,8.5,2026-12-22
+snapback-hat,Otto Cap 125-978 snapback,embroidery,uk,Printify,Printify Choice,,19.59,10.39,29.98,1.4,8.9,2026-12-22
+snapback-hat,Otto Cap 125-978 snapback,embroidery,canada,Printify,Printful,Canada,19.59,9.69,29.28,1.3,8.5,2026-12-22
+snapback-hat,Otto Cap 125-978 snapback,embroidery,canada,Printify,Printify Choice,,19.59,9.69,29.28,1.4,8.9,2026-12-22
+snapback-hat,Otto Cap 125-978 snapback,embroidery,canada,Gelato,Gelato Local,CA,13.77,6.68,20.45,12,,2026-12-22
+snapback-hat,Otto Cap 125-978 snapback,embroidery,australia,Printify,Printful,,19.59,12.99,32.58,1.3,8.5,2026-12-22
+snapback-hat,Otto Cap 125-978 snapback,embroidery,australia,Printify,Printify Choice,,19.59,12.99,32.58,1.4,8.9,2026-12-22
+snapback-hat,Otto Cap 125-978 snapback,embroidery,europe,Printify,Printful,Latvia,19.59,4.79,24.38,1.3,8.5,2026-12-22
+snapback-hat,Otto Cap 125-978 snapback,embroidery,europe,Printify,Printify Choice,,19.59,10.39,29.98,1.4,8.9,2026-12-22
+camo-trucker-hat,Otto Cap 105-1247 camouflage trucker hat,embroidery,uk,Printify,Printful,,20.68,4.59,25.27,1.3,8.5,2026-12-22
+camo-trucker-hat,Otto Cap 105-1247 camouflage trucker hat,embroidery,uk,Printify,Printify Choice,,20.68,10.39,31.07,1.1,8.9,2026-12-22
+camo-trucker-hat,Otto Cap 105-1247 camouflage trucker hat,embroidery,canada,Printify,Printful,,20.68,9.69,30.37,1.3,8.5,2026-12-22
+camo-trucker-hat,Otto Cap 105-1247 camouflage trucker hat,embroidery,canada,Printify,Printify Choice,,20.68,9.69,30.37,1.1,8.9,2026-12-22
+camo-trucker-hat,Otto Cap 105-1247 camouflage trucker hat,embroidery,australia,Printify,Printful,,20.68,12.99,33.67,1.3,8.5,2026-12-22
+camo-trucker-hat,Otto Cap 105-1247 camouflage trucker hat,embroidery,australia,Printify,Printify Choice,,20.68,12.99,33.67,1.1,8.9,2026-12-22
+camo-trucker-hat,Otto Cap 105-1247 camouflage trucker hat,embroidery,europe,Printify,Printful,,20.68,4.79,25.47,1.3,8.5,2026-12-22
+camo-trucker-hat,Otto Cap 105-1247 camouflage trucker hat,embroidery,europe,Printify,Printify Choice,,20.68,10.39,31.07,1.1,8.9,2026-12-22
+high-top-sneakers,Men's high-top canvas sneakers,sublimation,uk,Printify,Smart Printee,,32.84,16.79,49.63,3.5,9.5,2026-12-22
+high-top-sneakers,Men's high-top canvas sneakers,sublimation,canada,Printify,Smart Printee,,32.84,20.59,53.43,3.5,9.5,2026-12-22
+high-top-sneakers,Men's high-top canvas sneakers,sublimation,australia,Printify,Smart Printee,,32.84,20.59,53.43,3.5,9.5,2026-12-22
+high-top-sneakers,Men's high-top canvas sneakers,sublimation,europe,Printify,Smart Printee,,32.84,19.59,52.43,3.5,9.5,2026-12-22
+low-top-sneakers,Men's low-top canvas sneakers,sublimation,uk,Printify,Smart Printee,,30.38,16.79,47.17,3.2,9.5,2026-12-22
+low-top-sneakers,Men's low-top canvas sneakers,sublimation,canada,Printify,Smart Printee,,30.38,17.99,48.37,3.2,9.5,2026-12-22
+low-top-sneakers,Men's low-top canvas sneakers,sublimation,australia,Printify,Smart Printee,,30.38,17.99,48.37,3.2,9.5,2026-12-22
+low-top-sneakers,Men's low-top canvas sneakers,sublimation,europe,Printify,Smart Printee,,30.38,17.09,47.47,3.2,9.5,2026-12-22
+desk-mat,"Desk mat, 12x18 in",sublimation,uk,Printify,SPOKE Custom Products,,10.67,14.89,25.56,1,7.8,2026-12-22
+desk-mat,"Desk mat, 12x18 in",sublimation,canada,Printify,SPOKE Custom Products,,10.67,14.09,24.76,1,7.8,2026-12-22
+desk-mat,"Desk mat, 12x18 in",sublimation,australia,Printify,SPOKE Custom Products,,10.67,14.89,25.56,1,7.8,2026-12-22
+desk-mat,"Desk mat, 12x18 in",sublimation,europe,Printify,SPOKE Custom Products,,10.67,17.79,28.46,1,7.8,2026-12-22
+wall-clock,10 in wood-frame wall clock,print,uk,Printify,Printify Choice,,29.53,19.49,49.02,1.2,8.9,2026-12-22
+wall-clock,10 in wood-frame wall clock,print,uk,Printify,SPOKE Custom Products,,29.56,19.49,49.05,1.1,7.8,2026-12-22
+wall-clock,10 in wood-frame wall clock,print,canada,Printify,Printify Choice,,29.53,16.99,46.52,1.2,8.9,2026-12-22
+wall-clock,10 in wood-frame wall clock,print,canada,Printify,SPOKE Custom Products,,29.56,16.99,46.55,1.1,7.8,2026-12-22
+wall-clock,10 in wood-frame wall clock,print,australia,Printify,Printify Choice,,29.53,19.49,49.02,1.2,8.9,2026-12-22
+wall-clock,10 in wood-frame wall clock,print,australia,Printify,SPOKE Custom Products,,29.56,19.49,49.05,1.1,7.8,2026-12-22
+wall-clock,10 in wood-frame wall clock,print,europe,Printify,Printify Choice,,29.53,22.19,51.72,1.2,8.9,2026-12-22
+wall-clock,10 in wood-frame wall clock,print,europe,Printify,SPOKE Custom Products,,29.56,22.19,51.75,1.1,7.8,2026-12-22
+snap-phone-case,Slim polycarbonate snap case,sublimation,uk,Printify,WOYC,United Kingdom,13.46,3.29,16.75,1.8,8.6,2026-12-22
+snap-phone-case,Slim polycarbonate snap case,sublimation,uk,Printify,Printify Choice,,13.43,17.59,31.02,2.4,8.9,2026-12-22
+snap-phone-case,Slim polycarbonate snap case,sublimation,uk,Gelato,Gelato Local,GB,14.09,3.38,17.47,5,,2026-12-22
+snap-phone-case,Slim polycarbonate snap case,sublimation,canada,Printify,Printify Choice,,13.43,18.79,32.22,2.4,8.9,2026-12-22
+snap-phone-case,Slim polycarbonate snap case,sublimation,canada,Printify,WOYC,,13.46,18.79,32.25,1.8,8.6,2026-12-22
+snap-phone-case,Slim polycarbonate snap case,sublimation,canada,Gelato,Gelato Local,US,11.21,10.13,21.34,9,,2026-12-22
+snap-phone-case,Slim polycarbonate snap case,sublimation,australia,Printify,WOYC,Australia,13.46,9.69,23.15,1.8,8.6,2026-12-22
+snap-phone-case,Slim polycarbonate snap case,sublimation,australia,Printify,Printify Choice,,13.43,17.59,31.02,2.4,8.9,2026-12-22
+snap-phone-case,Slim polycarbonate snap case,sublimation,europe,Printify,WOYC,Italy,13.46,5.69,19.15,1.8,8.6,2026-12-22
+snap-phone-case,Slim polycarbonate snap case,sublimation,europe,Printify,Printify Choice,,13.43,17.59,31.02,2.4,8.9,2026-12-22
+snap-phone-case,Slim polycarbonate snap case,sublimation,europe,Gelato,Gelato Local,IT,13.64,4.35,17.99,8,,2026-12-22
+magsafe-tough-case,Dual-layer MagSafe tough case,sublimation,uk,Printify,WOYC,United Kingdom,18.60,3.29,21.89,2,8.6,2026-12-22
+magsafe-tough-case,Dual-layer MagSafe tough case,sublimation,canada,Printify,WOYC,,18.60,18.79,37.39,2,8.6,2026-12-22
+magsafe-tough-case,Dual-layer MagSafe tough case,sublimation,australia,Printify,WOYC,Australia,18.60,9.69,28.29,2,8.6,2026-12-22
+magsafe-tough-case,Dual-layer MagSafe tough case,sublimation,europe,Printify,WOYC,Italy,18.60,5.69,24.29,2,8.6,2026-12-22
+eco-tote,Econscious EC8000 organic tote,DTG,uk,Printify,Printify Choice,,15.86,10.39,26.25,1.8,8.9,2026-12-22
+eco-tote,Econscious EC8000 organic tote,DTG,canada,Printify,Printify Choice,,15.86,9.69,25.55,1.8,8.9,2026-12-22
+eco-tote,Econscious EC8000 organic tote,DTG,australia,Printify,Printify Choice,,15.86,12.99,28.85,1.8,8.9,2026-12-22
+eco-tote,Econscious EC8000 organic tote,DTG,europe,Printify,Printify Choice,,15.86,10.39,26.25,1.8,8.9,2026-12-22
+pet-feeding-mat,"Pet feeding mat, 14x19 in",sublimation,uk,Printify,Printify Choice,,16.85,11.79,28.64,1.9,8.9,2026-12-22
+pet-feeding-mat,"Pet feeding mat, 14x19 in",sublimation,uk,Printify,MWW On Demand,,16.88,11.79,28.67,1.6,8.3,2026-12-22
+pet-feeding-mat,"Pet feeding mat, 14x19 in",sublimation,canada,Printify,Printify Choice,,16.85,11.79,28.64,1.9,8.9,2026-12-22
+pet-feeding-mat,"Pet feeding mat, 14x19 in",sublimation,canada,Printify,MWW On Demand,,16.88,11.79,28.67,1.6,8.3,2026-12-22
+pet-feeding-mat,"Pet feeding mat, 14x19 in",sublimation,australia,Printify,Printify Choice,,16.85,11.79,28.64,1.9,8.9,2026-12-22
+pet-feeding-mat,"Pet feeding mat, 14x19 in",sublimation,australia,Printify,MWW On Demand,,16.88,11.79,28.67,1.6,8.3,2026-12-22
+pet-feeding-mat,"Pet feeding mat, 14x19 in",sublimation,europe,Printify,MWW On Demand,Germany,16.88,6.59,23.47,1.6,8.3,2026-12-22
+pet-feeding-mat,"Pet feeding mat, 14x19 in",sublimation,europe,Printify,Printify Choice,,16.85,7.79,24.64,1.9,8.9,2026-12-22
+pet-bed,"Pet bed, 18x28 in",sublimation,uk,Printify,Printify Choice,,29.83,72.79,102.62,2.1,8.9,2026-12-22
+pet-bed,"Pet bed, 18x28 in",sublimation,uk,Printify,MWW On Demand,,29.84,72.79,102.63,1.8,8.3,2026-12-22
+pet-bed,"Pet bed, 18x28 in",sublimation,canada,Printify,Printify Choice,,29.83,46.79,76.62,2.1,8.9,2026-12-22
+pet-bed,"Pet bed, 18x28 in",sublimation,canada,Printify,MWW On Demand,,29.84,46.79,76.63,1.8,8.3,2026-12-22
+pet-bed,"Pet bed, 18x28 in",sublimation,australia,Printify,Printify Choice,,29.83,72.79,102.62,2.1,8.9,2026-12-22
+pet-bed,"Pet bed, 18x28 in",sublimation,australia,Printify,MWW On Demand,,29.84,72.79,102.63,1.8,8.3,2026-12-22
+pet-bed,"Pet bed, 18x28 in",sublimation,europe,Printify,MWW On Demand,,29.84,72.79,102.63,1.8,8.3,2026-12-22
+pet-bed,"Pet bed, 18x28 in",sublimation,europe,Printify,Printify Choice,,29.83,73.49,103.32,2.1,8.9,2026-12-22
+mug-15oz,"White ceramic mug, 15oz",sublimation,uk,Printify,Monster Digital,,6.73,16.69,23.42,0.7,8.3,2026-12-22
+mug-15oz,"White ceramic mug, 15oz",sublimation,uk,Printify,District Photo,,6.63,18.79,25.42,1.6,8.9,2026-12-22
+mug-15oz,"White ceramic mug, 15oz",sublimation,uk,Printify,Printify Choice,,6.13,22.09,28.22,2.1,8.9,2026-12-22
+mug-15oz,"White ceramic mug, 15oz",sublimation,uk,Printify,SwiftPOD,,6.24,22.09,28.33,2.2,7.3,2026-12-22
+mug-15oz,"White ceramic mug, 15oz",sublimation,uk,Printify,Printful,United Kingdom,6.57,22.09,28.66,1.2,8.5,2026-12-22
+mug-15oz,"White ceramic mug, 15oz",sublimation,uk,Gelato,Gelato Local,GB,10.18,6.91,17.09,6,,2026-12-22
+mug-15oz,"White ceramic mug, 15oz",sublimation,canada,Printify,Monster Digital,,6.73,14.79,21.52,0.7,8.3,2026-12-22
+mug-15oz,"White ceramic mug, 15oz",sublimation,canada,Printify,Printify Choice,,6.13,15.49,21.62,2.1,8.9,2026-12-22
+mug-15oz,"White ceramic mug, 15oz",sublimation,canada,Printify,SwiftPOD,,6.24,15.49,21.73,2.2,7.3,2026-12-22
+mug-15oz,"White ceramic mug, 15oz",sublimation,canada,Printify,Printful,Canada,6.57,15.49,22.06,1.2,8.5,2026-12-22
+mug-15oz,"White ceramic mug, 15oz",sublimation,canada,Printify,District Photo,,6.63,15.59,22.22,1.6,8.9,2026-12-22
+mug-15oz,"White ceramic mug, 15oz",sublimation,canada,Gelato,Gelato Local,CA,7.67,9.56,17.23,6,,2026-12-22
+mug-15oz,"White ceramic mug, 15oz",sublimation,australia,Printify,District Photo,,6.63,18.79,25.42,1.6,8.9,2026-12-22
+mug-15oz,"White ceramic mug, 15oz",sublimation,australia,Printify,Printify Choice,,6.13,22.09,28.22,2.1,8.9,2026-12-22
+mug-15oz,"White ceramic mug, 15oz",sublimation,australia,Printify,SwiftPOD,,6.24,22.09,28.33,2.2,7.3,2026-12-22
+mug-15oz,"White ceramic mug, 15oz",sublimation,australia,Printify,Printful,,6.57,22.09,28.66,1.2,8.5,2026-12-22
+mug-15oz,"White ceramic mug, 15oz",sublimation,australia,Printify,Monster Digital,,6.73,22.79,29.52,0.7,8.3,2026-12-22
+mug-15oz,"White ceramic mug, 15oz",sublimation,australia,Gelato,Gelato Local,AU,10.51,9.93,20.44,6,,2026-12-22
+mug-15oz,"White ceramic mug, 15oz",sublimation,europe,Printify,Monster Digital,,6.73,19.49,26.22,0.7,8.3,2026-12-22
+mug-15oz,"White ceramic mug, 15oz",sublimation,europe,Printify,District Photo,,6.63,21.49,28.12,1.6,8.9,2026-12-22
+mug-15oz,"White ceramic mug, 15oz",sublimation,europe,Printify,Printify Choice,,6.13,22.09,28.22,2.1,8.9,2026-12-22
+mug-15oz,"White ceramic mug, 15oz",sublimation,europe,Printify,Printful,Latvia;Spain,6.57,22.09,28.66,1.2,8.5,2026-12-22
+mug-15oz,"White ceramic mug, 15oz",sublimation,europe,Printify,SwiftPOD,,6.24,24.69,30.93,2.2,7.3,2026-12-22
+mug-15oz,"White ceramic mug, 15oz",sublimation,europe,Gelato,Gelato Local,SE,8.90,6.05,14.95,7,,2026-12-22
+sport-tek-st357,Sport-Tek ST357,DTF,uk,Printify,Printify Choice,,24.47,10.39,34.86,4,8.9,2026-12-22
+sport-tek-st357,Sport-Tek ST357,DTF,uk,Printify,Fulfill Engine,,24.50,10.39,34.89,4.3,8.2,2026-12-22
+sport-tek-st357,Sport-Tek ST357,DTF,canada,Printify,Printify Choice,,24.47,9.69,34.16,4,8.9,2026-12-22
+sport-tek-st357,Sport-Tek ST357,DTF,canada,Printify,Fulfill Engine,,24.50,9.69,34.19,4.3,8.2,2026-12-22
+sport-tek-st357,Sport-Tek ST357,DTF,australia,Printify,Printify Choice,,24.47,12.99,37.46,4,8.9,2026-12-22
+sport-tek-st357,Sport-Tek ST357,DTF,australia,Printify,Fulfill Engine,,24.50,12.99,37.49,4.3,8.2,2026-12-22
+sport-tek-st357,Sport-Tek ST357,DTF,europe,Printify,Printify Choice,,24.47,10.39,34.86,4,8.9,2026-12-22
+sport-tek-st357,Sport-Tek ST357,DTF,europe,Printify,Fulfill Engine,,24.50,13.49,37.99,4.3,8.2,2026-12-22
+foam-board,"Foam board print, 18x24 in",print,uk,Gelato,Gelato Local,GB,28.87,9.61,38.48,7,,2026-12-22
+foam-board,"Foam board print, 18x24 in",print,canada,Printify,Printify Choice,,29.98,53.39,83.37,2.7,8.9,2026-12-22
+foam-board,"Foam board print, 18x24 in",print,canada,Printify,Taylor,,30.10,53.39,83.49,2.8,7.3,2026-12-22
+foam-board,"Foam board print, 18x24 in",print,canada,Gelato,Gelato Local,CA,24.12,15.56,39.68,12,,2026-12-22
+foam-board,"Foam board print, 18x24 in",print,australia,Gelato,Gelato Local,AU,25.66,14.21,39.87,4,,2026-12-22
+foam-board,"Foam board print, 18x24 in",print,europe,Gelato,Gelato Local,DE,29.79,9.26,39.05,12,,2026-12-22
+garment-dye-sweatshirt,Comfort Colors 1566,DTG,uk,Printify,Printify Choice,,31.29,15.59,46.88,2.6,8.9,2026-12-22
+garment-dye-sweatshirt,Comfort Colors 1566,DTG,uk,Printify,SwiftPOD,,32.22,15.59,47.81,2.5,7.3,2026-12-22
+garment-dye-sweatshirt,Comfort Colors 1566,DTG,uk,Printify,Monster Digital,,38.69,15.59,54.28,2.4,8.3,2026-12-22
+garment-dye-sweatshirt,Comfort Colors 1566,DTG,uk,Printify,The Print Bar,,44.83,15.09,59.92,2.5,9.1,2026-12-22
+garment-dye-sweatshirt,Comfort Colors 1566,DTG,uk,Printify,Dimona Tee,,48.37,15.59,63.96,1.5,7.3,2026-12-22
+garment-dye-sweatshirt,Comfort Colors 1566,DTG,canada,Printify,Printify Choice,,31.29,13.19,44.48,2.6,8.9,2026-12-22
+garment-dye-sweatshirt,Comfort Colors 1566,DTG,canada,Printify,SwiftPOD,,32.22,13.19,45.41,2.5,7.3,2026-12-22
+garment-dye-sweatshirt,Comfort Colors 1566,DTG,canada,Printify,Monster Digital,,38.69,13.19,51.88,2.4,8.3,2026-12-22
+garment-dye-sweatshirt,Comfort Colors 1566,DTG,canada,Printify,The Print Bar,,44.83,15.09,59.92,2.5,9.1,2026-12-22
+garment-dye-sweatshirt,Comfort Colors 1566,DTG,canada,Printify,Dimona Tee,,48.37,13.19,61.56,1.5,7.3,2026-12-22
+garment-dye-sweatshirt,Comfort Colors 1566,DTG,canada,Gelato,Gelato Local,CA,31.81,9.06,40.87,7,,2026-12-22
+garment-dye-sweatshirt,Comfort Colors 1566,DTG,australia,Printify,Printify Choice,,31.29,22.79,54.08,2.6,8.9,2026-12-22
+garment-dye-sweatshirt,Comfort Colors 1566,DTG,australia,Printify,SwiftPOD,,32.22,22.79,55.01,2.5,7.3,2026-12-22
+garment-dye-sweatshirt,Comfort Colors 1566,DTG,australia,Printify,The Print Bar,Australia,44.83,10.39,55.22,2.5,9.1,2026-12-22
+garment-dye-sweatshirt,Comfort Colors 1566,DTG,australia,Printify,Monster Digital,,38.69,22.79,61.48,2.4,8.3,2026-12-22
+garment-dye-sweatshirt,Comfort Colors 1566,DTG,australia,Printify,Dimona Tee,,48.37,22.79,71.16,1.5,7.3,2026-12-22
+garment-dye-sweatshirt,Comfort Colors 1566,DTG,europe,Printify,Printify Choice,,31.29,15.59,46.88,2.6,8.9,2026-12-22
+garment-dye-sweatshirt,Comfort Colors 1566,DTG,europe,Printify,SwiftPOD,,32.22,18.49,50.71,2.5,7.3,2026-12-22
+garment-dye-sweatshirt,Comfort Colors 1566,DTG,europe,Printify,Monster Digital,,38.69,18.49,57.18,2.4,8.3,2026-12-22
+garment-dye-sweatshirt,Comfort Colors 1566,DTG,europe,Printify,The Print Bar,,44.83,17.99,62.82,2.5,9.1,2026-12-22
+garment-dye-sweatshirt,Comfort Colors 1566,DTG,europe,Printify,Dimona Tee,,48.37,18.49,66.86,1.5,7.3,2026-12-22
+performance-tee,Sport-Tek ST350,DTF,uk,Printify,Printify Choice,,18.15,10.39,28.54,4,8.9,2026-12-22
+performance-tee,Sport-Tek ST350,DTF,uk,Printify,Fulfill Engine,,18.18,10.39,28.57,4.1,8.2,2026-12-22
+performance-tee,Sport-Tek ST350,DTF,canada,Printify,Printify Choice,,18.15,9.69,27.84,4,8.9,2026-12-22
+performance-tee,Sport-Tek ST350,DTF,canada,Printify,Fulfill Engine,,18.18,9.69,27.87,4.1,8.2,2026-12-22
+performance-tee,Sport-Tek ST350,DTF,australia,Printify,Printify Choice,,18.15,12.99,31.14,4,8.9,2026-12-22
+performance-tee,Sport-Tek ST350,DTF,australia,Printify,Fulfill Engine,,18.18,12.99,31.17,4.1,8.2,2026-12-22
+performance-tee,Sport-Tek ST350,DTF,europe,Printify,Printify Choice,,18.15,10.39,28.54,4,8.9,2026-12-22
+performance-tee,Sport-Tek ST350,DTF,europe,Printify,Fulfill Engine,,18.18,13.49,31.67,4.1,8.2,2026-12-22
+wine-tumbler-12oz,"Stainless steel wine tumbler with lid, 12oz",sublimation,uk,Printify,Chill,,18.06,8.29,26.35,3.1,6.9,2026-12-22
+wine-tumbler-12oz,"Stainless steel wine tumbler with lid, 12oz",sublimation,canada,Printify,Chill,,18.06,12.79,30.85,3.1,6.9,2026-12-22
+wine-tumbler-12oz,"Stainless steel wine tumbler with lid, 12oz",sublimation,australia,Printify,Chill,,18.06,13.89,31.95,3.1,6.9,2026-12-22
+wine-tumbler-12oz,"Stainless steel wine tumbler with lid, 12oz",sublimation,europe,Printify,Chill,Netherlands,18.06,6.19,24.25,3.1,6.9,2026-12-22
+wine-tumbler-12oz,"Stainless steel wine tumbler with lid, 12oz",sublimation,europe,Gelato,Gelato Local,NL,20.82,6.58,27.40,7,,2026-12-22
+clear-phone-case,Clear iPhone case,sublimation,uk,Printify,WOYC,United Kingdom,10.59,3.29,13.88,1.6,9.1,2026-12-22
+clear-phone-case,Clear iPhone case,sublimation,uk,Printify,Printify Choice,,10.56,17.59,28.15,1.9,8.9,2026-12-22
+clear-phone-case,Clear iPhone case,sublimation,uk,Gelato,Gelato Local,GB,10.92,3.38,14.30,6,,2026-12-22
+clear-phone-case,Clear iPhone case,sublimation,canada,Printify,Printify Choice,,10.56,18.79,29.35,1.9,8.9,2026-12-22
+clear-phone-case,Clear iPhone case,sublimation,canada,Printify,WOYC,,10.59,18.79,29.38,1.6,9.1,2026-12-22
+clear-phone-case,Clear iPhone case,sublimation,canada,Gelato,Gelato Local,US,8.69,10.13,18.82,11,,2026-12-22
+clear-phone-case,Clear iPhone case,sublimation,australia,Printify,WOYC,Australia,10.59,9.69,20.28,1.6,9.1,2026-12-22
+clear-phone-case,Clear iPhone case,sublimation,australia,Printify,Printify Choice,,10.56,17.59,28.15,1.9,8.9,2026-12-22
+clear-phone-case,Clear iPhone case,sublimation,europe,Printify,WOYC,Italy,10.59,5.69,16.28,1.6,9.1,2026-12-22
+clear-phone-case,Clear iPhone case,sublimation,europe,Printify,Printify Choice,,10.56,17.59,28.15,1.9,8.9,2026-12-22
+clear-phone-case,Clear iPhone case,sublimation,europe,Gelato,Gelato Local,IT,10.58,4.35,14.93,11,,2026-12-22
+tumbler-30oz,"Double-wall steel tumbler, 30 oz",UV,uk,Printify,Chill,,25.21,20.09,45.30,3.7,6.9,2026-12-22
+tumbler-30oz,"Double-wall steel tumbler, 30 oz",UV,canada,Printify,Chill,,25.21,12.79,38.00,3.7,6.9,2026-12-22
+tumbler-30oz,"Double-wall steel tumbler, 30 oz",UV,australia,Printify,Chill,,25.21,17.29,42.50,3.7,6.9,2026-12-22
+tumbler-30oz,"Double-wall steel tumbler, 30 oz",UV,europe,Printify,Chill,,25.21,17.29,42.50,3.7,6.9,2026-12-22
+tumbler-30oz,"Double-wall steel tumbler, 30 oz",UV,europe,Gelato,Gelato Local,NL,25.16,10.16,35.32,7,,2026-12-22
+pint-glass,"Pint glass, 16oz",UV,uk,Printify,Chill,,10.59,8.89,19.48,3.2,6.9,2026-12-22
+pint-glass,"Pint glass, 16oz",UV,canada,Printify,Chill,,10.59,12.79,23.38,3.2,6.9,2026-12-22
+pint-glass,"Pint glass, 16oz",UV,australia,Printify,Chill,,10.59,13.89,24.48,3.2,6.9,2026-12-22
+pint-glass,"Pint glass, 16oz",UV,europe,Printify,Chill,Netherlands,10.59,7.29,17.88,3.2,6.9,2026-12-22
+pint-glass,"Pint glass, 16oz",UV,europe,Gelato,Gelato Local,NL,13.27,7.74,21.01,7,,2026-12-22
+glass-can,"Clear can-shaped glass, 16oz",UV,uk,Printify,Chill,,15.42,8.29,23.71,3.4,6.9,2026-12-22
+glass-can,"Clear can-shaped glass, 16oz",UV,canada,Printify,Chill,,15.42,12.79,28.21,3.4,6.9,2026-12-22
+glass-can,"Clear can-shaped glass, 16oz",UV,australia,Printify,Chill,,15.42,13.89,29.31,3.4,6.9,2026-12-22
+glass-can,"Clear can-shaped glass, 16oz",UV,europe,Printify,Chill,Netherlands,15.42,6.19,21.61,3.4,6.9,2026-12-22
+glass-can,"Clear can-shaped glass, 16oz",UV,europe,Gelato,Gelato Local,NL,16.71,6.58,23.29,7,,2026-12-22
+color-changing-mug,"Heat-reactive ceramic mug, 11 oz",sublimation,uk,Printify,Printify Choice,,9.03,16.69,25.72,1,8.9,2026-12-22
+color-changing-mug,"Heat-reactive ceramic mug, 11 oz",sublimation,uk,Printify,District Photo,,9.06,16.69,25.75,1,8.9,2026-12-22
+color-changing-mug,"Heat-reactive ceramic mug, 11 oz",sublimation,uk,Gelato,Gelato Local,GB,11.99,6.58,18.57,6,,2026-12-22
+color-changing-mug,"Heat-reactive ceramic mug, 11 oz",sublimation,canada,Printify,Printify Choice,,9.03,15.29,24.32,1,8.9,2026-12-22
+color-changing-mug,"Heat-reactive ceramic mug, 11 oz",sublimation,canada,Printify,District Photo,,9.06,15.29,24.35,1,8.9,2026-12-22
+color-changing-mug,"Heat-reactive ceramic mug, 11 oz",sublimation,canada,Gelato,Gelato Local,CA,10.41,8.53,18.94,6,,2026-12-22
+color-changing-mug,"Heat-reactive ceramic mug, 11 oz",sublimation,australia,Printify,Printify Choice,,9.03,16.69,25.72,1,8.9,2026-12-22
+color-changing-mug,"Heat-reactive ceramic mug, 11 oz",sublimation,australia,Printify,District Photo,,9.06,16.69,25.75,1,8.9,2026-12-22
+color-changing-mug,"Heat-reactive ceramic mug, 11 oz",sublimation,australia,Gelato,Gelato Local,AU,14.28,9.06,23.34,6,,2026-12-22
+color-changing-mug,"Heat-reactive ceramic mug, 11 oz",sublimation,europe,Printify,Printify Choice,,9.03,19.49,28.52,1,8.9,2026-12-22
+color-changing-mug,"Heat-reactive ceramic mug, 11 oz",sublimation,europe,Printify,District Photo,,9.06,19.49,28.55,1,8.9,2026-12-22
+color-changing-mug,"Heat-reactive ceramic mug, 11 oz",sublimation,europe,Gelato,Gelato Local,SE,11.57,5.43,17.00,7,,2026-12-22
+garment-dye-long-sleeve,Comfort Colors 6014,DTG,uk,Printify,Printify Choice,,22.32,10.39,32.71,2.8,8.9,2026-12-22
+garment-dye-long-sleeve,Comfort Colors 6014,DTG,uk,Printify,SwiftPOD,,22.35,10.39,32.74,2.6,7.3,2026-12-22
+garment-dye-long-sleeve,Comfort Colors 6014,DTG,canada,Printify,Printify Choice,,22.32,9.69,32.01,2.8,8.9,2026-12-22
+garment-dye-long-sleeve,Comfort Colors 6014,DTG,canada,Printify,SwiftPOD,,22.35,9.69,32.04,2.6,7.3,2026-12-22
+garment-dye-long-sleeve,Comfort Colors 6014,DTG,canada,Gelato,Gelato Local,CA,21.52,9.62,31.14,7,,2026-12-22
+garment-dye-long-sleeve,Comfort Colors 6014,DTG,australia,Printify,Printify Choice,,22.32,12.99,35.31,2.8,8.9,2026-12-22
+garment-dye-long-sleeve,Comfort Colors 6014,DTG,australia,Printify,SwiftPOD,,22.35,12.99,35.34,2.6,7.3,2026-12-22
+garment-dye-long-sleeve,Comfort Colors 6014,DTG,europe,Printify,Printify Choice,,22.32,10.39,32.71,2.8,8.9,2026-12-22
+garment-dye-long-sleeve,Comfort Colors 6014,DTG,europe,Printify,SwiftPOD,,22.35,13.49,35.84,2.6,7.3,2026-12-22
+garment-dye-tank,Comfort Colors 9360,DTG,uk,Printify,Printify Choice,,19.79,10.39,30.18,2.6,8.9,2026-12-22
+garment-dye-tank,Comfort Colors 9360,DTG,uk,Printify,SwiftPOD,,19.82,10.39,30.21,2.2,7.3,2026-12-22
+garment-dye-tank,Comfort Colors 9360,DTG,canada,Printify,Printify Choice,,19.79,9.69,29.48,2.6,8.9,2026-12-22
+garment-dye-tank,Comfort Colors 9360,DTG,canada,Printify,SwiftPOD,,19.82,9.69,29.51,2.2,7.3,2026-12-22
+garment-dye-tank,Comfort Colors 9360,DTG,canada,Gelato,Gelato Local,CA,18.34,9.62,27.96,7,,2026-12-22
+garment-dye-tank,Comfort Colors 9360,DTG,australia,Printify,Printify Choice,,19.79,12.99,32.78,2.6,8.9,2026-12-22
+garment-dye-tank,Comfort Colors 9360,DTG,australia,Printify,SwiftPOD,,19.82,12.99,32.81,2.2,7.3,2026-12-22
+garment-dye-tank,Comfort Colors 9360,DTG,europe,Printify,Printify Choice,,19.79,10.39,30.18,2.6,8.9,2026-12-22
+garment-dye-tank,Comfort Colors 9360,DTG,europe,Printify,SwiftPOD,,19.82,13.49,33.31,2.2,7.3,2026-12-22
+pet-hoodie,Portman & Pooch PP002 pet hoodie,DTG,uk,Printify,Print Clever,United Kingdom,37.50,4.69,42.19,2.8,8.7,2026-12-22
+pet-hoodie,Portman & Pooch PP002 pet hoodie,DTG,uk,Printify,Printify Choice,,37.48,10.39,47.87,3.1,8.9,2026-12-22
+pet-hoodie,Portman & Pooch PP002 pet hoodie,DTG,uk,Gelato,Gelato Local,GB,34.91,3.11,38.02,6,,2026-12-22
+pet-hoodie,Portman & Pooch PP002 pet hoodie,DTG,canada,Printify,Printify Choice,,37.48,9.69,47.17,3.1,8.9,2026-12-22
+pet-hoodie,Portman & Pooch PP002 pet hoodie,DTG,canada,Printify,Print Clever,,37.50,11.79,49.29,2.8,8.7,2026-12-22
+pet-hoodie,Portman & Pooch PP002 pet hoodie,DTG,australia,Printify,Printify Choice,,37.48,10.39,47.87,3.1,8.9,2026-12-22
+pet-hoodie,Portman & Pooch PP002 pet hoodie,DTG,australia,Printify,Print Clever,,37.50,12.99,50.49,2.8,8.7,2026-12-22
+pet-hoodie,Portman & Pooch PP002 pet hoodie,DTG,europe,Printify,Print Clever,,37.50,11.79,49.29,2.8,8.7,2026-12-22
+pet-hoodie,Portman & Pooch PP002 pet hoodie,DTG,europe,Printify,Printify Choice,,37.48,13.49,50.97,3.1,8.9,2026-12-22
+pet-hoodie,Portman & Pooch PP002 pet hoodie,DTG,europe,Gelato,Gelato Local,DE,34.97,7.25,42.22,6,,2026-12-22
+pet-tank-top,Doggie Skins 3902 pet tank top,DTG,uk,Printify,Printed Mint,,23.15,9.89,33.04,3.2,8.6,2026-12-22
+pet-tank-top,Doggie Skins 3902 pet tank top,DTG,canada,Printify,Printed Mint,,23.15,9.99,33.14,3.2,8.6,2026-12-22
+pet-tank-top,Doggie Skins 3902 pet tank top,DTG,australia,Printify,Printed Mint,,23.15,9.89,33.04,3.2,8.6,2026-12-22
+pet-tank-top,Doggie Skins 3902 pet tank top,DTG,europe,Printify,Printed Mint,,23.15,12.99,36.14,3.2,8.6,2026-12-22
+acrylic-print,"Acrylic print with French cleat, 11x14 in",UV,uk,Printify,Printify Choice,,55.66,48.59,104.25,2.1,8.9,2026-12-22
+acrylic-print,"Acrylic print with French cleat, 11x14 in",UV,uk,Printify,Acrylic Idea Factory,,55.67,48.59,104.26,2.3,9.8,2026-12-22
+acrylic-print,"Acrylic print with French cleat, 11x14 in",UV,uk,Gelato,Gelato Local,GB,40.04,11.25,51.29,7,,2026-12-22
+acrylic-print,"Acrylic print with French cleat, 11x14 in",UV,canada,Printify,Printify Choice,,55.66,29.69,85.35,2.1,8.9,2026-12-22
+acrylic-print,"Acrylic print with French cleat, 11x14 in",UV,canada,Printify,Acrylic Idea Factory,,55.67,29.69,85.36,2.3,9.8,2026-12-22
+acrylic-print,"Acrylic print with French cleat, 11x14 in",UV,australia,Printify,Printify Choice,,55.66,48.59,104.25,2.1,8.9,2026-12-22
+acrylic-print,"Acrylic print with French cleat, 11x14 in",UV,australia,Printify,Acrylic Idea Factory,,55.67,48.59,104.26,2.3,9.8,2026-12-22
+acrylic-print,"Acrylic print with French cleat, 11x14 in",UV,australia,Gelato,Gelato Local,AU,35.58,11.54,47.12,6,,2026-12-22
+acrylic-print,"Acrylic print with French cleat, 11x14 in",UV,europe,Printify,Printify Choice,,55.66,50.19,105.85,2.1,8.9,2026-12-22
+acrylic-print,"Acrylic print with French cleat, 11x14 in",UV,europe,Printify,Acrylic Idea Factory,,55.67,50.19,105.86,2.3,9.8,2026-12-22
+acrylic-print,"Acrylic print with French cleat, 11x14 in",UV,europe,Gelato,Gelato Local,DE,41.31,11.40,52.71,12,,2026-12-22
+wood-sign,"Birch wood sign, 10x10 in",UV,uk,Printify,Printify Choice,,30.65,20.59,51.24,3.6,8.9,2026-12-22
+wood-sign,"Birch wood sign, 10x10 in",UV,uk,Printify,Printed Mint,,30.69,20.59,51.28,3.4,8.6,2026-12-22
+wood-sign,"Birch wood sign, 10x10 in",UV,uk,Gelato,Gelato Local,GB,22.31,4.06,26.37,19,,2026-12-22
+wood-sign,"Birch wood sign, 10x10 in",UV,canada,Printify,Printify Choice,,30.65,18.59,49.24,3.6,8.9,2026-12-22
+wood-sign,"Birch wood sign, 10x10 in",UV,canada,Printify,Printed Mint,,30.69,18.59,49.28,3.4,8.6,2026-12-22
+wood-sign,"Birch wood sign, 10x10 in",UV,canada,Gelato,Gelato Local,CA,18.64,11.98,30.62,12,,2026-12-22
+wood-sign,"Birch wood sign, 10x10 in",UV,australia,Printify,Printify Choice,,30.65,20.59,51.24,3.6,8.9,2026-12-22
+wood-sign,"Birch wood sign, 10x10 in",UV,australia,Printify,Printed Mint,,30.69,20.59,51.28,3.4,8.6,2026-12-22
+wood-sign,"Birch wood sign, 10x10 in",UV,australia,Gelato,Gelato Local,AU,19.83,14.05,33.88,4,,2026-12-22
+wood-sign,"Birch wood sign, 10x10 in",UV,europe,Printify,Printify Choice,,30.65,23.29,53.94,3.6,8.9,2026-12-22
+wood-sign,"Birch wood sign, 10x10 in",UV,europe,Printify,Printed Mint,,30.69,23.29,53.98,3.4,8.6,2026-12-22
+wood-sign,"Birch wood sign, 10x10 in",UV,europe,Gelato,Gelato Local,DE,23.02,4.97,27.99,13,,2026-12-22
+samsung-case,Clear Samsung Galaxy case,sublimation,uk,Printify,WOYC,United Kingdom,10.59,3.29,13.88,1.6,9.1,2026-12-22
+samsung-case,Clear Samsung Galaxy case,sublimation,uk,Printify,Printify Choice,,10.56,17.59,28.15,1.9,8.9,2026-12-22
+samsung-case,Clear Samsung Galaxy case,sublimation,uk,Gelato,Gelato Local,GB,10.40,3.97,14.37,6,,2026-12-22
+samsung-case,Clear Samsung Galaxy case,sublimation,canada,Printify,Printify Choice,,10.56,18.79,29.35,1.9,8.9,2026-12-22
+samsung-case,Clear Samsung Galaxy case,sublimation,canada,Printify,WOYC,,10.59,18.79,29.38,1.6,9.1,2026-12-22
+samsung-case,Clear Samsung Galaxy case,sublimation,canada,Gelato,Gelato Local,US,8.69,10.13,18.82,11,,2026-12-22
+samsung-case,Clear Samsung Galaxy case,sublimation,australia,Printify,WOYC,Australia,10.59,9.69,20.28,1.6,9.1,2026-12-22
+samsung-case,Clear Samsung Galaxy case,sublimation,australia,Printify,Printify Choice,,10.56,17.59,28.15,1.9,8.9,2026-12-22
+samsung-case,Clear Samsung Galaxy case,sublimation,europe,Printify,WOYC,Italy,10.59,5.69,16.28,1.6,9.1,2026-12-22
+samsung-case,Clear Samsung Galaxy case,sublimation,europe,Printify,Printify Choice,,10.56,17.59,28.15,1.9,8.9,2026-12-22
+sticker-sheet,"Vinyl sticker sheet, 4x6 in",print-cut,uk,Printify,Printify Choice,,6.21,10.99,17.20,1,8.9,2026-12-22
+sticker-sheet,"Vinyl sticker sheet, 4x6 in",print-cut,uk,Printify,Printed Simply,,6.24,10.99,17.23,0.8,9.6,2026-12-22
+sticker-sheet,"Vinyl sticker sheet, 4x6 in",print-cut,canada,Printify,Printify Choice,,6.21,9.69,15.90,1,8.9,2026-12-22
+sticker-sheet,"Vinyl sticker sheet, 4x6 in",print-cut,canada,Printify,Printed Simply,,6.24,9.69,15.93,0.8,9.6,2026-12-22
+sticker-sheet,"Vinyl sticker sheet, 4x6 in",print-cut,australia,Printify,Printify Choice,,6.21,10.99,17.20,1,8.9,2026-12-22
+sticker-sheet,"Vinyl sticker sheet, 4x6 in",print-cut,australia,Printify,Printed Simply,,6.24,10.99,17.23,0.8,9.6,2026-12-22
+sticker-sheet,"Vinyl sticker sheet, 4x6 in",print-cut,europe,Printify,Printify Choice,,6.21,13.99,20.20,1,8.9,2026-12-22
+sticker-sheet,"Vinyl sticker sheet, 4x6 in",print-cut,europe,Printify,Printed Simply,,6.24,13.99,20.23,0.8,9.6,2026-12-22
+hardcover-notebook,"Hardcover lined journal, matte",print,uk,Printify,District Photo,,10.59,14.59,25.18,2,8.9,2026-12-22
+hardcover-notebook,"Hardcover lined journal, matte",print,canada,Printify,District Photo,,10.59,14.59,25.18,2,8.9,2026-12-22
+hardcover-notebook,"Hardcover lined journal, matte",print,australia,Printify,District Photo,,10.59,14.59,25.18,2,8.9,2026-12-22
+hardcover-notebook,"Hardcover lined journal, matte",print,europe,Printify,District Photo,,10.59,17.49,28.08,2,8.9,2026-12-22
+luster-poster,"Satin paper poster, 210gsm, 11x14 in",giclee,uk,Printify,Printify Choice,,5.31,12.19,17.50,1.5,8.9,2026-12-22
+luster-poster,"Satin paper poster, 210gsm, 11x14 in",giclee,uk,Printify,Sensaria,,5.91,13.39,19.30,3.3,8.4,2026-12-22
+luster-poster,"Satin paper poster, 210gsm, 11x14 in",giclee,canada,Printify,Printify Choice,,5.31,12.09,17.40,1.5,8.9,2026-12-22
+luster-poster,"Satin paper poster, 210gsm, 11x14 in",giclee,canada,Printify,Sensaria,,5.91,13.09,19.00,3.3,8.4,2026-12-22
+luster-poster,"Satin paper poster, 210gsm, 11x14 in",giclee,australia,Printify,Printify Choice,,5.31,12.19,17.50,1.5,8.9,2026-12-22
+luster-poster,"Satin paper poster, 210gsm, 11x14 in",giclee,australia,Printify,Sensaria,,5.91,13.39,19.30,3.3,8.4,2026-12-22
+luster-poster,"Satin paper poster, 210gsm, 11x14 in",giclee,europe,Printify,Printify Choice,,5.31,12.19,17.50,1.5,8.9,2026-12-22
+luster-poster,"Satin paper poster, 210gsm, 11x14 in",giclee,europe,Printify,Sensaria,,5.91,16.89,22.80,3.3,8.4,2026-12-22
+metal-sign,"Metal art sign, 8x10 in",print,canada,Printify,Printify Choice,,17.34,28.09,45.43,2,8.9,2026-12-22
+metal-sign,"Metal art sign, 8x10 in",print,canada,Printify,Taylor,,17.37,28.09,45.46,1.9,7.3,2026-12-22
+wall-decal,"Removable wall decal, 12x18 in",print,uk,Printify,Printify Choice,,18.77,10.39,29.16,0.9,8.9,2026-12-22
+wall-decal,"Removable wall decal, 12x18 in",print,uk,Printify,Printed Simply,,18.80,10.39,29.19,1.3,9.6,2026-12-22
+wall-decal,"Removable wall decal, 12x18 in",print,canada,Printify,Printify Choice,,18.77,11.49,30.26,0.9,8.9,2026-12-22
+wall-decal,"Removable wall decal, 12x18 in",print,canada,Printify,Printed Simply,,18.80,11.49,30.29,1.3,9.6,2026-12-22
+wall-decal,"Removable wall decal, 12x18 in",print,australia,Printify,Printify Choice,,18.77,10.39,29.16,0.9,8.9,2026-12-22
+wall-decal,"Removable wall decal, 12x18 in",print,australia,Printify,Printed Simply,,18.80,10.39,29.19,1.3,9.6,2026-12-22
+wall-decal,"Removable wall decal, 12x18 in",print,europe,Printify,Printify Choice,,18.77,13.49,32.26,0.9,8.9,2026-12-22
+wall-decal,"Removable wall decal, 12x18 in",print,europe,Printify,Printed Simply,,18.80,13.49,32.29,1.3,9.6,2026-12-22
+latte-mug-12oz,"Latte mug, 12oz",sublimation,uk,Printify,SPOKE Custom Products,,8.83,19.59,28.42,1.5,7.8,2026-12-22
+latte-mug-12oz,"Latte mug, 12oz",sublimation,canada,Printify,SPOKE Custom Products,,8.83,13.79,22.62,1.5,7.8,2026-12-22
+latte-mug-12oz,"Latte mug, 12oz",sublimation,australia,Printify,SPOKE Custom Products,,8.83,19.59,28.42,1.5,7.8,2026-12-22
+latte-mug-12oz,"Latte mug, 12oz",sublimation,europe,Printify,SPOKE Custom Products,,8.83,22.29,31.12,1.5,7.8,2026-12-22
+travel-mug,"Stainless steel travel mug with handle, 14oz",sublimation,uk,Printify,Printify Choice,,18.85,16.69,35.54,1.9,8.9,2026-12-22
+travel-mug,"Stainless steel travel mug with handle, 14oz",sublimation,uk,Printify,District Photo,,18.88,16.69,35.57,1.7,8.9,2026-12-22
+travel-mug,"Stainless steel travel mug with handle, 14oz",sublimation,canada,Printify,Printify Choice,,18.85,15.29,34.14,1.9,8.9,2026-12-22
+travel-mug,"Stainless steel travel mug with handle, 14oz",sublimation,canada,Printify,District Photo,,18.88,15.29,34.17,1.7,8.9,2026-12-22
+travel-mug,"Stainless steel travel mug with handle, 14oz",sublimation,australia,Printify,Printify Choice,,18.85,16.69,35.54,1.9,8.9,2026-12-22
+travel-mug,"Stainless steel travel mug with handle, 14oz",sublimation,australia,Printify,District Photo,,18.88,16.69,35.57,1.7,8.9,2026-12-22
+travel-mug,"Stainless steel travel mug with handle, 14oz",sublimation,europe,Printify,Printify Choice,,18.85,19.49,38.34,1.9,8.9,2026-12-22
+travel-mug,"Stainless steel travel mug with handle, 14oz",sublimation,europe,Printify,District Photo,,18.88,19.49,38.37,1.7,8.9,2026-12-22
+tumbler-40oz,"Koozie 40 oz insulated tumbler with lid, engraved",engraving,uk,Printify,Fulfill Engine,,29.77,20.79,50.56,3.5,8.2,2026-12-22
+tumbler-40oz,"Koozie 40 oz insulated tumbler with lid, engraved",engraving,canada,Printify,Fulfill Engine,,29.77,15.19,44.96,3.5,8.2,2026-12-22
+tumbler-40oz,"Koozie 40 oz insulated tumbler with lid, engraved",engraving,australia,Printify,Fulfill Engine,,29.77,22.79,52.56,3.5,8.2,2026-12-22
+tumbler-40oz,"Koozie 40 oz insulated tumbler with lid, engraved",engraving,europe,Printify,Fulfill Engine,,29.77,23.49,53.26,3.5,8.2,2026-12-22
+magsafe-phone-case,Clear MagSafe-compatible iPhone case,UV,uk,Printify,Printify Choice,,12.72,8.39,21.11,0.6,8.9,2026-12-22
+magsafe-phone-case,Clear MagSafe-compatible iPhone case,UV,uk,Printify,Casestry,,12.75,8.39,21.14,0.7,9.4,2026-12-22
+magsafe-phone-case,Clear MagSafe-compatible iPhone case,UV,canada,Printify,Printify Choice,,12.72,8.59,21.31,0.6,8.9,2026-12-22
+magsafe-phone-case,Clear MagSafe-compatible iPhone case,UV,canada,Printify,Casestry,,12.75,8.59,21.34,0.7,9.4,2026-12-22
+magsafe-phone-case,Clear MagSafe-compatible iPhone case,UV,australia,Printify,Printify Choice,,12.72,8.39,21.11,0.6,8.9,2026-12-22
+magsafe-phone-case,Clear MagSafe-compatible iPhone case,UV,australia,Printify,Casestry,,12.75,8.39,21.14,0.7,9.4,2026-12-22
+magsafe-phone-case,Clear MagSafe-compatible iPhone case,UV,europe,Printify,Printify Choice,,12.72,11.49,24.21,0.6,8.9,2026-12-22
+magsafe-phone-case,Clear MagSafe-compatible iPhone case,UV,europe,Printify,Casestry,,12.75,11.49,24.24,0.7,9.4,2026-12-22
+airpod-case,AirPods and AirPods Pro case cover,sublimation,uk,Printify,WOYC,United Kingdom,9.85,3.29,13.14,1.8,9.1,2026-12-22
+airpod-case,AirPods and AirPods Pro case cover,sublimation,uk,Printify,Printify Choice,,9.82,17.59,27.41,1.2,8.9,2026-12-22
+airpod-case,AirPods and AirPods Pro case cover,sublimation,canada,Printify,Printify Choice,,9.82,18.79,28.61,1.2,8.9,2026-12-22
+airpod-case,AirPods and AirPods Pro case cover,sublimation,canada,Printify,WOYC,,9.85,18.79,28.64,1.8,9.1,2026-12-22
+airpod-case,AirPods and AirPods Pro case cover,sublimation,australia,Printify,WOYC,Australia,9.85,9.69,19.54,1.8,9.1,2026-12-22
+airpod-case,AirPods and AirPods Pro case cover,sublimation,australia,Printify,Printify Choice,,9.82,17.59,27.41,1.2,8.9,2026-12-22
+airpod-case,AirPods and AirPods Pro case cover,sublimation,europe,Printify,WOYC,Italy,9.85,5.69,15.54,1.8,9.1,2026-12-22
+airpod-case,AirPods and AirPods Pro case cover,sublimation,europe,Printify,Printify Choice,,9.82,17.59,27.41,1.2,8.9,2026-12-22
+laptop-sleeve,"Laptop sleeve, 13 in",sublimation,uk,Printify,Printify Choice,,18.44,11.79,30.23,1.2,8.9,2026-12-22
+laptop-sleeve,"Laptop sleeve, 13 in",sublimation,uk,Printify,SPOKE Custom Products,,18.47,11.79,30.26,1.2,7.8,2026-12-22
+laptop-sleeve,"Laptop sleeve, 13 in",sublimation,canada,Printify,Printify Choice,,18.44,10.29,28.73,1.2,8.9,2026-12-22
+laptop-sleeve,"Laptop sleeve, 13 in",sublimation,canada,Printify,SPOKE Custom Products,,18.47,10.29,28.76,1.2,7.8,2026-12-22
+laptop-sleeve,"Laptop sleeve, 13 in",sublimation,australia,Printify,Printify Choice,,18.44,11.79,30.23,1.2,8.9,2026-12-22
+laptop-sleeve,"Laptop sleeve, 13 in",sublimation,australia,Printify,SPOKE Custom Products,,18.47,11.79,30.26,1.2,7.8,2026-12-22
+laptop-sleeve,"Laptop sleeve, 13 in",sublimation,europe,Printify,Printify Choice,,18.44,14.79,33.23,1.2,8.9,2026-12-22
+laptop-sleeve,"Laptop sleeve, 13 in",sublimation,europe,Printify,SPOKE Custom Products,,18.47,14.79,33.26,1.2,7.8,2026-12-22
+spiral-notebook,"Spiral notebook, 5.5x8.5 in, 140 dotted pages",print,uk,Printify,Printify Choice,,14.65,4.79,19.44,1.3,8.9,2026-12-22
+spiral-notebook,"Spiral notebook, 5.5x8.5 in, 140 dotted pages",print,canada,Printify,Printify Choice,,14.65,12.59,27.24,1.3,8.9,2026-12-22
+spiral-notebook,"Spiral notebook, 5.5x8.5 in, 140 dotted pages",print,australia,Printify,Printify Choice,,14.65,16.99,31.64,1.3,8.9,2026-12-22
+spiral-notebook,"Spiral notebook, 5.5x8.5 in, 140 dotted pages",print,europe,Printify,Printify Choice,,14.65,4.79,19.44,1.3,8.9,2026-12-22
+hardcover-photo-book,"Hardcover photo book, 8x8 in",print,uk,Printify,Harrier,United Kingdom,12.32,3.89,16.21,1.9,8.4,2026-12-22
+hardcover-photo-book,"Hardcover photo book, 8x8 in",print,uk,Printify,Printify Choice,,11.42,14.59,26.01,2.9,8.9,2026-12-22
+hardcover-photo-book,"Hardcover photo book, 8x8 in",print,uk,Printify,District Photo,,11.45,14.59,26.04,3,8.9,2026-12-22
+hardcover-photo-book,"Hardcover photo book, 8x8 in",print,uk,Gelato,Gelato Local,GB,13.72,5.84,19.56,7,,2026-12-22
+hardcover-photo-book,"Hardcover photo book, 8x8 in",print,canada,Printify,Printify Choice,,11.42,14.59,26.01,2.9,8.9,2026-12-22
+hardcover-photo-book,"Hardcover photo book, 8x8 in",print,canada,Printify,District Photo,,11.45,14.59,26.04,3,8.9,2026-12-22
+hardcover-photo-book,"Hardcover photo book, 8x8 in",print,canada,Printify,Harrier,,12.32,31.19,43.51,1.9,8.4,2026-12-22
+hardcover-photo-book,"Hardcover photo book, 8x8 in",print,canada,Gelato,Gelato Local,CA,13.10,7.57,20.67,6,,2026-12-22
+hardcover-photo-book,"Hardcover photo book, 8x8 in",print,australia,Printify,Printify Choice,,11.42,14.59,26.01,2.9,8.9,2026-12-22
+hardcover-photo-book,"Hardcover photo book, 8x8 in",print,australia,Printify,District Photo,,11.45,14.59,26.04,3,8.9,2026-12-22
+hardcover-photo-book,"Hardcover photo book, 8x8 in",print,australia,Printify,Harrier,,12.32,31.19,43.51,1.9,8.4,2026-12-22
+hardcover-photo-book,"Hardcover photo book, 8x8 in",print,australia,Gelato,Gelato Local,NZ,13.94,9.53,23.47,11,,2026-12-22
+hardcover-photo-book,"Hardcover photo book, 8x8 in",print,europe,Printify,Harrier,,12.32,12.69,25.01,1.9,8.4,2026-12-22
+hardcover-photo-book,"Hardcover photo book, 8x8 in",print,europe,Printify,Printify Choice,,11.42,17.49,28.91,2.9,8.9,2026-12-22
+hardcover-photo-book,"Hardcover photo book, 8x8 in",print,europe,Printify,District Photo,,11.45,17.49,28.94,3,8.9,2026-12-22
+hardcover-photo-book,"Hardcover photo book, 8x8 in",print,europe,Gelato,Gelato Local,DE,16.18,5.14,21.32,6,,2026-12-22
+softcover-photo-book,"Softcover photo book, 8x8 in",print,uk,Printify,Harrier,United Kingdom,9.01,4.39,13.40,2.2,8.4,2026-12-22
+softcover-photo-book,"Softcover photo book, 8x8 in",print,uk,Printify,Printify Choice,,8.08,14.59,22.67,3,8.9,2026-12-22
+softcover-photo-book,"Softcover photo book, 8x8 in",print,uk,Printify,District Photo,,8.11,14.59,22.70,3.1,8.9,2026-12-22
+softcover-photo-book,"Softcover photo book, 8x8 in",print,uk,Gelato,Gelato Local,GB,10.40,5.54,15.94,6,,2026-12-22
+softcover-photo-book,"Softcover photo book, 8x8 in",print,canada,Printify,Printify Choice,,8.08,14.59,22.67,3,8.9,2026-12-22
+softcover-photo-book,"Softcover photo book, 8x8 in",print,canada,Printify,District Photo,,8.11,14.59,22.70,3.1,8.9,2026-12-22
+softcover-photo-book,"Softcover photo book, 8x8 in",print,canada,Printify,Harrier,,9.01,17.19,26.20,2.2,8.4,2026-12-22
+softcover-photo-book,"Softcover photo book, 8x8 in",print,canada,Gelato,Gelato Local,CA,9.93,7.57,17.50,5,,2026-12-22
+softcover-photo-book,"Softcover photo book, 8x8 in",print,australia,Printify,Printify Choice,,8.08,14.59,22.67,3,8.9,2026-12-22
+softcover-photo-book,"Softcover photo book, 8x8 in",print,australia,Printify,District Photo,,8.11,14.59,22.70,3.1,8.9,2026-12-22
+softcover-photo-book,"Softcover photo book, 8x8 in",print,australia,Printify,Harrier,,9.01,17.19,26.20,2.2,8.4,2026-12-22
+softcover-photo-book,"Softcover photo book, 8x8 in",print,australia,Gelato,Gelato Local,AU,10.57,9.03,19.60,6,,2026-12-22
+softcover-photo-book,"Softcover photo book, 8x8 in",print,europe,Printify,Harrier,,9.01,8.99,18.00,2.2,8.4,2026-12-22
+softcover-photo-book,"Softcover photo book, 8x8 in",print,europe,Printify,Printify Choice,,8.08,17.49,25.57,3,8.9,2026-12-22
+softcover-photo-book,"Softcover photo book, 8x8 in",print,europe,Printify,District Photo,,8.11,17.49,25.60,3.1,8.9,2026-12-22
+softcover-photo-book,"Softcover photo book, 8x8 in",print,europe,Gelato,Gelato Local,PL,12.27,4.84,17.11,5,,2026-12-22
+coloring-book,"Softcover coloring book, 8.5x11 in",print,uk,Printify,Printify Choice,,8.13,14.59,22.72,2.6,8.9,2026-12-22
+coloring-book,"Softcover coloring book, 8.5x11 in",print,uk,Printify,District Photo,,8.16,14.59,22.75,2.7,8.9,2026-12-22
+coloring-book,"Softcover coloring book, 8.5x11 in",print,canada,Printify,Printify Choice,,8.13,14.59,22.72,2.6,8.9,2026-12-22
+coloring-book,"Softcover coloring book, 8.5x11 in",print,canada,Printify,District Photo,,8.16,14.59,22.75,2.7,8.9,2026-12-22
+coloring-book,"Softcover coloring book, 8.5x11 in",print,australia,Printify,Printify Choice,,8.13,14.59,22.72,2.6,8.9,2026-12-22
+coloring-book,"Softcover coloring book, 8.5x11 in",print,australia,Printify,District Photo,,8.16,14.59,22.75,2.7,8.9,2026-12-22
+coloring-book,"Softcover coloring book, 8.5x11 in",print,europe,Printify,Printify Choice,,8.13,17.49,25.62,2.6,8.9,2026-12-22
+coloring-book,"Softcover coloring book, 8.5x11 in",print,europe,Printify,District Photo,,8.16,17.49,25.65,2.7,8.9,2026-12-22
+board-book,"Children's board book, 6x6 in, 20 pages",print,uk,Printify,Printify Choice,,21.38,14.59,35.97,3.1,8.9,2026-12-22
+board-book,"Children's board book, 6x6 in, 20 pages",print,uk,Printify,District Photo,,21.41,14.59,36.00,3,8.9,2026-12-22
+board-book,"Children's board book, 6x6 in, 20 pages",print,canada,Printify,Printify Choice,,21.38,14.59,35.97,3.1,8.9,2026-12-22
+board-book,"Children's board book, 6x6 in, 20 pages",print,canada,Printify,District Photo,,21.41,14.59,36.00,3,8.9,2026-12-22
+board-book,"Children's board book, 6x6 in, 20 pages",print,australia,Printify,Printify Choice,,21.38,14.59,35.97,3.1,8.9,2026-12-22
+board-book,"Children's board book, 6x6 in, 20 pages",print,australia,Printify,District Photo,,21.41,14.59,36.00,3,8.9,2026-12-22
+board-book,"Children's board book, 6x6 in, 20 pages",print,europe,Printify,Printify Choice,,21.38,17.49,38.87,3.1,8.9,2026-12-22
+board-book,"Children's board book, 6x6 in, 20 pages",print,europe,Printify,District Photo,,21.41,17.49,38.90,3,8.9,2026-12-22
+desk-calendar,"Desk calendar, 10x5 in, 270 gsm, spiral-bound",print,uk,Printify,District Photo,,6.88,13.09,19.97,1.9,8.9,2026-12-22
+desk-calendar,"Desk calendar, 10x5 in, 270 gsm, spiral-bound",print,canada,Printify,District Photo,,6.88,13.09,19.97,1.9,8.9,2026-12-22
+desk-calendar,"Desk calendar, 10x5 in, 270 gsm, spiral-bound",print,australia,Printify,District Photo,,6.88,13.09,19.97,1.9,8.9,2026-12-22
+desk-calendar,"Desk calendar, 10x5 in, 270 gsm, spiral-bound",print,europe,Printify,District Photo,,6.88,16.09,22.97,1.9,8.9,2026-12-22
+playing-cards,"Poker playing cards, 54-card deck",print,uk,Printify,Printify Choice,,13.93,12.49,26.42,2.8,8.9,2026-12-22
+playing-cards,"Poker playing cards, 54-card deck",print,uk,Printify,Imagine Your Photos,,13.96,12.49,26.45,2.8,9.3,2026-12-22
+playing-cards,"Poker playing cards, 54-card deck",print,canada,Printify,Printify Choice,,13.93,11.39,25.32,2.8,8.9,2026-12-22
+playing-cards,"Poker playing cards, 54-card deck",print,canada,Printify,Imagine Your Photos,,13.96,11.39,25.35,2.8,9.3,2026-12-22
+playing-cards,"Poker playing cards, 54-card deck",print,australia,Printify,Printify Choice,,13.93,12.49,26.42,2.8,8.9,2026-12-22
+playing-cards,"Poker playing cards, 54-card deck",print,australia,Printify,Imagine Your Photos,,13.96,12.49,26.45,2.8,9.3,2026-12-22
+playing-cards,"Poker playing cards, 54-card deck",print,europe,Printify,Printify Choice,,13.93,11.99,25.92,2.8,8.9,2026-12-22
+playing-cards,"Poker playing cards, 54-card deck",print,europe,Printify,Imagine Your Photos,,13.96,11.99,25.95,2.8,9.3,2026-12-22
+sticky-notes,"Post-it note pad, 50 sheets, 3x3 in",print,canada,Printify,Printify Choice,,6.19,11.09,17.28,3.4,8.9,2026-12-22
+sticky-notes,"Post-it note pad, 50 sheets, 3x3 in",print,canada,Printify,Taylor,,6.22,11.09,17.31,3.5,7.3,2026-12-22
+bookmark,Aluminum bookmark,sublimation,uk,Printify,Printify Choice,,6.08,9.89,15.97,1.4,8.9,2026-12-22
+bookmark,Aluminum bookmark,sublimation,uk,Printify,Imagine Your Photos,,6.11,9.89,16.00,1.4,9.3,2026-12-22
+bookmark,Aluminum bookmark,sublimation,canada,Printify,Printify Choice,,6.08,9.99,16.07,1.4,8.9,2026-12-22
+bookmark,Aluminum bookmark,sublimation,canada,Printify,Imagine Your Photos,,6.11,9.99,16.10,1.4,9.3,2026-12-22
+bookmark,Aluminum bookmark,sublimation,australia,Printify,Printify Choice,,6.08,9.89,15.97,1.4,8.9,2026-12-22
+bookmark,Aluminum bookmark,sublimation,australia,Printify,Imagine Your Photos,,6.11,9.89,16.00,1.4,9.3,2026-12-22
+bookmark,Aluminum bookmark,sublimation,europe,Printify,Printify Choice,,6.08,9.49,15.57,1.4,8.9,2026-12-22
+bookmark,Aluminum bookmark,sublimation,europe,Printify,Imagine Your Photos,,6.11,9.49,15.60,1.4,9.3,2026-12-22
+wrapping-paper,"90 gsm fine art wrapping paper, 30x36 in",print,uk,Printify,Printify Choice,,8.06,16.29,24.35,2.4,8.9,2026-12-22
+wrapping-paper,"90 gsm fine art wrapping paper, 30x36 in",print,uk,Printify,SPOKE Custom Products,,8.21,16.29,24.50,1,7.8,2026-12-22
+wrapping-paper,"90 gsm fine art wrapping paper, 30x36 in",print,uk,Printify,SwiftPOD,,8.21,16.29,24.50,2.2,7.3,2026-12-22
+wrapping-paper,"90 gsm fine art wrapping paper, 30x36 in",print,uk,Printify,Print Clever,United Kingdom,20.31,5.99,26.30,2.6,8.7,2026-12-22
+wrapping-paper,"90 gsm fine art wrapping paper, 30x36 in",print,uk,Printify,Fulfill Engine,,11.67,16.29,27.96,3.6,8.2,2026-12-22
+wrapping-paper,"90 gsm fine art wrapping paper, 30x36 in",print,canada,Printify,Printify Choice,,8.06,14.99,23.05,2.4,8.9,2026-12-22
+wrapping-paper,"90 gsm fine art wrapping paper, 30x36 in",print,canada,Printify,SPOKE Custom Products,,8.21,14.99,23.20,1,7.8,2026-12-22
+wrapping-paper,"90 gsm fine art wrapping paper, 30x36 in",print,canada,Printify,SwiftPOD,,8.21,14.99,23.20,2.2,7.3,2026-12-22
+wrapping-paper,"90 gsm fine art wrapping paper, 30x36 in",print,canada,Printify,Fulfill Engine,,11.67,14.99,26.66,3.6,8.2,2026-12-22
+wrapping-paper,"90 gsm fine art wrapping paper, 30x36 in",print,canada,Printify,Print Clever,,20.31,26.99,47.30,2.6,8.7,2026-12-22
+wrapping-paper,"90 gsm fine art wrapping paper, 30x36 in",print,australia,Printify,Printify Choice,,8.06,16.29,24.35,2.4,8.9,2026-12-22
+wrapping-paper,"90 gsm fine art wrapping paper, 30x36 in",print,australia,Printify,SPOKE Custom Products,,8.21,16.29,24.50,1,7.8,2026-12-22
+wrapping-paper,"90 gsm fine art wrapping paper, 30x36 in",print,australia,Printify,SwiftPOD,,8.21,16.29,24.50,2.2,7.3,2026-12-22
+wrapping-paper,"90 gsm fine art wrapping paper, 30x36 in",print,australia,Printify,Fulfill Engine,,11.67,16.29,27.96,3.6,8.2,2026-12-22
+wrapping-paper,"90 gsm fine art wrapping paper, 30x36 in",print,australia,Printify,Print Clever,,20.31,26.99,47.30,2.6,8.7,2026-12-22
+wrapping-paper,"90 gsm fine art wrapping paper, 30x36 in",print,europe,Printify,Printify Choice,,8.06,19.79,27.85,2.4,8.9,2026-12-22
+wrapping-paper,"90 gsm fine art wrapping paper, 30x36 in",print,europe,Printify,SPOKE Custom Products,,8.21,19.79,28.00,1,7.8,2026-12-22
+wrapping-paper,"90 gsm fine art wrapping paper, 30x36 in",print,europe,Printify,SwiftPOD,,8.21,19.79,28.00,2.2,7.3,2026-12-22
+wrapping-paper,"90 gsm fine art wrapping paper, 30x36 in",print,europe,Printify,Fulfill Engine,,11.67,19.79,31.46,3.6,8.2,2026-12-22
+wrapping-paper,"90 gsm fine art wrapping paper, 30x36 in",print,europe,Printify,Print Clever,,20.31,15.49,35.80,2.6,8.7,2026-12-22
+magnet,"Die-cut magnet, 3x3 in",print,uk,Printify,Printify Choice,,5.52,10.39,15.91,0.8,8.9,2026-12-22
+magnet,"Die-cut magnet, 3x3 in",print,uk,Printify,Printed Simply,,5.56,10.39,15.95,0.8,9.6,2026-12-22
+magnet,"Die-cut magnet, 3x3 in",print,canada,Printify,Printify Choice,,5.52,11.49,17.01,0.8,8.9,2026-12-22
+magnet,"Die-cut magnet, 3x3 in",print,canada,Printify,Printed Simply,,5.56,11.49,17.05,0.8,9.6,2026-12-22
+magnet,"Die-cut magnet, 3x3 in",print,australia,Printify,Printify Choice,,5.52,10.39,15.91,0.8,8.9,2026-12-22
+magnet,"Die-cut magnet, 3x3 in",print,australia,Printify,Printed Simply,,5.56,10.39,15.95,0.8,9.6,2026-12-22
+magnet,"Die-cut magnet, 3x3 in",print,europe,Printify,Printify Choice,,5.52,13.49,19.01,0.8,8.9,2026-12-22
+magnet,"Die-cut magnet, 3x3 in",print,europe,Printify,Printed Simply,,5.56,13.49,19.05,0.8,9.6,2026-12-22
+embroidered-patch,"Embroidered patch, 2x3 in",embroidery,uk,Printify,Printful,,14.46,4.49,18.95,1.9,8.5,2026-12-22
+embroidered-patch,"Embroidered patch, 2x3 in",embroidery,canada,Printify,Printful,,14.46,9.59,24.05,1.9,8.5,2026-12-22
+embroidered-patch,"Embroidered patch, 2x3 in",embroidery,australia,Printify,Printful,,14.46,11.89,26.35,1.9,8.5,2026-12-22
+embroidered-patch,"Embroidered patch, 2x3 in",embroidery,europe,Printify,Printful,Latvia,14.46,4.49,18.95,1.9,8.5,2026-12-22
+sherpa-blanket,"Sherpa blanket with a polyester face, 50x60 in",sublimation,uk,Printify,Printify Choice,,30.89,31.19,62.08,1.3,8.9,2026-12-22
+sherpa-blanket,"Sherpa blanket with a polyester face, 50x60 in",sublimation,uk,Printify,Pic The Gift,,30.94,31.19,62.13,1.2,9.5,2026-12-22
+sherpa-blanket,"Sherpa blanket with a polyester face, 50x60 in",sublimation,canada,Printify,Printify Choice,,30.89,28.99,59.88,1.3,8.9,2026-12-22
+sherpa-blanket,"Sherpa blanket with a polyester face, 50x60 in",sublimation,canada,Printify,Pic The Gift,,30.94,28.99,59.93,1.2,9.5,2026-12-22
+sherpa-blanket,"Sherpa blanket with a polyester face, 50x60 in",sublimation,australia,Printify,Printify Choice,,30.89,31.19,62.08,1.3,8.9,2026-12-22
+sherpa-blanket,"Sherpa blanket with a polyester face, 50x60 in",sublimation,australia,Printify,Pic The Gift,,30.94,31.19,62.13,1.2,9.5,2026-12-22
+sherpa-blanket,"Sherpa blanket with a polyester face, 50x60 in",sublimation,europe,Printify,Printify Choice,,30.89,33.49,64.38,1.3,8.9,2026-12-22
+sherpa-blanket,"Sherpa blanket with a polyester face, 50x60 in",sublimation,europe,Printify,Pic The Gift,,30.94,33.49,64.43,1.2,9.5,2026-12-22
+fleece-blanket,"Arctic fleece blanket, 50x60 in",sublimation,uk,Printify,Harrier,United Kingdom,29.97,5.19,35.16,1.2,8.4,2026-12-22
+fleece-blanket,"Arctic fleece blanket, 50x60 in",sublimation,uk,Printify,Printify Choice,,24.58,17.39,41.97,1.2,8.9,2026-12-22
+fleece-blanket,"Arctic fleece blanket, 50x60 in",sublimation,uk,Printify,District Photo,,24.63,17.39,42.02,1.2,8.9,2026-12-22
+fleece-blanket,"Arctic fleece blanket, 50x60 in",sublimation,canada,Printify,Printify Choice,,24.58,15.59,40.17,1.2,8.9,2026-12-22
+fleece-blanket,"Arctic fleece blanket, 50x60 in",sublimation,canada,Printify,District Photo,,24.63,15.59,40.22,1.2,8.9,2026-12-22
+fleece-blanket,"Arctic fleece blanket, 50x60 in",sublimation,canada,Printify,Harrier,,29.97,31.19,61.16,1.2,8.4,2026-12-22
+fleece-blanket,"Arctic fleece blanket, 50x60 in",sublimation,australia,Printify,Printify Choice,,24.58,17.39,41.97,1.2,8.9,2026-12-22
+fleece-blanket,"Arctic fleece blanket, 50x60 in",sublimation,australia,Printify,District Photo,,24.63,17.39,42.02,1.2,8.9,2026-12-22
+fleece-blanket,"Arctic fleece blanket, 50x60 in",sublimation,australia,Printify,Harrier,,29.97,31.19,61.16,1.2,8.4,2026-12-22
+fleece-blanket,"Arctic fleece blanket, 50x60 in",sublimation,europe,Printify,Harrier,,29.97,12.69,42.66,1.2,8.4,2026-12-22
+fleece-blanket,"Arctic fleece blanket, 50x60 in",sublimation,europe,Printify,District Photo,,24.63,20.19,44.82,1.2,8.9,2026-12-22
+fleece-blanket,"Arctic fleece blanket, 50x60 in",sublimation,europe,Printify,Printify Choice,,24.58,20.99,45.57,1.2,8.9,2026-12-22
+beach-towel,"Beach towel, 30x60 in",sublimation,uk,Printify,Printify Choice,,23.70,20.79,44.49,1.6,8.9,2026-12-22
+beach-towel,"Beach towel, 30x60 in",sublimation,uk,Printify,SPOKE Custom Products,,23.81,20.79,44.60,1.6,7.8,2026-12-22
+beach-towel,"Beach towel, 30x60 in",sublimation,canada,Printify,Printify Choice,,23.70,18.29,41.99,1.6,8.9,2026-12-22
+beach-towel,"Beach towel, 30x60 in",sublimation,canada,Printify,SPOKE Custom Products,,23.81,18.29,42.10,1.6,7.8,2026-12-22
+beach-towel,"Beach towel, 30x60 in",sublimation,australia,Printify,Printify Choice,,23.70,20.79,44.49,1.6,8.9,2026-12-22
+beach-towel,"Beach towel, 30x60 in",sublimation,australia,Printify,SPOKE Custom Products,,23.81,20.79,44.60,1.6,7.8,2026-12-22
+beach-towel,"Beach towel, 30x60 in",sublimation,europe,Printify,Printify Choice,,23.70,23.49,47.19,1.6,8.9,2026-12-22
+beach-towel,"Beach towel, 30x60 in",sublimation,europe,Printify,SPOKE Custom Products,,23.81,23.49,47.30,1.6,7.8,2026-12-22
+tea-towel,"Microfiber tea towel, 16x25 in",sublimation,uk,Printify,Printify Choice,,10.07,14.59,24.66,1.5,8.9,2026-12-22
+tea-towel,"Microfiber tea towel, 16x25 in",sublimation,uk,Printify,District Photo,,10.10,14.59,24.69,1.4,8.9,2026-12-22
+tea-towel,"Microfiber tea towel, 16x25 in",sublimation,canada,Printify,Printify Choice,,10.07,14.59,24.66,1.5,8.9,2026-12-22
+tea-towel,"Microfiber tea towel, 16x25 in",sublimation,canada,Printify,District Photo,,10.10,14.59,24.69,1.4,8.9,2026-12-22
+tea-towel,"Microfiber tea towel, 16x25 in",sublimation,australia,Printify,Printify Choice,,10.07,14.59,24.66,1.5,8.9,2026-12-22
+tea-towel,"Microfiber tea towel, 16x25 in",sublimation,australia,Printify,District Photo,,10.10,14.59,24.69,1.4,8.9,2026-12-22
+tea-towel,"Microfiber tea towel, 16x25 in",sublimation,europe,Printify,Printify Choice,,10.07,14.59,24.66,1.5,8.9,2026-12-22
+tea-towel,"Microfiber tea towel, 16x25 in",sublimation,europe,Printify,District Photo,,10.10,17.49,27.59,1.4,8.9,2026-12-22
+metal-print,"Aluminum print, 3 mm, 8x12 in",print,uk,Gelato,Gelato Local,GB,19.69,11.25,30.94,7,,2026-12-22
+metal-print,"Aluminum print, 3 mm, 8x12 in",print,canada,Gelato,Gelato Local,CA,16.45,11.81,28.26,12,,2026-12-22
+metal-print,"Aluminum print, 3 mm, 8x12 in",print,australia,Gelato,Gelato Local,AU,17.49,11.54,29.03,4,,2026-12-22
+metal-print,"Aluminum print, 3 mm, 8x12 in",print,europe,Gelato,Gelato Local,DE,20.31,11.40,31.71,12,,2026-12-22
+poster-with-hanger,"Premium matte paper poster with natural wood magnetic hangers, 200 gsm, 10x10 in",giclee,uk,Gelato,Gelato Local,GB,15.66,6.31,21.97,6,,2026-12-22
+poster-with-hanger,"Premium matte paper poster with natural wood magnetic hangers, 200 gsm, 10x10 in",giclee,australia,Gelato,Gelato Local,NZ,17.66,7.57,25.23,9,,2026-12-22
+poster-with-hanger,"Premium matte paper poster with natural wood magnetic hangers, 200 gsm, 10x10 in",giclee,europe,Gelato,Gelato Local,DE,16.16,6.51,22.67,11,,2026-12-22
