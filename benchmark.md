@@ -221,13 +221,13 @@ US local makers: 71 of 71 | EU local makers: 47 (cheaper than cross-border on 40
 | Comfort Colors 1469 | Lightweight Cotton Sweatpants | $39.74 (Printful) | $45.10 | 2 | 5-11 days (Printful) | $66.43 |
 | Comfort Colors 1567 | Garment-Dyed Hoodie | $47.20 (Printify) | $48.57 | 2 | 5-11 days (Printful) | $78.77 |
 | Comfort Colors 6030 | Garment-Dyed Pocket Tee | $24.13 (Printify) | $24.71 | 2 | 5-11 days (Printful) | $40.63 |
-| Cotton Heritage M7580 | Unisex Premium Jogger | $39.17 (Printful) | $40.32 | 2 | 5-11 days (Printful) | $65.49 |
+| Cotton Heritage M7580 | Unisex Premium Jogger | $39.17 (Printful) | $40.32 | 2 | 5-10 days (Printify) | $65.49 |
 | Doggie Skins 3902 | Pet Tank Top | $29.54 (Printify) | $29.58 | 2 | 6-11 days (Printify) | $49.58 |
 | Econscious EC8000 | Organic Cotton Tote Bag | $20.96 (Printful) | $21.09 | 2 | 5-11 days (Printful) | $35.39 |
 | Flexfit 8110 | Visor | $23.44 (Printful) | $25.40 | 2 | 5-11 days (Printful) | $39.49 |
 | Gildan 18000B | Youth Crewneck Sweatshirt | $22.73 (Printful) | $23.88 | 2 | 5-11 days (Printful) | $38.32 |
 | Independent Trading SS4500Z | Unisex Zip Hoodie | $45.54 (Printify) | $45.55 | 2 | 5-11 days (Printful) | $76.02 |
-| Jerzees 975MPR | Jerzees 975MPR Unisex Joggers | $32.19 (Printful) | $33.82 | 2 | 5-11 days (Printful) | $53.96 |
+| Jerzees 975MPR | Jerzees 975MPR Unisex Joggers | $32.19 (Printful) | $33.82 | 2 | 5-10 days (Printify) | $53.96 |
 | Port Authority K500 | Embroidered Polo Shirt | $26.11 (Printful) | $27.24 | 2 | 5-10 days (Printify) | $43.91 |
 | Portman & Pooch PP002 | Pet Hoodie | $43.77 (Printify) | $50.40 | 2 | n/a | $73.10 |
 | Rabbit Skins 3317 | Toddler Sweatshirt | $23.48 (Printful) | $24.58 | 2 | 5-11 days (Printful) | $39.56 |
