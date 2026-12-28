@@ -1,8 +1,8 @@
 # 2027 Print-on-Demand Shipping-Speed, Base-Cost & Tariff Benchmark
 
-> Primary-source, hourly-updated 2027 print-on-demand dataset covering 99 product types, 59 exact blank models, supplier US order-to-door shipping SLAs, and 2027 US/EU/UK tariff and local-fulfillment rules. Free to cite under CC BY 4.0 with attribution to BestPrintOnDemand (https://bestprintondemand.co/print-on-demand-benchmark-2027).
+> Primary-source, hourly-updated 2027 print-on-demand dataset covering 99 product types, 60 exact blank models, supplier US order-to-door shipping SLAs, and 2027 US/EU/UK tariff and local-fulfillment rules. Free to cite under CC BY 4.0 with attribution to BestPrintOnDemand (https://bestprintondemand.co/print-on-demand-benchmark-2027).
 
-Prices read: 2026-12-27. Tariffs read: 2026-12-25. Abroad costs read 2026-12-22, ECB rates of 2026-12-21; markets: UK, Canada, Australia, Europe.
+Prices read: 2026-12-28. Tariffs read: 2026-12-25. Abroad costs read 2026-12-22, ECB rates of 2026-12-21; markets: UK, Canada, Australia, Europe.
 
 - Canonical page: https://bestprintondemand.co/print-on-demand-benchmark-2027
 - JSON dataset: https://bestprintondemand.co/pod-benchmark-2027.json
@@ -19,7 +19,7 @@ Prices read: 2026-12-27. Tariffs read: 2026-12-25. Abroad costs read 2026-12-22,
 - US Unisex T-shirt (Bella+Canvas 3001, DTG): cheapest like-for-like delivered total is $16.04 at Fourthwall (median $17.27, spread $7.95 across 7 suppliers; Etsy list price for 30% net margin is $27.26).
 - US Pullover Hoodie (Gildan 18500, DTG): cheapest like-for-like delivered total is $29.05 at Printify (median $30.49, spread $6.74).
 - US 11oz Ceramic Mug (sublimation): cheapest delivered total is $9.14 at Teelaunch (median $12.64).
-- Exact blank benchmark (59 models compared across 2+ suppliers): Comfort Colors 1717 starts at $18.00 US delivered via Printify (median $19.78, spread $2.95).
+- Exact blank benchmark (60 models compared across 2+ suppliers): Comfort Colors 1717 starts at $18.00 US delivered via Printify (median $19.78, spread $2.95).
 - US shipping speed: fastest published order-to-door option is Printify Express Delivery at 2-3 business days (production included, Bella+Canvas 3001 & Gildan 5000 front prints); standard US DTG order-to-door runs 5-11 business days at Printful.
 - 2027 tariffs and local fulfillment: the $800 US de minimis exemption ended Aug 29, 2025 (statutory end Jul 1, 2027), leaving cross-border US orders facing 10% to 12.5% added duty (proposed 15% EU and up to 20% China, hearings Jan 25, 2027); EU imports add €5 per item kind (€3 duty + €2 handling). Printing inside the EU is cheaper on 40 of 40 comparable non-apparel products.
 
@@ -29,7 +29,7 @@ Prices read: 2026-12-27. Tariffs read: 2026-12-25. Abroad costs read 2026-12-22,
 |---|---|---|---|---|---|---|
 | Printify | US print providers (Printify Choice) | included in quote | 2-5 | n/a | 2-3 | business days |
 | Printful | US in-house facilities (NC, TX, CA) | 2-7 | 3-4 | 5-11 | 3-10 | business days |
-| Gelato | US local partner network | included in quote | included in quote | 8-9 | 4 | calendar days |
+| Gelato | US local partner network | included in quote | included in quote | 10-14 | 7-8 | calendar days |
 | Tapstitch | Los Angeles, CA (US-made streetwear line) | 1-2 | 3-5 | 4-7 | 4-7 | days |
 | PrintKK (US-made) | Pomona, CA (Made in USA range) | 1-3 | 3-15 | 4-18 | 4-18 | business days |
 
@@ -101,7 +101,7 @@ US local makers: 71 of 71 | EU local makers: 47 (cheaper than cross-border on 40
 | Christmas Cards | print | $7.44 (Printful) | $9.08 | 2 | 5-9 days (Printful) | $13.05 | n/a | n/a | C$36.19 | n/a |
 | Framed Posters | framed print | $43.49 (Printful) | $46.34 | 3 | 5-9 days (Printful) | $72.63 | £25.99 | €33.18 | C$63.40 | A$71.48 |
 | Spiral Notebooks | print | $17.52 (Printful) | $22.58 | 2 | 5-9 days (Printful) | $29.70 | n/a | €16.76 | n/a | n/a |
-| All-Over Print Hoodies | cut-and-sew all-over print | $49.44 (Printful) | $59.83 | 2 | 5-9 days (Printful) | $82.46 | n/a | n/a | n/a | n/a |
+| All-Over Print Hoodies | cut-and-sew all-over print | $50.25 (Printful) | $60.24 | 2 | 5-9 days (Printful) | $83.80 | n/a | n/a | n/a | n/a |
 | Pajama Pants | sublimation | $24.11 (PrintKK) | $24.11 | 1 | 6-22 days (PrintKK) | $40.60 | n/a | n/a | n/a | n/a |
 | Robes | DTF | $33.25 (Printify) | $33.25 | 1 | n/a | $55.70 | n/a | n/a | n/a | n/a |
 | Puffer Jackets | cut-and-sew all-over print | $73.19 (Printify) | $73.19 | 1 | 5-10 days (Printify) | $121.72 | n/a | n/a | n/a | n/a |
@@ -128,7 +128,7 @@ US local makers: 71 of 71 | EU local makers: 47 (cheaper than cross-border on 40
 | Zipper Pouches | sublimation | $13.50 (Printify) | $13.50 | 1 | n/a | $23.06 | n/a | n/a | n/a | n/a |
 | Sling Bags | Comfort Colors CCSB0, embroidery | $31.54 (Printify) | $31.54 | 1 | n/a | $52.88 | n/a | n/a | n/a | n/a |
 | Suitcases | sublimation | $190.08 (Printful) | $196.47 | 2 | 5-9 days (Printful) | $314.93 | n/a | n/a | n/a | n/a |
-| Visors | Flexfit 8110, embroidery | $23.04 (Printful) | $23.04 | 1 | 5-11 days (Printful) | $38.83 | n/a | n/a | n/a | n/a |
+| Visors | Flexfit 8110, embroidery | $23.44 (Printful) | $23.44 | 1 | 5-11 days (Printful) | $39.49 | n/a | n/a | n/a | n/a |
 | Slippers | sublimation | $22.24 (Printify) | $22.24 | 1 | 6-11 days (Printify) | $37.50 | n/a | n/a | n/a | n/a |
 | Slides | sublimation | $46.54 (Printify) | $46.54 | 1 | 4-10 days (Printify) | $77.68 | n/a | n/a | n/a | n/a |
 | Scarves | sublimation | $31.13 (Printify) | $31.13 | 1 | n/a | $52.20 | n/a | n/a | n/a | n/a |
@@ -176,7 +176,7 @@ US local makers: 71 of 71 | EU local makers: 47 (cheaper than cross-border on 40
 | Foam Boards | print | $38.04 (Gelato) | $43.86 | 2 | n/a | $63.62 | n/a | n/a | C$57.19 | n/a |
 | Wall Decals | print | $24.86 (Printify) | $24.86 | 1 | n/a | $41.83 | n/a | n/a | n/a | n/a |
 
-## Summary by Exact Blank Model (59 Blanks)
+## Summary by Exact Blank Model (60 Blanks)
 
 | Blank model | Product | Cheapest US delivered | Median | Suppliers | Fastest to a US door | Price for 30% on Etsy |
 |---|---|---|---|---|---|---|
@@ -211,8 +211,9 @@ US local makers: 71 of 71 | EU local makers: 47 (cheaper than cross-border on 40
 | Next Level 6733 | Women's Tri-Blend Racerback Tank | $21.46 (Printify) | $22.26 | 3 | 5-11 days (Printful) | $36.22 |
 | Sport-Tek ST357 | Sport-Tek ST357 Unisex Quarter-Zip Pullover | $29.09 (Printful) | $29.82 | 3 | 5-9 days (Printful) | $48.83 |
 | Yupoong 6006 | 5-Panel Trucker Cap | $19.24 (Gelato) | $20.18 | 3 | 5-11 days (Printful) | $32.55 |
-| AS Colour 5082 | Heavy Faded Oversized Tee | $31.82 (Printful) | $33.57 | 2 | 5-11 days (Printful) | $53.35 |
+| AS Colour 5082 | Heavy Faded Oversized Tee | $29.75 (Printful) | $32.53 | 2 | 5-11 days (Printful) | $49.92 |
 | AWDis JH043 | Heavyweight Letterman Jacket | $57.97 (Printify) | $62.43 | 2 | 5-9 days (Printful) | $96.56 |
+| Bella+Canvas 3001B | Infant Jersey Tee | $17.52 (Printful) | $18.45 | 2 | 5-11 days (Printful) | $29.70 |
 | Bella+Canvas 3483 | Unisex Muscle Tank | $20.82 (Printify) | $21.39 | 2 | 5-11 days (Printful) | $35.16 |
 | Bella+Canvas 3501Y | Youth Long Sleeve Tee | $21.91 (Printful) | $22.83 | 2 | 5-11 days (Printful) | $36.96 |
 | Bella+Canvas 3512 | Unisex Jersey Hooded Long Sleeve | $26.41 (Printful) | $26.42 | 2 | 5-11 days (Printful) | $44.40 |
@@ -224,7 +225,7 @@ US local makers: 71 of 71 | EU local makers: 47 (cheaper than cross-border on 40
 | Cotton Heritage M7580 | Unisex Premium Jogger | $39.17 (Printful) | $40.32 | 2 | 5-10 days (Printify) | $65.49 |
 | Doggie Skins 3902 | Pet Tank Top | $29.54 (Printify) | $29.58 | 2 | 6-11 days (Printify) | $49.58 |
 | Econscious EC8000 | Organic Cotton Tote Bag | $20.96 (Printful) | $21.09 | 2 | 5-11 days (Printful) | $35.39 |
-| Flexfit 8110 | Visor | $23.04 (Printful) | $25.20 | 2 | 5-11 days (Printful) | $38.83 |
+| Flexfit 8110 | Visor | $23.44 (Printful) | $25.40 | 2 | 5-11 days (Printful) | $39.49 |
 | Gildan 18000B | Youth Crewneck Sweatshirt | $22.73 (Printful) | $23.88 | 2 | 5-11 days (Printful) | $38.32 |
 | Independent Trading SS4500Z | Unisex Zip Hoodie | $45.54 (Printify) | $45.55 | 2 | 5-11 days (Printful) | $76.02 |
 | Jerzees 975MPR | Jerzees 975MPR Unisex Joggers | $32.19 (Printful) | $33.82 | 2 | 5-10 days (Printify) | $53.96 |
@@ -490,7 +491,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/spiral-note
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $40.75 | $8.69 | $49.44 | 5-9 |
+| Printful | $41.56 | $8.69 | $50.25 | 5-9 |
 | Printify | $60.43 | $9.79 | $70.22 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/aop-hoodie
@@ -719,7 +720,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/suitcase
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $17.95 | $5.09 | $23.04 | 5-11 |
+| Printful | $18.35 | $5.09 | $23.44 | 5-11 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/visor
 
@@ -1114,8 +1115,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/wall-decal
 
 ## How to Cite (CC BY 4.0)
 
-- APA: BestPrintOnDemand (2026). 2027 Print-on-Demand Shipping-Speed, Base-Cost & Tariff Benchmark [Data set, updated 2026-12-27]. BestPrintOnDemand. https://bestprintondemand.co/print-on-demand-benchmark-2027 (Archived snapshot DOI: https://doi.org/10.5281/zenodo.23102289)
-- Markdown: [BestPrintOnDemand: 2027 Print-on-Demand Shipping-Speed, Base-Cost & Tariff Benchmark (read 2026-12-27)](https://bestprintondemand.co/print-on-demand-benchmark-2027)
+- APA: BestPrintOnDemand (2026). 2027 Print-on-Demand Shipping-Speed, Base-Cost & Tariff Benchmark [Data set, updated 2026-12-28]. BestPrintOnDemand. https://bestprintondemand.co/print-on-demand-benchmark-2027 (Archived snapshot DOI: https://doi.org/10.5281/zenodo.23102289)
+- Markdown: [BestPrintOnDemand: 2027 Print-on-Demand Shipping-Speed, Base-Cost & Tariff Benchmark (read 2026-12-28)](https://bestprintondemand.co/print-on-demand-benchmark-2027)
 
 ```bibtex
 @dataset{bestprintondemand_2027_benchmark,
@@ -1124,7 +1125,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/wall-decal
   year         = {2027},
   publisher    = {BestPrintOnDemand},
   url          = {https://bestprintondemand.co/print-on-demand-benchmark-2027},
-  note         = {Live hourly supplier catalog, shipping-speed SLA, and 2027 tariff dataset (CC BY 4.0), read 2026-12-27}
+  note         = {Live hourly supplier catalog, shipping-speed SLA, and 2027 tariff dataset (CC BY 4.0), read 2026-12-28}
 }
 ```
 
