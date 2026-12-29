@@ -215,7 +215,9 @@ readme = between(readme, "rows", "\n" + f"Read on {DAY}.\n\n| Product | You char
 digest = (ROOT / "benchmark.md").read_text()
 first, last = "## Key 2027 Findings", "## Shareable 2027"
 if first in digest and first in readme and last in readme:
-    readme = readme[: readme.index(first)] + digest[digest.index(first):].rstrip() + "\n\n" + readme[readme.index(last):]
+    tables = digest[digest.index(first): digest.index("## Every Supplier, by Product Type")].rstrip()
+    tables += "\n\nEvery supplier for each product, how the prices are read and how to cite them: [benchmark.md](./benchmark.md)."
+    readme = readme[: readme.index(first)] + tables + "\n\n" + readme[readme.index(last):]
 if "\u2014" in page + readme:
     sys.exit("long dash in the output")
 (ROOT / "docs/index.html").write_text(page)
