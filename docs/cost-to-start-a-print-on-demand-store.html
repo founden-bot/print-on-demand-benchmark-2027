@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>How much does it cost to start a print-on-demand store? (December 2026)</title>
+  <meta name="description" content="About $153.38 for a small Etsy shop: samples, 20 listings and the first orders you pay for before Etsy pays you. Joining a supplier is free." />
+  <link rel="canonical" href="https://founden-bot.github.io/print-on-demand-benchmark-2027/cost-to-start-a-print-on-demand-store.html" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8faf9;
+      --card: #ffffff;
+      --ink: #18181b;
+      --muted: #52525b;
+      --border: #e4e4e7;
+      --primary: #047857;
+      --primary-hover: #065f46;
+      --primary-soft: #ecfdf5;
+      --radius: 12px;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--surface);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px 16px 56px;
+    }
+    header {
+      margin-bottom: 20px;
+    }
+    .kicker {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 10px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(24px, 4vw, 34px);
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+    }
+    .lede {
+      margin: 0;
+      max-width: 700px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .top-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .pill-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 38px;
+      padding: 6px 12px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink);
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    .pill-link:hover { border-color: var(--primary); }
+    .pill-link.primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+    .pill-link.primary:hover { background: var(--primary-hover); }
+
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 6px;
+      background: #f1f5f3;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 5px;
+      margin-bottom: 18px;
+    }
+    @media (max-width: 600px) {
+      .tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    .tab-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      min-height: 40px;
+      padding: 8px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .tab-btn[aria-selected="true"] {
+      background: #ffffff;
+      color: var(--ink);
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+    }
+    .grid-controls {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    @media (max-width: 600px) {
+      .grid-controls { grid-template-columns: 1fr; }
+    }
+    label.field {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    select, input[type="number"] {
+      margin-top: 5px;
+      width: 100%;
+      min-height: 42px;
+      padding: 8px 10px;
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--ink);
+      background: #ffffff;
+      border: 1px solid #d4d4d8;
+      border-radius: 8px;
+    }
+    input[type="number"] { font-family: var(--font-mono); }
+
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 16px;
+    }
+    @media (max-width: 640px) {
+      .kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    .kpi {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+    .kpi .k-label {
+      font-size: 11px;
+      color: var(--muted);
+      margin: 0;
+    }
+    .kpi .k-val {
+      font-family: var(--font-mono);
+      font-size: 18px;
+      font-weight: 700;
+      margin: 2px 0 0;
+      color: var(--ink);
+    }
+
+    .rows {
+      margin-top: 16px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 14px;
+      border-top: 1px solid var(--border);
+      background: #ffffff;
+    }
+    .row:first-child { border-top: 0; }
+    .row.best { background: var(--primary-soft); }
+    .row-main { min-width: 0; flex: 1 1 240px; }
+    .row-title {
+      font-size: 14px;
+      font-weight: 600;
+      margin: 0;
+    }
+    .badge {
+      display: inline-block;
+      margin-left: 6px;
+      padding: 2px 6px;
+      font-size: 10px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      border-radius: 6px;
+      background: #e4e4e7;
+      color: var(--ink);
+    }
+    .row-sub {
+      margin: 2px 0 0;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .row-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .row-num { text-align: right; }
+    .row-num .big {
+      margin: 0;
+      font-family: var(--font-mono);
+      font-size: 15px;
+      font-weight: 700;
+    }
+    .row-num .small {
+      margin: 0;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--muted);
+    }
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 36px;
+      padding: 6px 12px;
+      border-radius: 8px;
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .cta:hover { background: var(--primary-hover); }
+
+    pre {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px;
+      overflow-x: auto;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      line-height: 1.5;
+    }
+    .btn-copy {
+      min-height: 36px;
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #ffffff;
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-copy:hover { border-color: var(--primary); }
+
+    .disclosure {
+      margin-top: 14px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .status-bar {
+      margin-top: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      padding-top: 12px;
+    }
+    .status-bar a { color: var(--ink); }
+    .hidden { display: none !important; }
+    .panel-note {
+      margin: 12px 0 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .slider-box {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .matrix { overflow-x: auto; }
+    .matrix table { width: 100%; min-width: 760px; border-collapse: collapse; font-size: 13px; }
+    .matrix th, .matrix td { padding: 8px; text-align: left; border-bottom: 1px solid var(--border); }
+    .matrix th { color: var(--muted); font-weight: 600; vertical-align: bottom; }
+    .matrix .n { text-align: right; font-variant-numeric: tabular-nums; }
+    .matrix .low { font-weight: 700; }
+    .matrix.fit table { min-width: 0; }
+    .matrix.fit th, .matrix.fit td { white-space: normal; padding-left: 6px; padding-right: 6px; }
+    .matrix.fit th.n, .matrix.fit td.n { width: 1%; min-width: 58px; }
+    @media (min-width: 720px) { .matrix.fit th.n, .matrix.fit td.n { min-width: 130px; } }
+    .matrix a { color: var(--ink); font-weight: 600; }
+    .intro { margin: 0 0 12px; font-size: 14px; color: var(--muted); max-width: 68ch; }
+    .answers h3 { margin: 18px 0 4px; font-size: 15px; }
+    .answers p { margin: 0 0 6px; font-size: 14px; max-width: 68ch; }
+    .answers a { color: var(--ink); }
+  </style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "How much does it cost to start a print-on-demand store? (December 2026)", "url": "https://founden-bot.github.io/print-on-demand-benchmark-2027/cost-to-start-a-print-on-demand-store.html", "description": "About $153.38 for a small Etsy shop: samples, 20 listings and the first orders you pay for before Etsy pays you. Joining a supplier is free.", "dateModified": "2026-12-29", "publisher": {"@type": "Organization", "name": "BestPrintOnDemand", "url": "https://bestprintondemand.co"}}</script>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>How much does it cost to start a print-on-demand store? (December 2026)</h1>
+      <p class="lede">About $153.38 for a small Etsy shop: samples, 20 listings and the first orders you pay for before Etsy pays you. Joining a supplier is free.</p>
+    </header>
+    <main class="card answers">
+      <p>You buy no stock. This is where the money goes, at today&#x27;s prices.</p>
+      <div class="matrix fit" style="margin-top:16px;">
+        <table>
+          <tr><th>What you pay for</th><th class="n">Cost</th></tr>
+          <tr><td>Three samples: T-shirt, hoodie and mug</td><td class="n low">$58.61</td></tr>
+          <tr><td>20 Etsy listings at $0.20</td><td class="n low">$4.00</td></tr>
+          <tr><td>Printing the first orders before Etsy&#x27;s first payout</td><td class="n low">$90.77</td></tr>
+          <tr><td>Supplier account</td><td class="n low">$0.00</td></tr>
+          <tr><td>Together</td><td class="n low">$153.38</td></tr>
+        </table>
+      </div>
+      <p class="disclosure" style="margin-top:12px;">Some of the links are from our partners. We might earn a commission if you click one.</p>
+      <p style="margin-top:12px;">Etsy also charges new shops a one-time setup fee, not counted here: it depends on your country, and Etsy shows it before you finish opening the shop. An own store on Shopify costs $39.00 a month on the Basic plan and keeps more per sale, so it pays for itself from about 20 sales a month.</p>
+      <h3>What a sale leaves on Etsy</h3>
+      <div class="matrix fit" style="margin-top:16px;">
+        <table>
+          <tr><th>Product</th><th class="n">You keep</th><th class="n">Sold at</th><th class="n">Printed and delivered</th><th class="n">Etsy&#x27;s fees</th></tr>
+          <tr><td>T-shirt (Bella+Canvas 3001)</td><td class="n low">$8.81</td><td class="n">$28.00</td><td class="n">$16.08</td><td class="n">$3.11</td></tr>
+          <tr><td>Hoodie (Gildan 18500)</td><td class="n low">$15.42</td><td class="n">$50.00</td><td class="n">$29.38</td><td class="n">$5.20</td></tr>
+          <tr><td>Mug</td><td class="n low">$7.22</td><td class="n">$23.00</td><td class="n">$13.15</td><td class="n">$2.64</td></tr>
+        </table>
+      </div>
+      <p style="margin-top:12px;">Printed by Gelato. At that rate, $100 a month takes about 11 orders, $500 a month takes about 51 orders and $1,000 a month takes about 102 orders. Those are examples, not a forecast.</p>
+      <h3>More on this</h3>
+      <p><a href="https://bestprintondemand.co/print-on-demand-business-plan?utm_source=github_pages&amp;utm_medium=answer-page&amp;utm_campaign=jan2027-pod-launch">Free business plan in Word, PDF and Excel</a> · <a href="https://bestprintondemand.co/etsy-vs-shopify-print-on-demand?utm_source=github_pages&amp;utm_medium=answer-page&amp;utm_campaign=jan2027-pod-launch">Etsy or Shopify</a> · <a href="./">Free profit calculator</a></p>
+    </main>
+  </div>
+</body>
+</html>

@@ -327,6 +327,10 @@
     .matrix th { color: var(--muted); font-weight: 600; vertical-align: bottom; }
     .matrix .n { text-align: right; font-variant-numeric: tabular-nums; }
     .matrix .low { font-weight: 700; }
+    .matrix.fit table { min-width: 0; }
+    .matrix.fit th, .matrix.fit td { white-space: normal; padding-left: 6px; padding-right: 6px; }
+    .matrix.fit th.n, .matrix.fit td.n { width: 1%; min-width: 58px; }
+    @media (min-width: 720px) { .matrix.fit th.n, .matrix.fit td.n { min-width: 130px; } }
     .matrix a { color: var(--ink); font-weight: 600; }
     .intro { margin: 0 0 12px; font-size: 14px; color: var(--muted); max-width: 68ch; }
     .answers h3 { margin: 18px 0 4px; font-size: 15px; }
@@ -334,7 +338,7 @@
     .answers a { color: var(--ink); }
   </style>
 <!-- live:ld -->
-  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Print-on-Demand Profit Calculator 2027", "url": "https://founden-bot.github.io/print-on-demand-benchmark-2027/", "description": "Compares what Printify, Printful, Gelato and other print-on-demand suppliers charge for the same product and what a seller keeps on Etsy, Shopify or TikTok Shop.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "dateModified": "2026-12-29", "publisher": {"@type": "Organization", "name": "BestPrintOnDemand", "url": "https://bestprintondemand.co"}}, {"@context": "https://schema.org", "@type": "FAQPage", "url": "https://founden-bot.github.io/print-on-demand-benchmark-2027/", "mainEntity": [{"@type": "Question", "name": "Is there a free tool that compares Printify, Printful and Gelato costs?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, the calculator on this page. Pick one of 99 product types, your price and where you sell, and it shows what each supplier charges to print and deliver it in the US and what you keep after the shop's fees. There is no account and no email form, and the prices are read again every day."}}, {"@type": "Question", "name": "Which print-on-demand supplier is cheapest for a Bella+Canvas 3001 T-shirt with US shipping?", "acceptedAnswer": {"@type": "Answer", "text": "On December 29, 2026, one printed Bella+Canvas 3001 delivered in the US cost $16.04 at Fourthwall, $16.08 at Gelato, $16.64 at Printify, $16.86 at CustomCat and $17.27 at Printful. That is the shirt, a front print and shipping, on each supplier's free plan."}}, {"@type": "Question", "name": "How much profit does a $25 T-shirt leave on Etsy?", "acceptedAnswer": {"@type": "Answer", "text": "With free US shipping and a Bella+Canvas 3001, you keep $6.09 with Gelato, $5.53 with Printify and $4.90 with Printful. That is after Etsy's fees and before ads and income tax."}}, {"@type": "Question", "name": "How much profit does a $25 mug leave on Etsy in 2027?", "acceptedAnswer": {"@type": "Answer", "text": "With free US shipping on an 11 oz mug, you keep $13.03 with Teelaunch, $12.28 with PrintKK, $9.96 with CustomCat, $9.53 with Fourthwall, $9.46 with Printify and $9.02 with Gelato. That is after Etsy's fees and before ads and income tax."}}, {"@type": "Question", "name": "Is Printify or Printful cheaper?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the product. Both make 173 products in the same version, and Printful is cheaper on 95 of them, Printify on 77. Half of the gaps are under $2.13. On all 7 products in the table above, though, Printify costs less than Printful."}}, {"@type": "Question", "name": "What does an 18x24 poster cost to print and ship?", "acceptedAnswer": {"@type": "Answer", "text": "One 18x24 in matte poster without a frame, delivered in the US, cost $12.61 at Printify, $17.00 at Gelato and $18.54 at Printful on December 29, 2026."}}, {"@type": "Question", "name": "What should I charge for a T-shirt to keep 30% of each sale?", "acceptedAnswer": {"@type": "Answer", "text": "With the $16.08 shirt from Gelato and free US shipping, charge at least $27.32 on Etsy, $24.41 on Shopify or $25.12 on TikTok Shop. With Printful, the Etsy price is $29.29."}}, {"@type": "Question", "name": "What does Etsy take from a print-on-demand sale?", "acceptedAnswer": {"@type": "Answer", "text": "For a US shop, Etsy takes $0.20 for the listing, 6.5% of the price including shipping, and 3% plus $0.25 for the payment. On a $25 sale that is $2.83. If the sale came through one of Etsy's Offsite Ads, it takes another 15%, or 12% for shops that sold $10,000 or more in the past year."}}]}]</script>
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Print-on-Demand Profit Calculator 2027", "url": "https://founden-bot.github.io/print-on-demand-benchmark-2027/", "description": "Compares what Printify, Printful, Gelato and other print-on-demand suppliers charge for the same product and what a seller keeps on Etsy, Shopify or TikTok Shop.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "dateModified": "2026-12-29", "publisher": {"@type": "Organization", "name": "BestPrintOnDemand", "url": "https://bestprintondemand.co"}}, {"@context": "https://schema.org", "@type": "FAQPage", "url": "https://founden-bot.github.io/print-on-demand-benchmark-2027/", "mainEntity": [{"@type": "Question", "name": "Is there a free tool that compares Printify, Printful and Gelato costs?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, the calculator on this page. Pick one of 99 product types, your price and where you sell, and it shows what each supplier charges to print and deliver it in the US and what you keep after the shop's fees. There is no account and no email form, and the prices are read again every day."}}, {"@type": "Question", "name": "Which print-on-demand supplier is cheapest for a Bella+Canvas 3001 T-shirt with US shipping?", "acceptedAnswer": {"@type": "Answer", "text": "On December 29, 2026, one printed Bella+Canvas 3001 delivered in the US cost $16.04 at Fourthwall, $16.08 at Gelato, $16.64 at Printify, $16.86 at CustomCat and $17.27 at Printful. That is the shirt, a front print and shipping, on each supplier's free plan."}}, {"@type": "Question", "name": "How much profit does a $25 T-shirt leave on Etsy?", "acceptedAnswer": {"@type": "Answer", "text": "With free US shipping and a Bella+Canvas 3001, you keep $6.09 with Gelato, $5.53 with Printify and $4.90 with Printful. That is after Etsy's fees and before ads and income tax."}}, {"@type": "Question", "name": "How much profit does a $25 mug leave on Etsy in 2027?", "acceptedAnswer": {"@type": "Answer", "text": "With free US shipping on an 11 oz mug, you keep $13.03 with Teelaunch, $12.28 with PrintKK, $9.96 with CustomCat, $9.46 with Printify, $9.02 with Gelato and $9.01 with Printful. That is after Etsy's fees and before ads and income tax."}}, {"@type": "Question", "name": "Is Printify or Printful cheaper?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the product. Both make 173 products in the same version, and Printful is cheaper on 95 of them, Printify on 77. Half of the gaps are under $2.13. On all 7 products in the table above, though, Printify costs less than Printful."}}, {"@type": "Question", "name": "What does an 18x24 poster cost to print and ship?", "acceptedAnswer": {"@type": "Answer", "text": "One 18x24 in matte poster without a frame, delivered in the US, cost $12.61 at Printify, $17.00 at Gelato and $18.54 at Printful on December 29, 2026."}}, {"@type": "Question", "name": "What should I charge for a T-shirt to keep 30% of each sale?", "acceptedAnswer": {"@type": "Answer", "text": "With the $16.08 shirt from Gelato and free US shipping, charge at least $27.32 on Etsy, $24.41 on Shopify or $25.12 on TikTok Shop. With Printful, the Etsy price is $29.29."}}, {"@type": "Question", "name": "What does Etsy take from a print-on-demand sale?", "acceptedAnswer": {"@type": "Answer", "text": "For a US shop, Etsy takes $0.20 for the listing, 6.5% of the price including shipping, and 3% plus $0.25 for the payment. On a $25 sale that is $2.83. If the sale came through one of Etsy's Offsite Ads, it takes another 15%, or 12% for shops that sold $10,000 or more in the past year."}}]}]</script>
 <!-- /live:ld -->
 </head>
 <body>
@@ -546,7 +550,7 @@
       <h3>How much profit does a $25 T-shirt leave on Etsy?</h3>
       <p>With free US shipping and a Bella+Canvas 3001, you keep $6.09 with Gelato, $5.53 with Printify and $4.90 with Printful. That is after Etsy&#x27;s fees and before ads and income tax.</p>
       <h3>How much profit does a $25 mug leave on Etsy in 2027?</h3>
-      <p>With free US shipping on an 11 oz mug, you keep $13.03 with Teelaunch, $12.28 with PrintKK, $9.96 with CustomCat, $9.53 with Fourthwall, $9.46 with Printify and $9.02 with Gelato. That is after Etsy&#x27;s fees and before ads and income tax.</p>
+      <p>With free US shipping on an 11 oz mug, you keep $13.03 with Teelaunch, $12.28 with PrintKK, $9.96 with CustomCat, $9.46 with Printify, $9.02 with Gelato and $9.01 with Printful. That is after Etsy&#x27;s fees and before ads and income tax.</p>
       <h3>Is Printify or Printful cheaper?</h3>
       <p>It depends on the product. Both make 173 products in the same version, and Printful is cheaper on 95 of them, Printify on 77. Half of the gaps are under $2.13. On all 7 products in the table above, though, Printify costs less than Printful.</p>
       <h3>What does an 18x24 poster cost to print and ship?</h3>
@@ -559,6 +563,8 @@
       <h3>Every supplier for one product</h3>
 <!-- live:pages -->
       <p><a href="./bella-canvas-3001-print-on-demand-cost.html">Unisex Jersey Tee (Bella+Canvas 3001)</a> · <a href="./comfort-colors-1717-print-on-demand-cost.html">Heavyweight Tee (Comfort Colors 1717)</a> · <a href="./gildan-18500-hoodie-print-on-demand-cost.html">Pullover Hoodie (Gildan 18500)</a> · <a href="./gildan-18000-sweatshirt-print-on-demand-cost.html">Crewneck Sweatshirt (Gildan 18000)</a> · <a href="./11-oz-mug-print-on-demand-cost.html">Ceramic Mug (11 oz)</a> · <a href="./18x24-poster-print-on-demand-cost.html">Matte Poster (18x24 in)</a></p>
+      <h3>For sellers starting in January</h3>
+      <p><a href="./print-on-demand-order-deadlines.html">Order deadlines for Valentine&#x27;s Day 2027</a> · <a href="./is-printify-premium-worth-it.html">Is Printify Premium worth it?</a> · <a href="./tiktok-shop-print-on-demand-profit.html">Profit on TikTok Shop</a> · <a href="./cost-to-start-a-print-on-demand-store.html">What it costs to start</a></p>
 <!-- /live:pages -->
     </section>
 
@@ -578,7 +584,11 @@
   </main>
   </div>
 
+  <!-- live:reach -->
+  <script type="application/json" id="reach">{"printify": ["etsy", "shopify", "tiktok"], "printful": ["etsy", "shopify", "tiktok"], "gelato": ["etsy", "shopify", "tiktok"], "tapstitch": ["etsy", "shopify", "tiktok"], "teelaunch": ["etsy", "shopify", "tiktok"], "inkthreadable": ["etsy", "shopify", "tiktok"], "customcat": ["etsy", "shopify"], "printkk": ["etsy", "shopify"], "apliiq": ["etsy", "shopify"], "two-fifteen": ["etsy", "shopify"], "podbase": ["etsy", "shopify"], "fourthwall": ["tiktok"]}</script>
+<!-- /live:reach -->
   <script>
+    const REACH = JSON.parse(document.getElementById("reach").textContent);
     const CHANNELS = {
       etsy: { label: "Etsy standard", pct: 0.095, fixed: 0.45 },
       etsy15: { label: "Etsy + Offsite Ads 15%", pct: 0.245, fixed: 0.45 },
@@ -670,7 +680,12 @@
       const row = DATA.rows.find((r) => r.productKey === key) || DATA.rows[0];
       const fee = retail * ch.pct + ch.fixed;
 
-      const list = [...row.suppliers].sort((a, b) => a.deliveredUsd - b.deliveredUsd);
+      // A supplier is ranked for a shop only when its own connection reaches it.
+      const shop = { etsy: "etsy", etsy15: "etsy", etsy12: "etsy", shopify: "shopify", tiktok: "tiktok" }[document.getElementById("p-channel").value];
+      const joins = (s) => !shop || (REACH[s.supplierSlug] || []).includes(shop);
+      const sorted = [...row.suppliers].sort((a, b) => a.deliveredUsd - b.deliveredUsd);
+      const list = sorted.some(joins) ? sorted.filter(joins) : sorted;
+      const left = sorted.filter((s) => !list.includes(s)).map((s) => s.supplier);
       const best = list[0];
       const bestNet = retail - fee - best.deliveredUsd;
       const bestMargin = retail > 0 ? (bestNet / retail) * 100 : 0;
@@ -707,7 +722,7 @@
             </div>
           </div>
         `;
-      }).join("");
+      }).join("") + (left.length ? `<p class="disclosure" style="padding:12px 14px;">Not ranked here, because we found no connection to this shop: ${esc(left.join(", "))}.</p>` : "");
     }
 
     function renderTariff() {

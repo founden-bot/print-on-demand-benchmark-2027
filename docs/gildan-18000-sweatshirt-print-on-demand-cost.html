@@ -321,6 +321,10 @@
     .matrix th { color: var(--muted); font-weight: 600; vertical-align: bottom; }
     .matrix .n { text-align: right; font-variant-numeric: tabular-nums; }
     .matrix .low { font-weight: 700; }
+    .matrix.fit table { min-width: 0; }
+    .matrix.fit th, .matrix.fit td { white-space: normal; padding-left: 6px; padding-right: 6px; }
+    .matrix.fit th.n, .matrix.fit td.n { width: 1%; min-width: 58px; }
+    @media (min-width: 720px) { .matrix.fit th.n, .matrix.fit td.n { min-width: 130px; } }
     .matrix a { color: var(--ink); font-weight: 600; }
     .intro { margin: 0 0 12px; font-size: 14px; color: var(--muted); max-width: 68ch; }
     .answers h3 { margin: 18px 0 4px; font-size: 15px; }
@@ -336,19 +340,19 @@
       <p class="lede">Gelato: $24.26 for one printed Gildan 18000 delivered in the US, read on December 29, 2026. Next is CustomCat at $26.13. The dearest of the 5 suppliers below is Printful at $28.36.</p>
     </header>
     <main class="card answers">
-      <p>Sold at $38.00 with free US shipping, the cheapest one leaves you $9.68 on Etsy, $12.34 on Shopify and $11.46 on TikTok Shop, after their fees and before ads and tax.</p>
+      <p>Sold at $38.00 with free US shipping, the most you keep is $9.68 on Etsy with Gelato, $12.34 on Shopify with Gelato and $11.46 on TikTok Shop with Gelato, after the shop&#x27;s fees and before ads and tax.</p>
       <div class="matrix" style="margin-top:16px;">
         <table>
           <tr><th>Supplier</th><th class="n">Delivered</th><th class="n">Kept on Etsy</th><th class="n">Kept on Shopify</th><th class="n">Kept on TikTok Shop</th><th class="n">Sweatshirt and print</th><th class="n">US shipping</th></tr>
           <tr><td><a href="https://bestprintondemand.co/suppliers/gelato/products/crewneck-sweatshirt?utm_source=github_pages&amp;utm_medium=product-page&amp;utm_campaign=jan2027-pod-launch">Gelato</a></td><td class="n low">$24.26</td><td class="n">$9.68</td><td class="n">$12.34</td><td class="n">$11.46</td><td class="n">$16.47</td><td class="n">$7.79</td></tr>
-          <tr><td><a href="https://bestprintondemand.co/suppliers/customcat/products/crewneck-sweatshirt?utm_source=github_pages&amp;utm_medium=product-page&amp;utm_campaign=jan2027-pod-launch">CustomCat</a></td><td class="n low">$26.13</td><td class="n">$7.81</td><td class="n">$10.47</td><td class="n">$9.59</td><td class="n">$17.74</td><td class="n">$8.39</td></tr>
+          <tr><td><a href="https://bestprintondemand.co/suppliers/customcat/products/crewneck-sweatshirt?utm_source=github_pages&amp;utm_medium=product-page&amp;utm_campaign=jan2027-pod-launch">CustomCat</a></td><td class="n low">$26.13</td><td class="n">$7.81</td><td class="n">$10.47</td><td class="n">No link</td><td class="n">$17.74</td><td class="n">$8.39</td></tr>
           <tr><td><a href="https://bestprintondemand.co/suppliers/printify/products/crewneck-sweatshirt?utm_source=github_pages&amp;utm_medium=product-page&amp;utm_campaign=jan2027-pod-launch">Printify</a></td><td class="n low">$27.06</td><td class="n">$6.88</td><td class="n">$9.54</td><td class="n">$8.66</td><td class="n">$17.87</td><td class="n">$9.19</td></tr>
-          <tr><td><a href="https://bestprintondemand.co/suppliers/fourthwall?utm_source=github_pages&amp;utm_medium=product-page&amp;utm_campaign=jan2027-pod-launch">Fourthwall</a></td><td class="n low">$27.08</td><td class="n">$6.86</td><td class="n">$9.52</td><td class="n">$8.64</td><td class="n">$18.79</td><td class="n">$8.29</td></tr>
+          <tr><td><a href="https://bestprintondemand.co/suppliers/fourthwall?utm_source=github_pages&amp;utm_medium=product-page&amp;utm_campaign=jan2027-pod-launch">Fourthwall</a></td><td class="n low">$27.08</td><td class="n">No link</td><td class="n">No link</td><td class="n">$8.64</td><td class="n">$18.79</td><td class="n">$8.29</td></tr>
           <tr><td><a href="https://bestprintondemand.co/suppliers/printful/products/crewneck-sweatshirt?utm_source=github_pages&amp;utm_medium=product-page&amp;utm_campaign=jan2027-pod-launch">Printful</a></td><td class="n low">$28.36</td><td class="n">$5.58</td><td class="n">$8.24</td><td class="n">$7.36</td><td class="n">$19.17</td><td class="n">$9.19</td></tr>
         </table>
       </div>
       <p class="disclosure" style="margin-top:12px;">Some of the links are from our partners. We might earn a commission if you click one.</p>
-      <p style="margin-top:16px;">Prices are for one item on each supplier's free plan, before tax, and are read again every day. Suppliers that do not publish an exact shipping rate are left out.</p>
+      <p style="margin-top:16px;">Prices are for one item on each supplier's free plan, before tax, and are read again every day. "No link" means the supplier has no connection to that shop open to every seller. Suppliers that do not publish an exact shipping rate are left out.</p>
       <h3>Try your own price</h3>
       <p>The <a href="./">free profit calculator</a> does the same sum for 99 products, and <a href="https://bestprintondemand.co/products/crewneck-sweatshirt?utm_source=github_pages&amp;utm_medium=product-page&amp;utm_campaign=jan2027-pod-launch">BestPrintOnDemand</a> has sizes, colors, delivery times and prices for the UK, EU, Canada and Australia.</p>
       <h3>Other bestsellers</h3>
