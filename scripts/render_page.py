@@ -4,6 +4,7 @@ Reads BestPrintOnDemand's public API (no key), checks every figure it needs is t
   docs/index.html   the profit table, the written answers and their structured data
   README.md         the same profit table
   docs/2027-printify-printful-gelato-etsy-shopify-tiktok-margins.csv   the Google Sheets feed
+  docs/<product>.html  one page per bestseller: every supplier's price for it, and what a sale leaves
   docs/sitemap.xml  the date of the last change
 Nothing is written when a figure is missing, so the page keeps its last complete reading.
 """
@@ -102,7 +103,7 @@ for slug, name, short, blank, price, size in PRODUCTS:
     if not all(three.values()):
         sys.exit(f"{slug}: no complete price for {[s for s, o in three.items() if not o]}")
     best = min(THREE, key=lambda s: three[s]["totalUsd"])
-    table.append({"slug": slug, "name": name, "short": short, "blank": blank, "price": price, "three": three, "best": best, "offers": offers})
+    table.append({"slug": slug, "name": name, "short": short, "blank": blank, "price": price, "three": three, "best": best, "offers": offers, "all": priced(data["offers"])})
 
 by = {r["slug"]: r for r in table}
 duel = get("compare", supplier_a="printify", supplier_b="printful")
@@ -203,14 +204,96 @@ for r in table:
         w.writerow([today.isoformat(), r["slug"], r["name"], r["blank"] or "", s, o["baseUsd"], o["shippingUsd"], o["totalUsd"], f"{r['price']:.1f}",
                     k["etsy"], pct(k["etsy"]), k["shopify"], pct(k["shopify"]), k["tiktok"], pct(k["tiktok"]), f"{SITE}/products/{r['slug']}"])
 
+# --- one page per bestseller -----------------------------------------------------------------------
+# slug: file, title and heading, what the item price covers, what a different blank is called
+PAGES = {
+    "unisex-tee": ("bella-canvas-3001-print-on-demand-cost", "Cheapest Bella+Canvas 3001 print on demand with US shipping", "Shirt and print", "T-shirt"),
+    "heavyweight-tee": ("comfort-colors-1717-print-on-demand-cost", "Cheapest Comfort Colors 1717 print on demand with US shipping", "Shirt and print", "heavyweight T-shirt"),
+    "pullover-hoodie": ("gildan-18500-hoodie-print-on-demand-cost", "Cheapest print-on-demand hoodie with US shipping: Gildan 18500", "Hoodie and print", "hoodie"),
+    "crewneck-sweatshirt": ("gildan-18000-sweatshirt-print-on-demand-cost", "Cheapest print-on-demand sweatshirt with US shipping: Gildan 18000", "Sweatshirt and print", "sweatshirt"),
+    "mug-11oz": ("11-oz-mug-print-on-demand-cost", "Cheapest print-on-demand mug with US shipping: 11 oz", "Mug and print", None),
+    "poster-matte": ("18x24-poster-print-on-demand-cost", "Cheapest 18x24 poster print on demand with US shipping", "Poster", None),
+}
+style = (ROOT / "docs/index.html").read_text()
+style = style[style.index("<style>"): style.index("</style>") + 8]
+MONTH = f"{today:%B %Y}"
+
+
+def product_page(r):
+    file, title, item, other = PAGES[r["slug"]]
+    offers, price = r["offers"], r["price"]
+    low, high = offers[0], offers[-1]
+    k = keeps(price, low["totalUsd"])
+    what = r["name"].split(" (")[1].rstrip(")") if r["blank"] else {"mug-11oz": "11 oz mug", "poster-matte": "18x24 in matte poster"}[r["slug"]]
+    article = "an" if what[0] in "18" else "a"
+    lead = (f"{low['supplier']}: {usd(low['totalUsd'])} for one printed {what} delivered in the US, read on {DAY}. "
+            f"Next is {offers[1]['supplier']} at {usd(offers[1]['totalUsd'])}. The dearest of the {len(offers)} suppliers below is {high['supplier']} at {usd(high['totalUsd'])}.")
+    sale = (f"Sold at {usd(price)} with free US shipping, the cheapest one leaves you {usd(k['etsy'])} on Etsy, {usd(k['shopify'])} on Shopify and {usd(k['tiktok'])} on TikTok Shop, "
+            "after their fees and before ads and tax.")
+    extra = ""
+    if r["blank"]:
+        cheaper = [o for o in r["all"] if o.get("blank") != r["blank"] and o["totalUsd"] < low["totalUsd"]]
+        if cheaper:
+            extra = f"      <p>Another {other} can cost less, with a different fabric and fit: " + html.escape(sentence([f"{usd(o['totalUsd'])} at {o['supplier']} ({o['blank'] or 'make not named'})" for o in cheaper[:3]])) + ".</p>\n"
+    body = "\n".join(
+        f'          <tr><td><a href="{html.escape(link(urllib.parse.urlparse(o["supplierPage"]).path, "product-page"))}">{html.escape(o["supplier"])}</a></td>'
+        f'<td class="n low">{usd(o["totalUsd"])}</td>'
+        + "".join(f'<td class="n">{usd(keeps(price, o["totalUsd"])[c])}</td>' for c in ("etsy", "shopify", "tiktok"))
+        + f'<td class="n">{usd(o["baseUsd"])}</td><td class="n">{usd(o["shippingUsd"]) if o["shippingUsd"] else "Free"}</td></tr>' for o in offers)
+    others = " · ".join(f'<a href="./{PAGES[x["slug"]][0]}.html">{html.escape(x["name"])}</a>' for x in table if x["slug"] in PAGES and x["slug"] != r["slug"])
+    url = f"{PAGE}{file}.html"
+    desc = f"{low['supplier']} is cheapest at {usd(low['totalUsd'])} delivered in the US, {offers[1]['supplier']} next at {usd(offers[1]['totalUsd'])}. {len(offers)} suppliers compared, with what you keep on Etsy, Shopify and TikTok Shop."
+    data = json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": title, "url": url, "description": desc, "dateModified": today.isoformat(),
+                       "publisher": {"@type": "Organization", "name": "BestPrintOnDemand", "url": SITE}}, ensure_ascii=False).replace("</", "<\\/")
+    return file, f"""<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{html.escape(title)} ({MONTH})</title>
+  <meta name="description" content="{html.escape(desc)}" />
+  <link rel="canonical" href="{url}" />
+  {style}
+  <script type="application/ld+json">{data}</script>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>{html.escape(title)}</h1>
+      <p class="lede">{html.escape(lead)}</p>
+    </header>
+    <main class="card answers">
+      <p>{html.escape(sale)}</p>
+{extra}      <div class="matrix" style="margin-top:16px;">
+        <table>
+          <tr><th>Supplier</th><th class="n">Delivered</th><th class="n">Kept on Etsy</th><th class="n">Kept on Shopify</th><th class="n">Kept on TikTok Shop</th><th class="n">{item}</th><th class="n">US shipping</th></tr>
+{body}
+        </table>
+      </div>
+      <p class="disclosure" style="margin-top:12px;">Some of the links are from our partners. We might earn a commission if you click one.</p>
+      <p style="margin-top:16px;">Prices are for one item on each supplier's free plan, before tax, and are read again every day. Suppliers that do not publish an exact shipping rate are left out.</p>
+      <h3>Try your own price</h3>
+      <p>The <a href="./">free profit calculator</a> does the same sum for 99 products, and <a href="{html.escape(link("/products/" + r["slug"], "product-page"))}">BestPrintOnDemand</a> has sizes, colors, delivery times and prices for the UK, EU, Canada and Australia.</p>
+      <h3>Other bestsellers</h3>
+      <p>{others}</p>
+    </main>
+  </div>
+</body>
+</html>
+"""
+
+
+pages = dict(product_page(r) for r in table if r["slug"] in PAGES)
+
 # --- write -----------------------------------------------------------------------------------------
 page = (ROOT / "docs/index.html").read_text()
 page = between(page, "intro", intro_html)
 page = between(page, "rows", "\n".join(rows_html))
 page = between(page, "answers", answers_html)
 page = between(page, "ld", ld_html)
+page = between(page, "pages", "      <p>" + " · ".join(f'<a href="./{PAGES[r["slug"]][0]}.html">{html.escape(r["name"])}</a>' for r in table if r["slug"] in PAGES) + "</p>")
 readme = (ROOT / "README.md").read_text()
-readme = between(readme, "rows", "\n" + f"Read on {DAY}.\n\n| Product | You charge | Printify | Printful | Gelato | Cheapest | Kept on Etsy | Kept on Shopify | Kept on TikTok Shop |\n| --- | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: |\n" + "\n".join(rows_md) + "\n")
+readme = between(readme, "rows", "\n" + f"Read on {DAY}.\n\n| Product | You charge | Printify | Printful | Gelato | Cheapest | Kept on Etsy | Kept on Shopify | Kept on TikTok Shop |\n| --- | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: |\n" + "\n".join(rows_md) + "\n\nEvery supplier for one product: " + ", ".join(f'[{r["name"]}]({PAGE}{PAGES[r["slug"]][0]}.html)' for r in table if r["slug"] in PAGES) + ".\n")
 # The long tables are the same ones as in benchmark.md, so they are taken from there and never go stale.
 digest = (ROOT / "benchmark.md").read_text()
 first, last = "## Key 2027 Findings", "## Shareable 2027"
@@ -220,9 +303,13 @@ if first in digest and first in readme and last in readme:
     readme = readme[: readme.index(first)] + tables + "\n\n" + readme[readme.index(last):]
 if "\u2014" in page + readme:
     sys.exit("long dash in the output")
+if any("\u2014" in p for p in pages.values()):
+    sys.exit("long dash in a product page")
 (ROOT / "docs/index.html").write_text(page)
+for file, text in pages.items():
+    (ROOT / "docs" / f"{file}.html").write_text(text)
 (ROOT / "README.md").write_text(readme)
 (ROOT / "docs" / CSV_NAME).write_text(buf.getvalue())
 (ROOT / "docs/sitemap.xml").write_text(
-    f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>{PAGE}</loc><lastmod>{today.isoformat()}</lastmod></url>\n</urlset>\n')
+    f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{PAGE}{f}</loc><lastmod>{today.isoformat()}</lastmod></url>\n" for f in ["", *(p + ".html" for p in pages)]) + "</urlset>\n")
 print(f"rebuilt for {DAY}: " + ", ".join(f"{r['short']} {r['best']} {usd(r['three'][r['best']]['totalUsd'])}" for r in table))

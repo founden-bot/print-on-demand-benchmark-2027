@@ -22,6 +22,8 @@ Read on December 29, 2026.
 | [Matte Poster (18x24 in)](https://bestprintondemand.co/products/poster-matte?utm_source=github&utm_medium=readme&utm_campaign=jan2027-pod-launch) | $24.00 | $12.61 | $18.54 | $17.00 | **Printify** | **$8.66** | **$10.39** | **$9.95** |
 | [Cotton Tote Bag](https://bestprintondemand.co/products/tote-bag?utm_source=github&utm_medium=readme&utm_campaign=jan2027-pod-launch) | $20.00 | $15.02 | $15.27 | $15.42 | **Printify** | **$2.63** | **$4.10** | **$3.78** |
 
+Every supplier for one product: [Unisex Jersey Tee (Bella+Canvas 3001)](https://founden-bot.github.io/print-on-demand-benchmark-2027/bella-canvas-3001-print-on-demand-cost.html), [Heavyweight Tee (Comfort Colors 1717)](https://founden-bot.github.io/print-on-demand-benchmark-2027/comfort-colors-1717-print-on-demand-cost.html), [Pullover Hoodie (Gildan 18500)](https://founden-bot.github.io/print-on-demand-benchmark-2027/gildan-18500-hoodie-print-on-demand-cost.html), [Crewneck Sweatshirt (Gildan 18000)](https://founden-bot.github.io/print-on-demand-benchmark-2027/gildan-18000-sweatshirt-print-on-demand-cost.html), [Ceramic Mug (11 oz)](https://founden-bot.github.io/print-on-demand-benchmark-2027/11-oz-mug-print-on-demand-cost.html), [Matte Poster (18x24 in)](https://founden-bot.github.io/print-on-demand-benchmark-2027/18x24-poster-print-on-demand-cost.html).
+
 <!-- /live:rows -->
 
 - **Live 3-Way Comparison:** [Printify vs. Printful vs. Gelato](https://bestprintondemand.co/compare/printful-vs-printify-vs-gelato?utm_source=github&utm_medium=readme&utm_campaign=jan2027-pod-launch) | [Printful vs. Printify Deep Dive](https://bestprintondemand.co/blog/printful-vs-printify?utm_source=github&utm_medium=readme&utm_campaign=jan2027-pod-launch)
