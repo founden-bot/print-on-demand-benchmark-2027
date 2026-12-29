@@ -26,10 +26,12 @@ jobs:
           cp benchmark.json docs/benchmark.json
           mv benchmark.csv.new benchmark.csv
           mv benchmark.md.new benchmark.md
+      - name: Rebuild the page's table and answers from the live prices
+        run: python3 scripts/render_page.py || echo "::warning::A price was missing, so the page keeps its last complete reading"
       - name: Commit when the prices changed
         run: |
           git config user.name "founden-bot"
           git config user.email "founden-bot@users.noreply.github.com"
-          git add benchmark.json docs/benchmark.json benchmark.csv benchmark.md
+          git add benchmark.json docs benchmark.csv benchmark.md README.md
           git diff --cached --quiet || git commit -m "Refresh benchmark ($(date -u +%Y-%m-%d))"
           git push
