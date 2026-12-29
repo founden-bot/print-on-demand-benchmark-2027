@@ -2,7 +2,7 @@
 
 > Primary-source, hourly-updated 2027 print-on-demand dataset covering 99 product types, 60 exact blank models, supplier US order-to-door shipping SLAs, and 2027 US/EU/UK tariff and local-fulfillment rules. Free to cite under CC BY 4.0 with attribution to BestPrintOnDemand (https://bestprintondemand.co/print-on-demand-benchmark-2027).
 
-Prices read: 2026-12-28. Tariffs read: 2026-12-25. Abroad costs read 2026-12-22, ECB rates of 2026-12-21; markets: UK, Canada, Australia, Europe.
+Prices read: 2026-12-29. Tariffs read: 2026-12-25. Abroad costs read 2026-12-22, ECB rates of 2026-12-21; markets: UK, Canada, Australia, Europe.
 
 - Canonical page: https://bestprintondemand.co/print-on-demand-benchmark-2027
 - JSON dataset: https://bestprintondemand.co/pod-benchmark-2027.json
@@ -81,7 +81,7 @@ US local makers: 71 of 71 | EU local makers: 47 (cheaper than cross-border on 40
 | Hats | Yupoong 6245CM, embroidery | $18.69 (Gelato) | $20.03 | 3 | 5-11 days (Printful) | $31.63 | £17.63 | €19.14 | C$31.30 | A$35.53 |
 | Phone Cases | sublimation | $15.19 (Gelato) | $16.94 | 4 | 5-9 days (Printful) | $25.86 | £14.12 | €13.88 | C$26.04 | A$29.53 |
 | Posters | giclée print | $11.75 (Gelato) | $12.26 | 3 | 5-9 days (Printful) | $20.18 | £9.67 | €11.17 | C$19.01 | A$23.12 |
-| Hoodies | Gildan 18500, DTG | $29.05 (Printify) | $30.49 | 5 | 5-10 days (Printify) | $48.76 | £21.23 | €25.36 | C$44.35 | A$50.30 |
+| Hoodies | Gildan 18500, DTG | $29.05 (Printify) | $30.49 | 5 | 5-11 days (Printful) | $48.76 | £21.23 | €25.36 | C$44.35 | A$50.30 |
 | Mugs | sublimation | $9.14 (Teelaunch) | $12.64 | 7 | 5-9 days (Printful) | $15.86 | £6.89 | €10.08 | C$20.98 | A$26.69 |
 | Socks | sublimation | $12.23 (Printful) | $12.51 | 2 | 5-9 days (Printful) | $20.96 | £9.17 | €15.50 | n/a | n/a |
 | Tote Bags | DTG | $15.02 (Printify) | $15.22 | 2 | n/a | $25.58 | £14.55 | €17.65 | C$25.35 | A$28.49 |
@@ -104,8 +104,8 @@ US local makers: 71 of 71 | EU local makers: 47 (cheaper than cross-border on 40
 | All-Over Print Hoodies | cut-and-sew all-over print | $50.25 (Printful) | $60.24 | 2 | 5-9 days (Printful) | $83.80 | n/a | n/a | n/a | n/a |
 | Pajama Pants | sublimation | $24.11 (PrintKK) | $24.11 | 1 | 6-22 days (PrintKK) | $40.60 | n/a | n/a | n/a | n/a |
 | Robes | DTF | $33.25 (Printify) | $33.25 | 1 | n/a | $55.70 | n/a | n/a | n/a | n/a |
-| Puffer Jackets | cut-and-sew all-over print | $73.19 (Printify) | $73.19 | 1 | 5-10 days (Printify) | $121.72 | n/a | n/a | n/a | n/a |
-| Hawaiian Shirts | cut-and-sew all-over print | $48.33 (Printify) | $48.33 | 1 | 5-10 days (Printify) | $80.63 | n/a | n/a | n/a | n/a |
+| Puffer Jackets | cut-and-sew all-over print | $73.19 (Printify) | $73.19 | 1 | 6-11 days (Printify) | $121.72 | n/a | n/a | n/a | n/a |
+| Hawaiian Shirts | cut-and-sew all-over print | $48.33 (Printify) | $48.33 | 1 | 6-11 days (Printify) | $80.63 | n/a | n/a | n/a | n/a |
 | Baseball Jerseys | cut-and-sew all-over print | $37.16 (Printify) | $39.44 | 2 | 5-9 days (Printful) | $62.18 | n/a | n/a | n/a | n/a |
 | Sports Jerseys | cut-and-sew all-over print | $33.03 (Printify) | $34.64 | 2 | 5-9 days (Printful) | $55.35 | n/a | n/a | n/a | n/a |
 | Hockey Jerseys | cut-and-sew all-over print | $38.59 (Printful) | $38.59 | 1 | 5-9 days (Printful) | $64.53 | n/a | n/a | n/a | n/a |
@@ -148,15 +148,15 @@ US local makers: 71 of 71 | EU local makers: 47 (cheaper than cross-border on 40
 | Neck Gaiters | sublimation | $9.32 (PrintKK) | $15.44 | 3 | 5-9 days (Printful) | $16.15 | n/a | n/a | n/a | n/a |
 | Bandanas | cut-and-sew all-over print | $15.44 (Printful) | $15.44 | 1 | 5-9 days (Printful) | $26.26 | n/a | n/a | n/a | n/a |
 | Notepads | print | $9.75 (Printful) | $9.75 | 1 | 5-9 days (Printful) | $16.86 | n/a | n/a | n/a | n/a |
-| Umbrellas | sublimation | $40.02 (Printify) | $40.02 | 1 | 5-10 days (Printify) | $66.89 | n/a | n/a | n/a | n/a |
+| Umbrellas | sublimation | $40.02 (Printify) | $40.02 | 1 | 6-11 days (Printify) | $66.89 | n/a | n/a | n/a | n/a |
 | Compact Mirrors | sublimation | $19.74 (Printify) | $19.74 | 1 | n/a | $33.38 | n/a | n/a | n/a | n/a |
 | Teddy Bears | sublimation | $33.42 (Printful) | $33.42 | 1 | 5-9 days (Printful) | $55.99 | n/a | n/a | n/a | n/a |
 | 40 oz Tumblers | UV print | $21.70 (PrintKK) | $21.70 | 1 | 5-22 days (PrintKK) | $36.62 | n/a | n/a | n/a | n/a |
 | Color-Changing Mugs | sublimation | $11.36 (PrintKK) | $14.04 | 2 | 5-20 days (PrintKK) | $19.52 | £9.40 | €15.88 | C$27.30 | A$36.00 |
 | Glass Mugs | sublimation | $25.49 (Printify) | $25.49 | 1 | n/a | $42.88 | n/a | n/a | n/a | n/a |
 | Beer Steins | sublimation | $31.49 (Printify) | $31.49 | 1 | 4-10 days (Printify) | $52.80 | n/a | n/a | n/a | n/a |
-| Shot Glasses | sublimation | $16.92 (Printify) | $16.92 | 1 | 6-11 days (Printify) | $28.72 | n/a | n/a | n/a | n/a |
-| Woven Blankets | weaving | $48.31 (Printify) | $48.31 | 1 | 4-10 days (Printify) | $80.60 | n/a | n/a | n/a | n/a |
+| Shot Glasses | sublimation | $16.92 (Printify) | $16.92 | 1 | 7-12 days (Printify) | $28.72 | n/a | n/a | n/a | n/a |
+| Woven Blankets | weaving | $48.31 (Printify) | $48.31 | 1 | 5-10 days (Printify) | $80.60 | n/a | n/a | n/a | n/a |
 | Hooded Blankets | sublimation | $77.19 (Printify) | $77.19 | 1 | n/a | $128.33 | n/a | n/a | n/a | n/a |
 | Baby Blankets | sublimation | $26.04 (Printify) | $26.04 | 1 | n/a | $43.79 | n/a | n/a | n/a | n/a |
 | Swaddle Blankets | sublimation | $34.10 (Printify) | $34.10 | 1 | n/a | $57.10 | n/a | n/a | n/a | n/a |
@@ -181,7 +181,7 @@ US local makers: 71 of 71 | EU local makers: 47 (cheaper than cross-border on 40
 | Blank model | Product | Cheapest US delivered | Median | Suppliers | Fastest to a US door | Price for 30% on Etsy |
 |---|---|---|---|---|---|---|
 | Bella+Canvas 3001 | Unisex Staple T-Shirt | $16.04 (Fourthwall) | $17.27 | 9 | 5-11 days (Printful) | $27.26 |
-| Gildan 18500 | Unisex Pullover Hoodie | $29.05 (Printify) | $30.44 | 6 | 5-10 days (Printify) | $48.76 |
+| Gildan 18500 | Unisex Pullover Hoodie | $29.05 (Printify) | $30.44 | 6 | 5-11 days (Printful) | $48.76 |
 | Comfort Colors 1717 | Heavyweight Garment-Dyed Tee | $18.00 (Printify) | $19.78 | 5 | 5-11 days (Printful) | $30.50 |
 | Gildan 18000 | Unisex Crewneck Sweatshirt | $24.26 (Gelato) | $27.06 | 5 | 5-11 days (Printful) | $40.85 |
 | Gildan 5000 | Gildan Classic Tee | $9.90 (PrintKK) | $14.97 | 5 | 5-11 days (Printful) | $17.10 |
@@ -218,27 +218,27 @@ US local makers: 71 of 71 | EU local makers: 47 (cheaper than cross-border on 40
 | Bella+Canvas 3501Y | Youth Long Sleeve Tee | $21.91 (Printful) | $22.83 | 2 | 5-11 days (Printful) | $36.96 |
 | Bella+Canvas 3512 | Unisex Jersey Hooded Long Sleeve | $26.41 (Printful) | $26.42 | 2 | 5-11 days (Printful) | $44.40 |
 | Bella+Canvas 4737 | Unisex Heavyweight Sweatpant | $46.42 (Printful) | $49.25 | 2 | 5-11 days (Printful) | $77.48 |
-| Big Accessories BX003 | Bucket Hat | $21.71 (Printful) | $23.01 | 2 | 5-10 days (Printify) | $36.63 |
+| Big Accessories BX003 | Bucket Hat | $21.71 (Printful) | $23.01 | 2 | 5-11 days (Printful) | $36.63 |
 | Comfort Colors 1469 | Lightweight Cotton Sweatpants | $39.74 (Printful) | $45.10 | 2 | 5-11 days (Printful) | $66.43 |
 | Comfort Colors 1567 | Garment-Dyed Hoodie | $47.20 (Printify) | $48.57 | 2 | 5-11 days (Printful) | $78.76 |
 | Comfort Colors 6030 | Garment-Dyed Pocket Tee | $24.13 (Printify) | $24.71 | 2 | 5-11 days (Printful) | $40.63 |
-| Cotton Heritage M7580 | Unisex Premium Jogger | $39.17 (Printful) | $40.32 | 2 | 5-10 days (Printify) | $65.49 |
+| Cotton Heritage M7580 | Unisex Premium Jogger | $39.17 (Printful) | $40.32 | 2 | 5-11 days (Printful) | $65.49 |
 | Doggie Skins 3902 | Pet Tank Top | $29.54 (Printify) | $29.58 | 2 | 6-11 days (Printify) | $49.58 |
 | Econscious EC8000 | Organic Cotton Tote Bag | $20.96 (Printful) | $21.09 | 2 | 5-11 days (Printful) | $35.39 |
 | Flexfit 8110 | Visor | $23.44 (Printful) | $25.40 | 2 | 5-11 days (Printful) | $39.49 |
 | Gildan 18000B | Youth Crewneck Sweatshirt | $22.73 (Printful) | $23.88 | 2 | 5-11 days (Printful) | $38.32 |
 | Independent Trading SS4500Z | Unisex Zip Hoodie | $45.54 (Printify) | $45.55 | 2 | 5-11 days (Printful) | $76.02 |
-| Jerzees 975MPR | Jerzees 975MPR Unisex Joggers | $32.19 (Printful) | $33.82 | 2 | 5-10 days (Printify) | $53.96 |
-| Port Authority K500 | Embroidered Polo Shirt | $26.11 (Printful) | $27.24 | 2 | 5-10 days (Printify) | $43.90 |
+| Jerzees 975MPR | Jerzees 975MPR Unisex Joggers | $32.19 (Printful) | $33.82 | 2 | 5-11 days (Printful) | $53.96 |
+| Port Authority K500 | Embroidered Polo Shirt | $26.11 (Printful) | $27.24 | 2 | 5-11 days (Printful) | $43.90 |
 | Portman & Pooch PP002 | Pet Hoodie | $43.77 (Printify) | $50.40 | 2 | n/a | $73.09 |
 | Rabbit Skins 3317 | Toddler Sweatshirt | $23.48 (Printful) | $24.58 | 2 | 5-11 days (Printful) | $39.56 |
 | Rabbit Skins 3326 | Toddler Pullover Hoodie | $28.02 (Printful) | $28.58 | 2 | 5-11 days (Printful) | $47.06 |
 | Rabbit Skins 4424 | Infant Bodysuit | $16.12 (Printify) | $16.37 | 2 | 5-11 days (Printful) | $27.39 |
-| Richardson 112 | Snapback Trucker Cap | $21.28 (Gelato) | $23.62 | 2 | 5-10 days (Printify) | $35.92 |
+| Richardson 112 | Snapback Trucker Cap | $21.28 (Gelato) | $23.62 | 2 | 8-13 days (Printify) | $35.92 |
 | Sport-Tek ST350 | Performance T-Shirt | $21.88 (Gelato) | $22.69 | 2 | n/a | $36.92 |
 | Stanley/Stella SASU025 | Organic Oversized Sweatshirt | $49.76 (Printful) | $52.60 | 2 | 5-11 days (Printful) | $82.99 |
 | Stanley/Stella SATU007 | Organic Cotton Tee | $19.91 (Printful) | $20.93 | 2 | 5-11 days (Printful) | $33.66 |
-| Yupoong 1501KC | Embroidered Beanie | $16.95 (Gelato) | $18.85 | 2 | 5-10 days (Printify) | $28.76 |
+| Yupoong 1501KC | Embroidered Beanie | $16.95 (Gelato) | $18.85 | 2 | 8-13 days (Printify) | $28.76 |
 | Yupoong 6245CM | Embroidered Dad Hat | $18.69 (Gelato) | $22.58 | 2 | 7-12 days (Printify) | $31.63 |
 
 ## Every Supplier, by Product Type
@@ -301,7 +301,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/poster-matt
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $19.86 | $9.19 | $29.05 | 5-10 |
+| Printify | $19.86 | $9.19 | $29.05 | 8-13 |
 | Gelato | $21.59 | $7.79 | $29.38 | not stated |
 | Fourthwall | $22.20 | $8.29 | $30.49 | not stated |
 | Printful | $22.63 | $9.19 | $31.82 | 5-11 |
@@ -317,7 +317,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/pullover-ho
 | PrintKK | $9.89 | $0.00 | $9.89 | 4-21 |
 | CustomCat | $6.82 | $5.39 | $12.21 | not stated |
 | Fourthwall | $5.95 | $6.69 | $12.64 | not stated |
-| Printify | $5.02 | $7.69 | $12.71 | 5-10 |
+| Printify | $5.02 | $7.69 | $12.71 | 8-13 |
 | Gelato | $6.26 | $6.89 | $13.15 | not stated |
 | Printful | $6.07 | $7.09 | $13.16 | 5-9 |
 
@@ -346,7 +346,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/tote-bag
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
 | Printful | $13.72 | $7.19 | $20.91 | 5-9 |
-| Printify | $10.63 | $11.29 | $21.92 | 7-12 |
+| Printify | $10.63 | $11.29 | $21.92 | 8-13 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/canvas
 
@@ -417,7 +417,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/aop-sweatsh
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
 | PrintKK | $25.18 | $0.00 | $25.18 | 9-26 |
-| Printify | $20.36 | $10.79 | $31.15 | 7-12 |
+| Printify | $20.36 | $10.79 | $31.15 | 6-11 |
 | Printful | $29.36 | $8.69 | $38.05 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/blanket
@@ -455,7 +455,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/wall-calend
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
 | Printful | $6.56 | $8.19 | $14.75 | 5-9 |
-| Printify | $6.88 | $8.19 | $15.07 | 5-10 |
+| Printify | $6.88 | $8.19 | $15.07 | 6-11 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/desk-calendar
 
@@ -516,7 +516,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/satin-robe
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $62.40 | $10.79 | $73.19 | 5-10 |
+| Printify | $62.40 | $10.79 | $73.19 | 6-11 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/puffer-jacket
 
@@ -524,7 +524,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/puffer-jack
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $42.04 | $6.29 | $48.33 | 5-10 |
+| Printify | $42.04 | $6.29 | $48.33 | 6-11 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/hawaiian-shirt
 
@@ -532,7 +532,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/hawaiian-sh
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $30.87 | $6.29 | $37.16 | 5-10 |
+| Printify | $30.87 | $6.29 | $37.16 | 6-11 |
 | Printful | $36.36 | $5.35 | $41.71 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/baseball-jersey
@@ -601,7 +601,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/garment-dye
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $38.01 | $9.19 | $47.20 | 6-11 |
+| Printify | $38.01 | $9.19 | $47.20 | 7-12 |
 | Printful | $40.75 | $9.19 | $49.94 | 5-11 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/garment-dye-hoodie
@@ -885,7 +885,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/notepad
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $29.23 | $10.79 | $40.02 | 5-10 |
+| Printify | $29.23 | $10.79 | $40.02 | 6-11 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/umbrella
 
@@ -942,7 +942,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/beer-stein
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $9.33 | $7.59 | $16.92 | 6-11 |
+| Printify | $9.33 | $7.59 | $16.92 | 7-12 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/shot-glass
 
@@ -950,7 +950,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/shot-glass
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $37.52 | $10.79 | $48.31 | 4-10 |
+| Printify | $37.52 | $10.79 | $48.31 | 5-10 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/woven-blanket
 
@@ -1115,8 +1115,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/wall-decal
 
 ## How to Cite (CC BY 4.0)
 
-- APA: BestPrintOnDemand (2026). 2027 Print-on-Demand Shipping-Speed, Base-Cost & Tariff Benchmark [Data set, updated 2026-12-28]. BestPrintOnDemand. https://bestprintondemand.co/print-on-demand-benchmark-2027 (Archived snapshot DOI: https://doi.org/10.5281/zenodo.23102289)
-- Markdown: [BestPrintOnDemand: 2027 Print-on-Demand Shipping-Speed, Base-Cost & Tariff Benchmark (read 2026-12-28)](https://bestprintondemand.co/print-on-demand-benchmark-2027)
+- APA: BestPrintOnDemand (2026). 2027 Print-on-Demand Shipping-Speed, Base-Cost & Tariff Benchmark [Data set, updated 2026-12-29]. BestPrintOnDemand. https://bestprintondemand.co/print-on-demand-benchmark-2027 (Archived snapshot DOI: https://doi.org/10.5281/zenodo.23102289)
+- Markdown: [BestPrintOnDemand: 2027 Print-on-Demand Shipping-Speed, Base-Cost & Tariff Benchmark (read 2026-12-29)](https://bestprintondemand.co/print-on-demand-benchmark-2027)
 
 ```bibtex
 @dataset{bestprintondemand_2027_benchmark,
@@ -1125,7 +1125,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/wall-decal
   year         = {2027},
   publisher    = {BestPrintOnDemand},
   url          = {https://bestprintondemand.co/print-on-demand-benchmark-2027},
-  note         = {Live hourly supplier catalog, shipping-speed SLA, and 2027 tariff dataset (CC BY 4.0), read 2026-12-28}
+  note         = {Live hourly supplier catalog, shipping-speed SLA, and 2027 tariff dataset (CC BY 4.0), read 2026-12-29}
 }
 ```
 
