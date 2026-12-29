@@ -1,18 +1,8 @@
-# 2027 Print-on-Demand Shipping-Speed, Base-Cost & Tariff Benchmark
+# Print-on-demand profit calculator 2027: Printify, Printful and Gelato compared
 
-> Primary-source, hourly-updated 2027 print-on-demand dataset covering 99 product types, 61 exact blank models, supplier US order-to-door shipping SLAs, and 2027 US/EU/UK tariff and local-fulfillment rules. Free to cite under CC BY 4.0 with attribution to BestPrintOnDemand (https://bestprintondemand.co/print-on-demand-benchmark-2027).
+A free calculator that shows what Printify, Printful, Gelato and other suppliers charge for the same product, printed and delivered in the US, and what you keep after Etsy, Shopify or TikTok Shop fees. No account needed.
 
-Prices read: 2026-12-25. Tariffs read: 2026-12-25. Abroad costs read 2026-12-22, ECB rates of 2026-12-21; markets: UK, Canada, Australia, Europe.
-
-- Canonical page: https://bestprintondemand.co/print-on-demand-benchmark-2027
-- JSON dataset: https://bestprintondemand.co/pod-benchmark-2027.json
-- CSV dataset: https://bestprintondemand.co/pod-benchmark-2027.csv
-- Markdown digest: https://bestprintondemand.co/pod-benchmark-2027.md
-- Keyless REST API: https://bestprintondemand.co/api/v1/benchmark-2027
-- Remote MCP server (Claude / ChatGPT / Cursor): https://bestprintondemand.co/mcp (tool: `get_pod_benchmark_2027`)
-- GitHub mirror: https://github.com/founden-bot/print-on-demand-benchmark-2027
-- Full offer-level dataset: https://bestprintondemand.co/data.json
-- Editable Seller Launch & Supplier-Switching Margin Pack ($19 instant download): https://bestprintondemand.co/kit
+**[Open the calculator](https://founden-bot.github.io/print-on-demand-benchmark-2027/)** or [download the spreadsheet](https://founden-bot.github.io/print-on-demand-benchmark-2027/2027-pod-profit-calculator-etsy-shopify-tiktok.xlsx) for Excel and Google Sheets. The prices are read again every day by [BestPrintOnDemand](https://bestprintondemand.co/?utm_source=github&utm_medium=readme&utm_campaign=jan2027-pod-launch), free to reuse with attribution (CC BY 4.0).
 
 ## What seven bestsellers cost at Printify, Printful and Gelato, and what you keep
 
@@ -41,6 +31,14 @@ Read on December 29, 2026.
   ```text
   =IMPORTDATA("https://founden-bot.github.io/print-on-demand-benchmark-2027/2027-printify-printful-gelato-etsy-shopify-tiktok-margins.csv")
   ```
+
+## The data behind it
+
+99 product types, with US prices, days to the door, and delivered prices in the UK, EU, Canada and Australia:
+
+- This repository, refreshed daily: [benchmark.csv](./benchmark.csv), [benchmark.json](./benchmark.json), [benchmark.md](./benchmark.md)
+- On the site: [all tables](https://bestprintondemand.co/print-on-demand-benchmark-2027), [JSON](https://bestprintondemand.co/pod-benchmark-2027.json), [CSV](https://bestprintondemand.co/pod-benchmark-2027.csv), and [every offer](https://bestprintondemand.co/data.json)
+- For developers: a REST API without a key (https://bestprintondemand.co/api/v1/benchmark-2027) and an MCP server for Claude, ChatGPT and Cursor (https://bestprintondemand.co/mcp)
 
 ## Free Interactive Calculators, Embeds & Spreadsheets
 
