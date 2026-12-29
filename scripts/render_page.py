@@ -211,6 +211,11 @@ page = between(page, "answers", answers_html)
 page = between(page, "ld", ld_html)
 readme = (ROOT / "README.md").read_text()
 readme = between(readme, "rows", "\n" + f"Read on {DAY}.\n\n| Product | You charge | Printify | Printful | Gelato | Cheapest | Kept on Etsy | Kept on Shopify | Kept on TikTok Shop |\n| --- | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: |\n" + "\n".join(rows_md) + "\n")
+# The long tables are the same ones as in benchmark.md, so they are taken from there and never go stale.
+digest = (ROOT / "benchmark.md").read_text()
+first, last = "## Key 2027 Findings", "## Shareable 2027"
+if first in digest and first in readme and last in readme:
+    readme = readme[: readme.index(first)] + digest[digest.index(first):].rstrip() + "\n\n" + readme[readme.index(last):]
 if "\u2014" in page + readme:
     sys.exit("long dash in the output")
 (ROOT / "docs/index.html").write_text(page)
