@@ -686,6 +686,9 @@
       const sorted = [...row.suppliers].sort((a, b) => a.deliveredUsd - b.deliveredUsd);
       const list = sorted.some(joins) ? sorted.filter(joins) : sorted;
       const left = sorted.filter((s) => !list.includes(s)).map((s) => s.supplier);
+      const note = left.length ? `Not ranked here, because we found no connection to this shop: ${left.join(", ")}.`
+        : !shop ? "Check that the supplier connects to your shop before you sign up."
+        : !sorted.some(joins) ? "We found no direct connection to this shop, so you would enter each order by hand." : "";
       const best = list[0];
       const bestNet = retail - fee - best.deliveredUsd;
       const bestMargin = retail > 0 ? (bestNet / retail) * 100 : 0;
@@ -722,7 +725,7 @@
             </div>
           </div>
         `;
-      }).join("") + (left.length ? `<p class="disclosure" style="padding:12px 14px;">Not ranked here, because we found no connection to this shop: ${esc(left.join(", "))}.</p>` : "");
+      }).join("") + (note ? `<p class="disclosure" style="padding:12px 14px;">${esc(note)}</p>` : "");
     }
 
     function renderTariff() {
