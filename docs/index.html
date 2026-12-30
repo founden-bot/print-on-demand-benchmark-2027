@@ -697,7 +697,7 @@
       }
       if (channel === "tiktok") return rate(600);
       if (channel === "shopify" || channel === "own") return rate(290) + 30;
-      return rate(950) + 45 + rate(channel === "etsy15" ? 1500 : channel === "etsy12" ? 1200 : 0);
+      return rate(950) + 45 + Math.min(10000, rate(channel === "etsy15" ? 1500 : channel === "etsy12" ? 1200 : 0));
     };
 
     function priceFor30(cost, channel, category) {
@@ -779,7 +779,7 @@
           ? fmtUsd(s.baseUsd) + " item + " + fmtUsd(s.shippingUsd) + " US shipping = " + fmtUsd(s.deliveredUsd)
           : fmtUsd(s.deliveredUsd) + " US delivered";
         const days = s.daysToDoor ? " · " + s.daysToDoor.min + "-" + s.daysToDoor.max + "d to door" : "";
-        const cost = (s.size || s.method ? (s.size || s.method) + " · " : "") + detail + days;
+        const cost = [s.size, s.method, detail + days].filter(Boolean).join(" · ");
         const label = view ? "Check profit" : "Check cost";
         return '<div class="row' + (idx ? "" : " best") + '"><div class="row-main">' +
           '<p class="row-title">' + esc(s.supplier) + (idx ? "" : '<span class="badge">Lowest cost</span>') + '</p>' +
@@ -793,7 +793,7 @@
       else {
         if (left.length) notice("No direct shop connection listed for " + left.join(", ") + ".");
         if (fee == null) notice("We don’t have a verified Amazon fee for this category. The figures above are delivery-inclusive costs only.");
-        else if (!view) notice("Profit here includes the Offsite Ads fee. The comparison opens on delivered costs only.");
+        else if (!view) notice("Profit here includes the Offsite Ads fee, capped at $100 per order. The comparison opens on delivered costs only.");
         if (!shop) notice("Confirm that the printer connects to your store before signing up.");
       }
     }

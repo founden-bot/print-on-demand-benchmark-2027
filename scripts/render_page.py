@@ -508,11 +508,11 @@ kit_rows = [
 file, text = answer_page(
     "january-2027-pod-launch-kit",
     f"Free January 2027 print-on-demand profit sheet and launch kit ({MONTH})",
-    "Download the six-tab profit workbook and the three-page shipping reference. Both use the starting poster size (8×10 in). The table below prices the larger 18×24 in poster.",
+    "Download the six-tab profit workbook and the three-page shipping reference. The workbook uses an 8×10 in poster. The PDF compares that size with the 18×24 in poster priced below.",
     [
         f"Open a product to check its printed price and US shipping separately. We read these totals on {DAY}.",
         rows_of(["Product", "Printify landed", "Printful landed", "Gelato landed", "Cheapest landed"], kit_rows),
-        "      <ul><li><strong>6-tab Profit Workbook (.xlsx):</strong> interactive SKU and channel calculator, 11-SKU US landed matrix, shipping-margin traps, Etsy/Shopify/TikTok Shop fee schedule, and Printify Premium break-even analysis (<a href=\"./BestPrintOnDemand-2027-POD-Profit-Sheet.xlsx\">Download .xlsx</a>).</li><li><strong>3-page Visual Reference (.pdf):</strong> print-ready unit-economics and shipping-split summary for Q1 store launches (<a href=\"./BestPrintOnDemand-2027-POD-Unit-Economics-Reference.pdf\">Download .pdf</a>).</li></ul>",
+        "      <ul><li><strong>6-tab Profit Workbook (.xlsx):</strong> interactive SKU and channel calculator, 11-SKU US landed matrix, shipping-margin traps, Etsy/Shopify/TikTok Shop fee schedule, and Printify Premium break-even analysis (<a href=\"./BestPrintOnDemand-2027-POD-Profit-Sheet.xlsx\">Download .xlsx</a>).</li><li><strong>3-page Visual Reference (.pdf):</strong> US delivered prices, profit by poster size and the order counts that cover Printify Premium with monthly or annual billing (<a href=\"./BestPrintOnDemand-2027-POD-Unit-Economics-Reference.pdf\">Download .pdf</a>).</li></ul>",
         "Need live quotes refreshed daily across 99+ products, UK/EU/CA/AU fulfillment, or multi-item Etsy combined shipping? Open the live calculators below.",
     ],
     [
