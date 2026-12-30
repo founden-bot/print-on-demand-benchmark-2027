@@ -10,7 +10,7 @@ Each supplier price is one item on the free plan, printed and delivered in the U
 
 <!-- live:rows -->
 
-Read on December 29, 2026.
+Read on December 30, 2026.
 
 | Product | You charge | Printify | Printful | Gelato | Cheapest | Kept on Etsy | Kept on Shopify | Kept on TikTok Shop |
 | --- | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: |
@@ -24,7 +24,7 @@ Read on December 29, 2026.
 
 Every supplier for one product: [Unisex Jersey Tee (Bella+Canvas 3001)](https://founden-bot.github.io/print-on-demand-benchmark-2027/bella-canvas-3001-print-on-demand-cost.html), [Heavyweight Tee (Comfort Colors 1717)](https://founden-bot.github.io/print-on-demand-benchmark-2027/comfort-colors-1717-print-on-demand-cost.html), [Pullover Hoodie (Gildan 18500)](https://founden-bot.github.io/print-on-demand-benchmark-2027/gildan-18500-hoodie-print-on-demand-cost.html), [Crewneck Sweatshirt (Gildan 18000)](https://founden-bot.github.io/print-on-demand-benchmark-2027/gildan-18000-sweatshirt-print-on-demand-cost.html), [Ceramic Mug (11 oz)](https://founden-bot.github.io/print-on-demand-benchmark-2027/11-oz-mug-print-on-demand-cost.html), [Matte Poster (18x24 in)](https://founden-bot.github.io/print-on-demand-benchmark-2027/18x24-poster-print-on-demand-cost.html).
 
-For sellers starting out: [Order deadlines for Valentine's Day 2027](https://founden-bot.github.io/print-on-demand-benchmark-2027/print-on-demand-order-deadlines.html), [Is Printify Premium worth it?](https://founden-bot.github.io/print-on-demand-benchmark-2027/is-printify-premium-worth-it.html), [Profit on TikTok Shop](https://founden-bot.github.io/print-on-demand-benchmark-2027/tiktok-shop-print-on-demand-profit.html), [What it costs to start](https://founden-bot.github.io/print-on-demand-benchmark-2027/cost-to-start-a-print-on-demand-store.html).
+For sellers starting out: [Order deadlines for Valentine's Day 2027](https://founden-bot.github.io/print-on-demand-benchmark-2027/print-on-demand-order-deadlines.html), [Is Printify Premium worth it?](https://founden-bot.github.io/print-on-demand-benchmark-2027/is-printify-premium-worth-it.html), [Profit on TikTok Shop](https://founden-bot.github.io/print-on-demand-benchmark-2027/tiktok-shop-print-on-demand-profit.html), [What it costs to start](https://founden-bot.github.io/print-on-demand-benchmark-2027/cost-to-start-a-print-on-demand-store.html), [Etsy vs Shopify profit](https://founden-bot.github.io/print-on-demand-benchmark-2027/etsy-vs-shopify-print-on-demand-profit-2027.html), [Free 2027 profit sheet & kit](https://founden-bot.github.io/print-on-demand-benchmark-2027/january-2027-pod-launch-kit.html).
 
 <!-- /live:rows -->
 
@@ -55,7 +55,7 @@ Use this open 2027 dataset directly inside your seller workflow or website:
 
 ## Key 2027 Findings (Quotable Summary)
 
-- US Unisex T-shirt (Bella+Canvas 3001, DTG): cheapest like-for-like delivered total is $16.04 at Fourthwall (median $17.27, spread $7.95 across 7 suppliers; Etsy list price for 30% net margin is $27.26).
+- US Unisex T-shirt (Bella+Canvas 3001, DTG): cheapest like-for-like delivered total is $16.04 at Fourthwall (median $17.27, spread $6.51 across 7 suppliers; Etsy list price for 30% net margin is $27.26).
 - US Pullover Hoodie (Gildan 18500, DTG): cheapest like-for-like delivered total is $29.05 at Printify (median $30.49, spread $6.74).
 - US 11oz Ceramic Mug (sublimation): cheapest delivered total is $9.14 at Teelaunch (median $12.64).
 - Exact blank benchmark (60 models compared across 2+ suppliers): Comfort Colors 1717 starts at $18.00 US delivered via Printify (median $19.78, spread $2.95).
@@ -68,7 +68,7 @@ Use this open 2027 dataset directly inside your seller workflow or website:
 |---|---|---|---|---|---|---|
 | Printify | US print providers (Printify Choice) | included in quote | 2-5 | n/a | 2-3 | business days |
 | Printful | US in-house facilities (NC, TX, CA) | 2-7 | 3-4 | 5-11 | 3-10 | business days |
-| Gelato | US local partner network | included in quote | included in quote | 10-14 | 7-8 | calendar days |
+| Gelato | US local partner network | included in quote | included in quote | 12-14 | 7-8 | calendar days |
 | Tapstitch | Los Angeles, CA (US-made streetwear line) | 1-2 | 3-5 | 4-7 | 4-7 | days |
 | PrintKK (US-made) | Pomona, CA (Made in USA range) | 1-3 | 3-15 | 4-18 | 4-18 | business days |
 

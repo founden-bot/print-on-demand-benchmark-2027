@@ -392,18 +392,24 @@ if gifts:
     ANSWERS[file] = f"Order deadlines for {name}"
 
 # 2. from how many orders a paid plan pays
-PLANS = [("printify-premium", "Printify Premium"), ("printful-growth", "Printful Growth"), ("gelato-plus", "Gelato+")]
+PLANS = [("printify", "Printify Premium"), ("printful", "Printful Growth"), ("gelato", "Gelato+")]
 ITEMS = [("unisex-tee", "T-shirts", "Bella+Canvas 3001"), ("pullover-hoodie", "Hoodies", "Gildan 18500"), ("mug-11oz", "Mugs", "11 oz")]
-plan = {(s, c): {p["id"]: p for p in get("subscription-roi", sku=s, monthly_orders=30, billing_cycle=c)["plans"]} for s, _, _ in ITEMS for c in ("annual", "monthly")}
-pp = "printify-premium"
+plan = {(s, c): {p["supplier"]: p for p in get("subscription-roi", sku=s, monthly_orders=30, billing_cycle=c)["plans"]} for s, _, _ in ITEMS for c in ("annual", "monthly")}
+pp = "printify"
 year, month = plan["unisex-tee", "annual"][pp], plan["unisex-tee", "monthly"][pp]
+def be_cell(p):
+    if p.get("breakEvenItemsPerMonth") is not None:
+        return str(p["breakEvenItemsPerMonth"])
+    if p.get("neededUsdPerItem") is not None:
+        return f"needs {usd(p['neededUsdPerItem'])}/item"
+    return "n/a"
 file, text = answer_page("is-printify-premium-worth-it", f"Is Printify Premium worth it in {today.year if today.month < 12 else today.year + 1}? From how many orders a month",
-    f"Yes, from about {year['breakEvenOrdersPerMonth']} T-shirt orders a month on the yearly plan ({usd(year['monthlyFeeUsd'])} a month), or {month['breakEvenOrdersPerMonth']} on the monthly plan ({usd(month['monthlyFeeUsd'])}). Below that, the free plan costs you less.",
-    [f"Premium takes up to 20% off the product, not the shipping. On a Bella+Canvas 3001 that is {usd(year['savingsPerOrderUsd'])} an order. The table counts the full 20%; some products get less, so check the price of yours in Printify first.",
-     rows_of(["Orders a month to break even", "Yearly plan", "Monthly plan", "Saved per order"], [[f"{n} ({b})", str(plan[s, "annual"][pp]["breakEvenOrdersPerMonth"]), str(plan[s, "monthly"][pp]["breakEvenOrdersPerMonth"]), usd(plan[s, "annual"][pp]["savingsPerOrderUsd"])] for s, n, b in ITEMS]),
+    f"Yes, from about {year['breakEvenItemsPerMonth']} T-shirt orders a month on the yearly plan ({usd(year['feeUsdPerMonth'])} a month), or {month['breakEvenItemsPerMonth']} on the monthly plan ({usd(month['feeUsdPerMonth'])}). Below that, the free plan costs you less.",
+    [f"Premium takes up to 20% off the product, not the shipping. On a Bella+Canvas 3001 that is {usd(year['savingUsdPerItem'])} an order. The table counts the full 20%; some products get less, so check the price of yours in Printify first.",
+     rows_of(["Orders a month to break even", "Yearly plan", "Monthly plan", "Saved per order"], [[f"{n} ({b})", be_cell(plan[s, "annual"][pp]), be_cell(plan[s, "monthly"][pp]), usd(plan[s, "annual"][pp]["savingUsdPerItem"])] for s, n, b in ITEMS]),
      "      <h3>Printful Growth and Gelato+ on the same products</h3>",
-     rows_of(["Orders a month to break even", *[n for _, n in PLANS]], [[f"{n}, yearly plan" if c == "annual" else f"{n}, monthly plan"] + [str(plan[s, c][i]["breakEvenOrdersPerMonth"]) for i, _ in PLANS] for s, n, _ in ITEMS for c in ("annual", "monthly")]),
-     f"Printful Growth has one price, {usd(plan['unisex-tee', 'annual']['printful-growth']['monthlyFeeUsd'])} a month, and is free for a year once you have ordered $12,000 in 12 months. Gelato+ costs {usd(plan['unisex-tee', 'annual']['gelato-plus']['monthlyFeeUsd'])} a month paid yearly or {usd(plan['unisex-tee', 'monthly']['gelato-plus']['monthlyFeeUsd'])} paid monthly. Prices of {DAY}."],
+     rows_of(["Orders a month to break even", *[n for _, n in PLANS]], [[f"{n}, yearly plan" if c == "annual" else f"{n}, monthly plan"] + [be_cell(plan[s, c][i]) for i, _ in PLANS] for s, n, _ in ITEMS for c in ("annual", "monthly")]),
+     f"Printful Growth has one price, {usd(plan['unisex-tee', 'annual']['printful']['feeUsdPerMonth'])} a month, and is free for a year once you have ordered $12,000 in 12 months. Gelato+ costs {usd(plan['unisex-tee', 'annual']['gelato']['feeUsdPerMonth'])} a month paid yearly or {usd(plan['unisex-tee', 'monthly']['gelato']['feeUsdPerMonth'])} paid monthly. Prices of {DAY}."],
     [("/suppliers/printify", "Printify prices and shipping"), ("/blog/printful-vs-printify", "Printful or Printify")])
 pages[file] = text
 ANSWERS[file] = "Is Printify Premium worth it?"
@@ -440,6 +446,79 @@ file, text = answer_page("cost-to-start-a-print-on-demand-store", f"How much doe
     [("/print-on-demand-business-plan", "Free business plan in Word, PDF and Excel"), ("/etsy-vs-shopify-print-on-demand", "Etsy or Shopify")])
 pages[file] = text
 ANSWERS[file] = "What it costs to start"
+
+
+# 5. Etsy vs Shopify January 2027 store launch comparison (live delivered costs + monthly break-even)
+etsy_shop_rows = []
+for r in table:
+    best_name = r["best"]
+    landed = r["three"][best_name]["totalUsd"]
+    price = r["price"]
+    etsy_std_fee = fee(price, 0.095, 0.45)
+    etsy_oa_fee = fee(price, 0.245, 0.45)
+    shop_fee = fee(price, 0.029, 0.30)
+    etsy_net = round(price - landed - etsy_std_fee, 2)
+    etsy_oa_net = round(price - landed - etsy_oa_fee, 2)
+    shop_net = round(price - landed - shop_fee, 2)
+    edge = round(shop_net - etsy_net, 2)
+    be = int((29.0 / edge) + 0.9999) if edge > 0 else 0
+    etsy_shop_rows.append([
+        f"{r['name']} ({best_name})",
+        usd(landed),
+        usd(price),
+        usd(etsy_net),
+        usd(etsy_oa_net),
+        usd(shop_net),
+        f"{be} orders/mo" if be else "n/a",
+    ])
+
+file, text = answer_page(
+    "etsy-vs-shopify-print-on-demand-profit-2027",
+    f"Etsy vs Shopify print-on-demand profit ({MONTH})",
+    "Shopify Basic ($29/mo) keeps $1.50 to $3.30 more per print-on-demand order than Etsy Standard, covering its monthly fee in roughly 9 to 20 orders depending on the product.",
+    [
+        f"Every row below uses today's cheapest US delivered price among Printify, Printful and Gelato (read {DAY}) with free US shipping baked into the retail price.",
+        rows_of(
+            ["Product (cheapest landed)", "Landed", "Sell at", "Etsy net", "Etsy + 15% Offsite Ads", "Shopify net", "Shopify $29/mo break-even"],
+            etsy_shop_rows,
+        ),
+        "Etsy Standard fees are modeled at 9.5% + $0.45 ($0.20 listing + 6.5% transaction + 3% + $0.25 Etsy Payments). Etsy Offsite Ads adds 15% on attributed sales for shops under $10,000/yr (12% above $10,000/yr). Shopify Basic charges $29/mo plus 2.9% + $0.30 card processing with 0% marketplace commission.",
+        "Sellers starting from zero organic audience often test designs on Etsy first to validate demand, then shift repeat buyers and higher-ticket items (hoodies, sweatshirts, framed prints) to Shopify once monthly volume crosses the break-even column above.",
+    ],
+    [
+        ("/etsy-vs-shopify-print-on-demand", "Full Etsy vs Shopify POD guide"),
+        ("/etsy-print-on-demand-calculator", "Etsy POD profit calculator"),
+        ("/shopify-print-on-demand-calculator", "Shopify POD profit calculator"),
+        ("/compare/printful-vs-printify-vs-gelato", "Compare Printify, Printful and Gelato live"),
+    ],
+)
+pages[file] = text
+ANSWERS[file] = "Etsy vs Shopify profit"
+
+# 6. Free January 2027 POD Unit-Economics & Profit Sheet Download Hub
+kit_rows = [
+    [r["name"], usd(r["three"]["Printify"]["totalUsd"]), usd(r["three"]["Printful"]["totalUsd"]), usd(r["three"]["Gelato"]["totalUsd"]), f"{r['best']} ({usd(r['three'][r['best']]['totalUsd'])})"]
+    for r in table
+]
+file, text = answer_page(
+    "january-2027-pod-launch-kit",
+    f"Free January 2027 print-on-demand profit sheet and launch kit ({MONTH})",
+    "Download the 6-tab Excel/Google Sheets profit calculator (238 live formulas) and 3-page PDF shipping-margin reference built from live Printify, Printful and Gelato US quotes.",
+    [
+        f"Comparing base print price alone misleads new sellers on wall art, mugs and framed prints because shipping accounts for 40% to 60% of true delivered cost. Below are today's US delivered totals (read {DAY}):",
+        rows_of(["Product", "Printify landed", "Printful landed", "Gelato landed", "Cheapest landed"], kit_rows),
+        "      <ul><li><strong>6-tab Profit Workbook (.xlsx):</strong> interactive SKU and channel calculator, 11-SKU US landed matrix, shipping-margin traps, Etsy/Shopify/TikTok Shop fee schedule, and Printify Premium break-even analysis (<a href=\"https://github.com/founden-bot/print-on-demand-benchmark-2027/releases/download/v2027.5-jan-seller-kit/BestPrintOnDemand-2027-POD-Profit-Sheet.xlsx\">Download .xlsx</a>).</li><li><strong>3-page Visual Reference (.pdf):</strong> print-ready unit-economics and shipping-split summary for Q1 store launches (<a href=\"https://github.com/founden-bot/print-on-demand-benchmark-2027/releases/download/v2027.5-jan-seller-kit/BestPrintOnDemand-2027-POD-Unit-Economics-Reference.pdf\">Download .pdf</a>).</li></ul>",
+        "Need live quotes refreshed daily across 99+ products, UK/EU/CA/AU fulfillment, or multi-item Etsy combined shipping? Open the live calculators below.",
+    ],
+    [
+        ("/start-print-on-demand-2027", "Start print on demand in 2027"),
+        ("/tools/profit-calculator", "Live interactive profit calculator"),
+        ("/etsy-combined-shipping-calculator", "Etsy multi-item shipping calculator"),
+        ("/compare/printful-vs-printify-vs-gelato", "Printify vs Printful vs Gelato live"),
+    ],
+)
+pages[file] = text
+ANSWERS[file] = "Free 2027 profit sheet & kit"
 
 # --- write -----------------------------------------------------------------------------------------
 page = (ROOT / "docs/index.html").read_text()
