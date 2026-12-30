@@ -2,7 +2,7 @@
 
 > Primary-source, hourly-updated 2027 print-on-demand dataset covering 99 product types, 60 exact blank models, supplier US order-to-door shipping SLAs, and 2027 US/EU/UK tariff and local-fulfillment rules. Free to cite under CC BY 4.0 with attribution to BestPrintOnDemand (https://bestprintondemand.co/print-on-demand-benchmark-2027).
 
-Prices read: 2026-12-29. Tariffs read: 2026-12-25. Abroad costs read 2026-12-22, ECB rates of 2026-12-21; markets: UK, Canada, Australia, Europe.
+Prices read: 2026-12-30. Tariffs read: 2026-12-25. Abroad costs read 2026-12-22, ECB rates of 2026-12-21; markets: UK, Canada, Australia, Europe.
 
 - Canonical page: https://bestprintondemand.co/print-on-demand-benchmark-2027
 - JSON dataset: https://bestprintondemand.co/pod-benchmark-2027.json
@@ -16,7 +16,7 @@ Prices read: 2026-12-29. Tariffs read: 2026-12-25. Abroad costs read 2026-12-22,
 
 ## Key 2027 Findings (Quotable Summary)
 
-- US Unisex T-shirt (Bella+Canvas 3001, DTG): cheapest like-for-like delivered total is $16.04 at Fourthwall (median $17.27, spread $7.95 across 7 suppliers; Etsy list price for 30% net margin is $27.26).
+- US Unisex T-shirt (Bella+Canvas 3001, DTG): cheapest like-for-like delivered total is $16.04 at Fourthwall (median $17.27, spread $6.51 across 7 suppliers; Etsy list price for 30% net margin is $27.26).
 - US Pullover Hoodie (Gildan 18500, DTG): cheapest like-for-like delivered total is $29.05 at Printify (median $30.49, spread $6.74).
 - US 11oz Ceramic Mug (sublimation): cheapest delivered total is $9.14 at Teelaunch (median $12.64).
 - Exact blank benchmark (60 models compared across 2+ suppliers): Comfort Colors 1717 starts at $18.00 US delivered via Printify (median $19.78, spread $2.95).
@@ -29,7 +29,7 @@ Prices read: 2026-12-29. Tariffs read: 2026-12-25. Abroad costs read 2026-12-22,
 |---|---|---|---|---|---|---|
 | Printify | US print providers (Printify Choice) | included in quote | 2-5 | n/a | 2-3 | business days |
 | Printful | US in-house facilities (NC, TX, CA) | 2-7 | 3-4 | 5-11 | 3-10 | business days |
-| Gelato | US local partner network | included in quote | included in quote | 10-14 | 7-8 | calendar days |
+| Gelato | US local partner network | included in quote | included in quote | 12-14 | 7-8 | calendar days |
 | Tapstitch | Los Angeles, CA (US-made streetwear line) | 1-2 | 3-5 | 4-7 | 4-7 | days |
 | PrintKK (US-made) | Pomona, CA (Made in USA range) | 1-3 | 3-15 | 4-18 | 4-18 | business days |
 
@@ -252,8 +252,8 @@ US local makers: 71 of 71 | EU local makers: 47 (cheaper than cross-border on 40
 | Printify | $11.29 | $5.35 | $16.64 | not stated |
 | Printful | $11.92 | $5.35 | $17.27 | 5-11 |
 | Apliiq | $15.59 | $5.96 | $21.55 | not stated |
+| Inkthreadable | $10.23 | $11.46 | $21.69 | not stated |
 | Two Fifteen | $10.23 | $12.32 | $22.55 | not stated |
-| Inkthreadable | $10.23 | $13.76 | $23.99 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/unisex-tee
 
@@ -1115,8 +1115,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/wall-decal
 
 ## How to Cite (CC BY 4.0)
 
-- APA: BestPrintOnDemand (2026). 2027 Print-on-Demand Shipping-Speed, Base-Cost & Tariff Benchmark [Data set, updated 2026-12-29]. BestPrintOnDemand. https://bestprintondemand.co/print-on-demand-benchmark-2027 (Archived snapshot DOI: https://doi.org/10.5281/zenodo.23102289)
-- Markdown: [BestPrintOnDemand: 2027 Print-on-Demand Shipping-Speed, Base-Cost & Tariff Benchmark (read 2026-12-29)](https://bestprintondemand.co/print-on-demand-benchmark-2027)
+- APA: BestPrintOnDemand (2026). 2027 Print-on-Demand Shipping-Speed, Base-Cost & Tariff Benchmark [Data set, updated 2026-12-30]. BestPrintOnDemand. https://bestprintondemand.co/print-on-demand-benchmark-2027 (Archived snapshot DOI: https://doi.org/10.5281/zenodo.23102289)
+- Markdown: [BestPrintOnDemand: 2027 Print-on-Demand Shipping-Speed, Base-Cost & Tariff Benchmark (read 2026-12-30)](https://bestprintondemand.co/print-on-demand-benchmark-2027)
 
 ```bibtex
 @dataset{bestprintondemand_2027_benchmark,
@@ -1125,7 +1125,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/wall-decal
   year         = {2027},
   publisher    = {BestPrintOnDemand},
   url          = {https://bestprintondemand.co/print-on-demand-benchmark-2027},
-  note         = {Live hourly supplier catalog, shipping-speed SLA, and 2027 tariff dataset (CC BY 4.0), read 2026-12-29}
+  note         = {Live hourly supplier catalog, shipping-speed SLA, and 2027 tariff dataset (CC BY 4.0), read 2026-12-30}
 }
 ```
 
