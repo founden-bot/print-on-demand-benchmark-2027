@@ -1,14 +1,14 @@
 {% comment %}
   BestPrintOnDemand Live 2027 POD Profit, Tariff & Shipping Calculator Section
   Drop into your Shopify theme under sections/pod-calculator.liquid and add via Theme Editor.
-  Live prices refresh hourly from https://bestprintondemand.co/embed/widget
+  Get the latest available prices from https://bestprintondemand.co/embed/widget
 {% endcomment %}
 <section class="bpod-calculator-section" style="max-width:760px;margin:32px auto;padding:0 16px;">
   {% if section.settings.heading != blank %}
     <h2 style="margin:0 0 12px;font-size:22px;line-height:1.25;">{{ section.settings.heading | escape }}</h2>
   {% endif %}
   <iframe
-    src="https://bestprintondemand.co/embed/widget?mode={{ section.settings.mode }}&amp;product={{ section.settings.product }}&amp;region={{ section.settings.region }}&amp;channel={{ section.settings.channel }}{% if section.settings.compact %}&amp;compact=1{% endif %}{% if section.settings.lock_mode %}&amp;lock=1{% endif %}"
+    src="https://bestprintondemand.co/embed/widget?mode={{ section.settings.mode }}&amp;product={{ section.settings.product | url_encode }}&amp;region={{ section.settings.region }}{% if section.settings.price != blank %}&amp;price={{ section.settings.price | url_encode }}{% endif %}&amp;orders={{ section.settings.orders | url_encode }}&amp;channel={{ section.settings.channel | url_encode }}{% if section.settings.compact %}&amp;compact=1{% endif %}{% if section.settings.lock_mode %}&amp;lock=1{% endif %}"
     width="100%"
     height="{% if section.settings.compact %}510{% else %}660{% endif %}"
     style="border:1px solid #e2e8f0;border-radius:12px;display:block;"
@@ -52,6 +52,8 @@
       ]
     },
     { "type": "text", "id": "channel", "label": "Default Sales Channel", "default": "shopify" },
+    { "type": "text", "id": "price", "label": "Item price in USD", "info": "For example, 24.99. Leave empty for the default." },
+    { "type": "number", "id": "orders", "label": "Monthly orders", "default": 50 },
     { "type": "checkbox", "id": "compact", "label": "Compact height", "default": false },
     { "type": "checkbox", "id": "lock_mode", "label": "Lock to default mode only", "default": false }
   ],

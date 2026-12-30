@@ -8,13 +8,10 @@ Type `/embed` on any Notion page, paste one of the URLs below, and press **Embed
 
 - **Profit Margin (Etsy / Shopify / TikTok Shop):**
   `https://bestprintondemand.co/embed/widget?mode=profit&product=unisex-tee&channel=etsy`
-- **2027 Tariff Impact (EU 5 EUR duty vs local EU printers):**
+- **EU delivery costs with local and overseas printers:**
   `https://bestprintondemand.co/embed/widget?mode=tariff&product=mug-11oz&region=EU`
-- **US Shipping-Time Comparator (Printify Express 2-3d, Printful, Gelato, Tapstitch):**
+- **US delivery estimates by printer:**
   `https://bestprintondemand.co/embed/widget?mode=shipping&days=7`
-
-Need a full Notion database workspace? Duplicate our free template:
-https://roan-sovereign-c15.notion.site/Print-on-Demand-Profit-Tracker-43fb822f4d8e81cc9c29c645395b9537
 
 ## 2. WordPress (Gutenberg Custom HTML block), Webflow & Ghost
 
@@ -35,7 +32,8 @@ https://roan-sovereign-c15.notion.site/Print-on-Demand-Profit-Tracker-43fb822f4d
 Customize defaults with query parameters:
 - `mode`: `profit`, `tariff`, or `shipping`
 - `product`: `unisex-tee`, `pullover-hoodie`, `mug-11oz`, `poster-matte`, `phone-case`, `canvas`, etc.
-- `channel`: `etsy`, `etsy-offsite-15`, `etsy-offsite-12`, `shopify`, `tiktok-6`, `own-store`
+- Profit `channel` can be `etsy`, `etsy-offsite-15`, `etsy-offsite-12`, `shopify`, `tiktok-6`, `tiktok-8`, `own-store`, `amazon` or `ebay`. Use `price=24.99&orders=40` for a $24.99 sale and 40 monthly orders.
+- Tariff `channel` can be `etsy`, `etsy-offsite`, `shopify`, `tiktok` or `sellfy`. Use `vat=0` to leave supplier VAT out.
 - `region`: `US`, `EU`, `UK`, `CA`, `AU`
 - `compact=1`: shorter sidebar layout
 - `lock=1`: hide the 3-tab switcher and lock to one mode

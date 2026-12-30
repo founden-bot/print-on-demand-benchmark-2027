@@ -455,18 +455,29 @@ ANSWERS[file] = "What it costs to start"
 
 # 5. Etsy vs Shopify January 2027 store launch comparison (live delivered costs + monthly break-even)
 etsy_shop_rows = []
+# The site exposes both annual and monthly fees. Older shop-start responses
+# only have the monthly fee. US Basic annual billing checked on 2026-12-30.
+basic_month = round(100 * own["shopifyPlanUsdAMonth"])
+basic_year = round(100 * own.get("shopifyAnnualPlanUsd", 12 * 29))
+if not (0 < basic_month * 6 < basic_year <= basic_month * 12):
+    raise ValueError("Check Basic plan billing periods before updating")
+cover_rows = []
 for r in table:
     best_name = r["best"]
     landed = r["three"][best_name]["totalUsd"]
     price = r["price"]
     etsy_std_fee = fee(price, 0.095, 0.45)
-    etsy_oa_fee = fee(price, 0.245, 0.45)
+    etsy_oa_fee = etsy_std_fee + min(100, fee(price, 0.15, 0))
     shop_fee = fee(price, 0.029, 0.30)
     etsy_net = round(price - landed - etsy_std_fee, 2)
     etsy_oa_net = round(price - landed - etsy_oa_fee, 2)
     shop_net = round(price - landed - shop_fee, 2)
-    edge = round(shop_net - etsy_net, 2)
-    be = int((29.0 / edge) + 0.9999) if edge > 0 else 0
+    edge = round((shop_net - etsy_net) * 100)
+    cover_rows.append([
+        answer_link(r["name"], r, shop="shopify"), usd(edge / 100),
+        str((basic_month + edge - 1) // edge) if edge > 0 else "n/a",
+        str((basic_year + edge - 1) // edge) if edge > 0 else "n/a",
+    ])
     etsy_shop_rows.append([
         answer_link(f"{r['name']} ({best_name})", r),
         usd(landed),
@@ -474,21 +485,23 @@ for r in table:
         usd(etsy_net),
         usd(etsy_oa_net),
         answer_link(usd(shop_net), r, shop="shopify"),
-        f"{be} orders/mo" if be else "n/a",
     ])
 
 file, text = answer_page(
     "etsy-vs-shopify-print-on-demand-profit-2027",
     f"Etsy vs Shopify print-on-demand profit ({MONTH})",
-    "Compare what each sale leaves after shop fees and how many sales cover the monthly subscription.",
+    "See what each sale leaves after fees and how many orders cover Shopify Basic if sales slow down.",
     [
         f"Every row below uses today's cheapest US delivered price among Printify, Printful and Gelato (read {DAY}) with free US shipping baked into the retail price.",
         rows_of(
-            ["Product (cheapest landed)", "Landed", "Sell at", "Etsy net", "Etsy + 15% Offsite Ads", "Shopify net", "Shopify $29/mo break-even"],
+            ["Product (cheapest landed)", "Landed", "Sell at", "Etsy net", "Etsy + 15% Offsite Ads", "Shopify before plan"],
             etsy_shop_rows,
         ),
-        "Etsy Standard fees are modeled at 9.5% + $0.45 ($0.20 listing + 6.5% transaction + 3% + $0.25 Etsy Payments). Etsy Offsite Ads adds 15% on attributed sales for shops under $10,000/yr (12% above $10,000/yr). Shopify Basic charges $29/mo plus 2.9% + $0.30 card processing with 0% marketplace commission.",
-        "Sellers starting from zero organic audience often test designs on Etsy first to validate demand, then shift repeat buyers and higher-ticket items (hoodies, sweatshirts, framed prints) to Shopify once monthly volume crosses the break-even column above.",
+        "A sale here means one item with US shipping included. Subtract the delivered cost and sales fees from the price. Etsy takes 9.5% plus $0.45. An attributed Offsite Ads order adds 15%, or 12% for shops that reached $10,000 in Etsy sales over 12 months. The ad fee is capped at $100 per order. Shopify Payments starts at 2.9% plus $0.30.",
+        "      <h3>How many orders cover Shopify Basic?</h3>",
+        f"Monthly billing costs {usd(basic_month / 100)} per month. Annual billing costs {usd(basic_year / 100)} up front, equivalent to {usd(basic_year / 1200)} a month. If the rush is over, count orders you still expect during the next billing period. Past orders cannot cover a renewal.",
+        rows_of(["Product", "Saved per sale", "Orders per month", "Orders per year"], cover_rows),
+        "For the same orders on either store, divide each plan fee by the savings per sale against standard Etsy and round up to a whole order. For a mix of products, add the savings on each sale and compare the total with the bill. Subtract any extra cost of finding buyers on your own store first.",
     ],
     [
         ("/etsy-vs-shopify-print-on-demand", "Full Etsy vs Shopify POD guide"),
