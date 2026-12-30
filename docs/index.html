@@ -321,6 +321,10 @@
       border-radius: 10px;
       padding: 12px 14px;
     }
+    .rows .panel-note { padding: 10px 14px; margin: 0; }
+    .row-right { flex-wrap: wrap; }
+    .kpi, .row, .card, .matrix { min-width: 0; }
+    .kpi .k-val, .top-links, .status-bar { overflow-wrap: anywhere; }
     .matrix { overflow-x: auto; }
     .matrix table { width: 100%; min-width: 760px; border-collapse: collapse; font-size: 13px; }
     .matrix th, .matrix td { padding: 8px; text-align: left; border-bottom: 1px solid var(--border); }
@@ -384,20 +388,20 @@
               <option value="shopify">Shopify Basic (2.9% + $0.30)</option>
               <option value="tiktok">TikTok Shop US (6%)</option>
               <option value="own">Sellfy / WooCommerce / Wix (2.9% + $0.30)</option>
-              <option value="amazon">Amazon Seller (15%)</option>
+              <option value="amazon">Amazon Seller (by category)</option>
             </select>
           </label>
           <label class="field">
             Your price (USD)
-            <input id="p-retail" type="number" min="5" max="300" step="0.5" value="28" />
+            <input id="p-retail" type="number" min="0.01" max="100000" step="0.01" required value="28" />
           </label>
           <label class="field">
             Monthly orders
-            <input id="p-orders" type="number" min="1" max="5000" step="1" value="50" />
+            <input id="p-orders" type="number" required min="1" max="5000" step="1" value="50" />
           </label>
         </div>
         <div class="kpi-strip" id="p-kpis"></div>
-        <div class="rows" id="p-rows"></div>
+        <div class="rows" aria-live="polite" id="p-rows"></div>
       </section>
 
       <!-- TAB 2: TARIFF IMPACT -->
@@ -486,8 +490,8 @@
 
         <p class="panel-note">
           Also available: <a href="./pod-profit-tariff-shipping-2027.xlsx" download>Download the 4-tab Excel &amp; Google Sheets calculator (.xlsx)</a>,
-          <a href="https://roan-sovereign-c15.notion.site/Print-on-Demand-Profit-Tracker-43fb822f4d8e81cc9c29c645395b9537" target="_blank" rel="noopener">Duplicate our free Notion POD Profit Tracker</a>, or
-          <a href="https://github.com/founden-bot/print-on-demand-benchmark-2027" target="_blank" rel="noopener">View source &amp; Shopify Liquid section on GitHub</a>.
+
+          or <a href="./shopify-pod-calculator.liquid" download>download the Shopify theme section</a>.
         </p>
       </section>
 
@@ -498,7 +502,7 @@
         <span id="meta-line">Loading live 2027 prices from bestprintondemand.co...</span>
         <span>
           <a href="https://bestprintondemand.co/print-on-demand-benchmark-2027?utm_source=github&utm_medium=pages-footer" target="_blank" rel="noopener">BestPrintOnDemand 2027 Benchmark</a> ·
-          <a href="https://github.com/founden-bot/print-on-demand-benchmark-2027" target="_blank" rel="noopener">GitHub Repository (CC BY 4.0)</a>
+          <a href="./benchmark.json" download>Download the data (CC BY 4.0)</a>
         </span>
       </div>
     
@@ -507,7 +511,7 @@
     <section id="jan2027-matrix" style="background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin-top:20px;">
       <h2 style="margin:0 0 6px;font-size:19px;">What seven bestsellers cost at Printify, Printful and Gelato</h2>
 <!-- live:intro -->
-      <p class="intro">Read on December 30, 2026. Each supplier price is one item on the free plan, printed and delivered in the US. The last three columns are what you keep with the cheapest of the three when you offer free US shipping, after the shop's fees and before ads. Shipping includes any holiday surcharge a supplier charges at the moment.</p>
+      <p class="intro">Read on December 30, 2026. Each supplier price is one item on the free plan, printed and delivered in the US. The last three columns show what you keep with the cheapest of the three after shop fees and before ads. Open a profit figure to check that shop’s fees and sale price. Tote sizes vary by supplier. Shipping includes any holiday surcharge a supplier charges at the moment.</p>
 <!-- /live:intro -->
       <div class="matrix">
         <table>
@@ -516,13 +520,13 @@
           </thead>
           <tbody>
 <!-- live:rows -->
-            <tr><td><a href="https://bestprintondemand.co/products/unisex-tee?utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch" target="_blank" rel="noopener">Unisex Jersey Tee (Bella+Canvas 3001)</a></td><td class="n">$25.00</td><td class="n">$16.64</td><td class="n">$17.27</td><td class="n low">$16.08</td><td class="low">Gelato</td><td class="n">$6.09</td><td class="n">$7.89</td><td class="n">$7.42</td></tr>
-            <tr><td><a href="https://bestprintondemand.co/products/heavyweight-tee?utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch" target="_blank" rel="noopener">Heavyweight Tee (Comfort Colors 1717)</a></td><td class="n">$30.00</td><td class="n low">$18.00</td><td class="n">$20.95</td><td class="n">$20.78</td><td class="low">Printify</td><td class="n">$8.70</td><td class="n">$10.83</td><td class="n">$10.20</td></tr>
-            <tr><td><a href="https://bestprintondemand.co/products/pullover-hoodie?utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch" target="_blank" rel="noopener">Pullover Hoodie (Gildan 18500)</a></td><td class="n">$45.00</td><td class="n low">$29.05</td><td class="n">$31.82</td><td class="n">$29.38</td><td class="low">Printify</td><td class="n">$11.22</td><td class="n">$14.34</td><td class="n">$13.25</td></tr>
-            <tr><td><a href="https://bestprintondemand.co/products/crewneck-sweatshirt?utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch" target="_blank" rel="noopener">Crewneck Sweatshirt (Gildan 18000)</a></td><td class="n">$38.00</td><td class="n">$27.06</td><td class="n">$28.36</td><td class="n low">$24.26</td><td class="low">Gelato</td><td class="n">$9.68</td><td class="n">$12.34</td><td class="n">$11.46</td></tr>
-            <tr><td><a href="https://bestprintondemand.co/products/mug-11oz?utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch" target="_blank" rel="noopener">Ceramic Mug (11 oz)</a></td><td class="n">$18.00</td><td class="n low">$12.71</td><td class="n">$13.16</td><td class="n">$13.15</td><td class="low">Printify</td><td class="n">$3.13</td><td class="n">$4.47</td><td class="n">$4.21</td></tr>
-            <tr><td><a href="https://bestprintondemand.co/products/poster-matte?utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch" target="_blank" rel="noopener">Matte Poster (18x24 in)</a></td><td class="n">$24.00</td><td class="n low">$12.61</td><td class="n">$18.54</td><td class="n">$17.00</td><td class="low">Printify</td><td class="n">$8.66</td><td class="n">$10.39</td><td class="n">$9.95</td></tr>
-            <tr><td><a href="https://bestprintondemand.co/products/tote-bag?utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch" target="_blank" rel="noopener">Cotton Tote Bag</a></td><td class="n">$20.00</td><td class="n low">$15.02</td><td class="n">$15.27</td><td class="n">$15.42</td><td class="low">Printify</td><td class="n">$2.63</td><td class="n">$4.10</td><td class="n">$3.78</td></tr>
+            <tr><td><a href="https://bestprintondemand.co/products/unisex-tee?sell=25&amp;channel=etsy&amp;quote_supplier=gelato&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-unisex-tee#offers" target="_blank" rel="noopener">Unisex Jersey Tee (Bella+Canvas 3001)</a></td><td class="n">$25.00</td><td class="n"><a href="https://bestprintondemand.co/products/unisex-tee?sell=25&amp;channel=etsy&amp;quote_supplier=printify&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-unisex-tee#offers" target="_blank" rel="noopener">$16.64</a></td><td class="n"><a href="https://bestprintondemand.co/products/unisex-tee?sell=25&amp;channel=etsy&amp;quote_supplier=printful&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-unisex-tee#offers" target="_blank" rel="noopener">$17.27</a></td><td class="n low"><a href="https://bestprintondemand.co/products/unisex-tee?sell=25&amp;channel=etsy&amp;quote_supplier=gelato&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-unisex-tee#offers" target="_blank" rel="noopener">$16.08</a></td><td class="low">Gelato</td><td class="n"><a href="https://bestprintondemand.co/products/unisex-tee?sell=25&amp;channel=etsy&amp;quote_supplier=gelato&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-unisex-tee#offers" target="_blank" rel="noopener">$6.09</a></td><td class="n"><a href="https://bestprintondemand.co/products/unisex-tee?sell=25&amp;channel=shopify-own&amp;quote_supplier=gelato&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-unisex-tee#offers" target="_blank" rel="noopener">$7.89</a></td><td class="n"><a href="https://bestprintondemand.co/products/unisex-tee?sell=25&amp;channel=tiktok-shop&amp;quote_supplier=gelato&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-unisex-tee#offers" target="_blank" rel="noopener">$7.42</a></td></tr>
+            <tr><td><a href="https://bestprintondemand.co/products/heavyweight-tee?sell=30&amp;channel=etsy&amp;quote_supplier=printify&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-heavyweight-tee#offers" target="_blank" rel="noopener">Heavyweight Tee (Comfort Colors 1717)</a></td><td class="n">$30.00</td><td class="n low"><a href="https://bestprintondemand.co/products/heavyweight-tee?sell=30&amp;channel=etsy&amp;quote_supplier=printify&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-heavyweight-tee#offers" target="_blank" rel="noopener">$18.00</a></td><td class="n"><a href="https://bestprintondemand.co/products/heavyweight-tee?sell=30&amp;channel=etsy&amp;quote_supplier=printful&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-heavyweight-tee#offers" target="_blank" rel="noopener">$20.95</a></td><td class="n"><a href="https://bestprintondemand.co/products/heavyweight-tee?sell=30&amp;channel=etsy&amp;quote_supplier=gelato&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-heavyweight-tee#offers" target="_blank" rel="noopener">$20.78</a></td><td class="low">Printify</td><td class="n"><a href="https://bestprintondemand.co/products/heavyweight-tee?sell=30&amp;channel=etsy&amp;quote_supplier=printify&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-heavyweight-tee#offers" target="_blank" rel="noopener">$8.70</a></td><td class="n"><a href="https://bestprintondemand.co/products/heavyweight-tee?sell=30&amp;channel=shopify-own&amp;quote_supplier=printify&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-heavyweight-tee#offers" target="_blank" rel="noopener">$10.83</a></td><td class="n"><a href="https://bestprintondemand.co/products/heavyweight-tee?sell=30&amp;channel=tiktok-shop&amp;quote_supplier=printify&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-heavyweight-tee#offers" target="_blank" rel="noopener">$10.20</a></td></tr>
+            <tr><td><a href="https://bestprintondemand.co/products/pullover-hoodie?sell=45&amp;channel=etsy&amp;quote_supplier=printify&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-pullover-hoodie#offers" target="_blank" rel="noopener">Pullover Hoodie (Gildan 18500)</a></td><td class="n">$45.00</td><td class="n low"><a href="https://bestprintondemand.co/products/pullover-hoodie?sell=45&amp;channel=etsy&amp;quote_supplier=printify&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-pullover-hoodie#offers" target="_blank" rel="noopener">$29.05</a></td><td class="n"><a href="https://bestprintondemand.co/products/pullover-hoodie?sell=45&amp;channel=etsy&amp;quote_supplier=printful&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-pullover-hoodie#offers" target="_blank" rel="noopener">$31.82</a></td><td class="n"><a href="https://bestprintondemand.co/products/pullover-hoodie?sell=45&amp;channel=etsy&amp;quote_supplier=gelato&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-pullover-hoodie#offers" target="_blank" rel="noopener">$29.38</a></td><td class="low">Printify</td><td class="n"><a href="https://bestprintondemand.co/products/pullover-hoodie?sell=45&amp;channel=etsy&amp;quote_supplier=printify&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-pullover-hoodie#offers" target="_blank" rel="noopener">$11.22</a></td><td class="n"><a href="https://bestprintondemand.co/products/pullover-hoodie?sell=45&amp;channel=shopify-own&amp;quote_supplier=printify&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-pullover-hoodie#offers" target="_blank" rel="noopener">$14.34</a></td><td class="n"><a href="https://bestprintondemand.co/products/pullover-hoodie?sell=45&amp;channel=tiktok-shop&amp;quote_supplier=printify&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-pullover-hoodie#offers" target="_blank" rel="noopener">$13.25</a></td></tr>
+            <tr><td><a href="https://bestprintondemand.co/products/crewneck-sweatshirt?sell=38&amp;channel=etsy&amp;quote_supplier=gelato&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-crewneck-sweatshirt#offers" target="_blank" rel="noopener">Crewneck Sweatshirt (Gildan 18000)</a></td><td class="n">$38.00</td><td class="n"><a href="https://bestprintondemand.co/products/crewneck-sweatshirt?sell=38&amp;channel=etsy&amp;quote_supplier=printify&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-crewneck-sweatshirt#offers" target="_blank" rel="noopener">$27.06</a></td><td class="n"><a href="https://bestprintondemand.co/products/crewneck-sweatshirt?sell=38&amp;channel=etsy&amp;quote_supplier=printful&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-crewneck-sweatshirt#offers" target="_blank" rel="noopener">$28.36</a></td><td class="n low"><a href="https://bestprintondemand.co/products/crewneck-sweatshirt?sell=38&amp;channel=etsy&amp;quote_supplier=gelato&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-crewneck-sweatshirt#offers" target="_blank" rel="noopener">$24.26</a></td><td class="low">Gelato</td><td class="n"><a href="https://bestprintondemand.co/products/crewneck-sweatshirt?sell=38&amp;channel=etsy&amp;quote_supplier=gelato&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-crewneck-sweatshirt#offers" target="_blank" rel="noopener">$9.68</a></td><td class="n"><a href="https://bestprintondemand.co/products/crewneck-sweatshirt?sell=38&amp;channel=shopify-own&amp;quote_supplier=gelato&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-crewneck-sweatshirt#offers" target="_blank" rel="noopener">$12.34</a></td><td class="n"><a href="https://bestprintondemand.co/products/crewneck-sweatshirt?sell=38&amp;channel=tiktok-shop&amp;quote_supplier=gelato&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-crewneck-sweatshirt#offers" target="_blank" rel="noopener">$11.46</a></td></tr>
+            <tr><td><a href="https://bestprintondemand.co/products/mug-11oz?sell=18&amp;channel=etsy&amp;quote_supplier=printify&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-mug-11oz#offers" target="_blank" rel="noopener">Ceramic Mug (11 oz)</a></td><td class="n">$18.00</td><td class="n low"><a href="https://bestprintondemand.co/products/mug-11oz?sell=18&amp;channel=etsy&amp;quote_supplier=printify&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-mug-11oz#offers" target="_blank" rel="noopener">$12.71</a></td><td class="n"><a href="https://bestprintondemand.co/products/mug-11oz?sell=18&amp;channel=etsy&amp;quote_supplier=printful&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-mug-11oz#offers" target="_blank" rel="noopener">$13.16</a></td><td class="n"><a href="https://bestprintondemand.co/products/mug-11oz?sell=18&amp;channel=etsy&amp;quote_supplier=gelato&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-mug-11oz#offers" target="_blank" rel="noopener">$13.15</a></td><td class="low">Printify</td><td class="n"><a href="https://bestprintondemand.co/products/mug-11oz?sell=18&amp;channel=etsy&amp;quote_supplier=printify&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-mug-11oz#offers" target="_blank" rel="noopener">$3.13</a></td><td class="n"><a href="https://bestprintondemand.co/products/mug-11oz?sell=18&amp;channel=shopify-own&amp;quote_supplier=printify&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-mug-11oz#offers" target="_blank" rel="noopener">$4.47</a></td><td class="n"><a href="https://bestprintondemand.co/products/mug-11oz?sell=18&amp;channel=tiktok-shop&amp;quote_supplier=printify&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-mug-11oz#offers" target="_blank" rel="noopener">$4.21</a></td></tr>
+            <tr><td><a href="https://bestprintondemand.co/products/poster-matte?sell=24&amp;channel=etsy&amp;size_in=18x24&amp;quote_supplier=printify&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-poster-matte#offers" target="_blank" rel="noopener">Matte Poster (18x24 in)</a></td><td class="n">$24.00</td><td class="n low"><a href="https://bestprintondemand.co/products/poster-matte?sell=24&amp;channel=etsy&amp;size_in=18x24&amp;quote_supplier=printify&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-poster-matte#offers" target="_blank" rel="noopener">$12.61</a></td><td class="n"><a href="https://bestprintondemand.co/products/poster-matte?sell=24&amp;channel=etsy&amp;size_in=18x24&amp;quote_supplier=printful&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-poster-matte#offers" target="_blank" rel="noopener">$18.54</a></td><td class="n"><a href="https://bestprintondemand.co/products/poster-matte?sell=24&amp;channel=etsy&amp;size_in=18x24&amp;quote_supplier=gelato&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-poster-matte#offers" target="_blank" rel="noopener">$17.00</a></td><td class="low">Printify</td><td class="n"><a href="https://bestprintondemand.co/products/poster-matte?sell=24&amp;channel=etsy&amp;size_in=18x24&amp;quote_supplier=printify&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-poster-matte#offers" target="_blank" rel="noopener">$8.66</a></td><td class="n"><a href="https://bestprintondemand.co/products/poster-matte?sell=24&amp;channel=shopify-own&amp;size_in=18x24&amp;quote_supplier=printify&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-poster-matte#offers" target="_blank" rel="noopener">$10.39</a></td><td class="n"><a href="https://bestprintondemand.co/products/poster-matte?sell=24&amp;channel=tiktok-shop&amp;size_in=18x24&amp;quote_supplier=printify&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-poster-matte#offers" target="_blank" rel="noopener">$9.95</a></td></tr>
+            <tr><td><a href="https://bestprintondemand.co/products/tote-bag?sell=20&amp;channel=etsy&amp;quote_supplier=printify&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-tote-bag#offers" target="_blank" rel="noopener">Cotton Tote Bag</a></td><td class="n">$20.00</td><td class="n low"><a href="https://bestprintondemand.co/products/tote-bag?sell=20&amp;channel=etsy&amp;quote_supplier=printify&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-tote-bag#offers" target="_blank" rel="noopener">$15.02</a></td><td class="n"><a href="https://bestprintondemand.co/products/tote-bag?sell=20&amp;channel=etsy&amp;quote_supplier=printful&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-tote-bag#offers" target="_blank" rel="noopener">$15.27</a></td><td class="n"><a href="https://bestprintondemand.co/products/tote-bag?sell=20&amp;channel=etsy&amp;quote_supplier=gelato&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-tote-bag#offers" target="_blank" rel="noopener">$15.42</a></td><td class="low">Printify</td><td class="n"><a href="https://bestprintondemand.co/products/tote-bag?sell=20&amp;channel=etsy&amp;quote_supplier=printify&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-tote-bag#offers" target="_blank" rel="noopener">$2.63</a></td><td class="n"><a href="https://bestprintondemand.co/products/tote-bag?sell=20&amp;channel=shopify-own&amp;quote_supplier=printify&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-tote-bag#offers" target="_blank" rel="noopener">$4.10</a></td><td class="n"><a href="https://bestprintondemand.co/products/tote-bag?sell=20&amp;channel=tiktok-shop&amp;quote_supplier=printify&amp;utm_source=github_pages&amp;utm_medium=jan2027-calc&amp;utm_campaign=jan2027-pod-launch&amp;utm_content=quote-tote-bag#offers" target="_blank" rel="noopener">$3.78</a></td></tr>
 <!-- /live:rows -->
           </tbody>
         </table>
@@ -584,30 +588,27 @@
   </main>
   </div>
 
+  <!-- live:sizes -->
+  <script type="application/json" id="size-quotes">[{"productKey": "unisex-tee", "choiceKey": "unisex-tee", "type": "Unisex Jersey Tee (Bella+Canvas 3001)", "price": 25, "basis": "US delivery", "category": "apparel", "suppliers": [{"supplier": "Fourthwall", "supplierSlug": "fourthwall", "baseUsd": 11.75, "shippingUsd": 4.29, "deliveredUsd": 16.04, "size": null, "method": "DTG", "quotePath": "/products/unisex-tee?sell=25&channel=etsy&quote_supplier=fourthwall#offers"}, {"supplier": "Gelato", "supplierSlug": "gelato", "baseUsd": 10.69, "shippingUsd": 5.39, "deliveredUsd": 16.08, "size": null, "method": "DTG", "quotePath": "/products/unisex-tee?sell=25&channel=etsy&quote_supplier=gelato#offers"}, {"supplier": "Printify", "supplierSlug": "printify", "baseUsd": 11.29, "shippingUsd": 5.35, "deliveredUsd": 16.64, "size": null, "method": "DTG", "quotePath": "/products/unisex-tee?sell=25&channel=etsy&quote_supplier=printify#offers"}, {"supplier": "CustomCat", "supplierSlug": "customcat", "baseUsd": 11.47, "shippingUsd": 5.39, "deliveredUsd": 16.86, "size": null, "method": "DIGISOFT", "quotePath": "/products/unisex-tee?sell=25&channel=etsy&quote_supplier=customcat#offers"}, {"supplier": "Printful", "supplierSlug": "printful", "baseUsd": 11.92, "shippingUsd": 5.35, "deliveredUsd": 17.27, "size": null, "method": "DTG", "quotePath": "/products/unisex-tee?sell=25&channel=etsy&quote_supplier=printful#offers"}, {"supplier": "Apliiq", "supplierSlug": "apliiq", "baseUsd": 15.59, "shippingUsd": 5.96, "deliveredUsd": 21.55, "size": null, "method": "DTG", "quotePath": "/products/unisex-tee?sell=25&channel=etsy&quote_supplier=apliiq#offers"}, {"supplier": "Inkthreadable", "supplierSlug": "inkthreadable", "baseUsd": 10.23, "shippingUsd": 11.46, "deliveredUsd": 21.69, "size": null, "method": "DTG", "quotePath": "/products/unisex-tee?sell=25&channel=etsy&quote_supplier=inkthreadable#offers"}, {"supplier": "Two Fifteen", "supplierSlug": "two-fifteen", "baseUsd": 10.23, "shippingUsd": 12.32, "deliveredUsd": 22.55, "size": null, "method": "DTG", "quotePath": "/products/unisex-tee?sell=25&channel=etsy&quote_supplier=two-fifteen#offers"}]}, {"productKey": "heavyweight-tee", "choiceKey": "heavyweight-tee", "type": "Heavyweight Tee (Comfort Colors 1717)", "price": 30, "basis": "US delivery", "category": "apparel", "suppliers": [{"supplier": "Printify", "supplierSlug": "printify", "baseUsd": 12.65, "shippingUsd": 5.35, "deliveredUsd": 18, "size": null, "method": "DTG", "quotePath": "/products/heavyweight-tee?sell=30&channel=etsy&quote_supplier=printify#offers"}, {"supplier": "Fourthwall", "supplierSlug": "fourthwall", "baseUsd": 15.45, "shippingUsd": 4.29, "deliveredUsd": 19.74, "size": null, "method": "DTG", "quotePath": "/products/heavyweight-tee?sell=30&channel=etsy&quote_supplier=fourthwall#offers"}, {"supplier": "CustomCat", "supplierSlug": "customcat", "baseUsd": 14.39, "shippingUsd": 5.39, "deliveredUsd": 19.78, "size": null, "method": "DIGISOFT", "quotePath": "/products/heavyweight-tee?sell=30&channel=etsy&quote_supplier=customcat#offers"}, {"supplier": "Gelato", "supplierSlug": "gelato", "baseUsd": 15.39, "shippingUsd": 5.39, "deliveredUsd": 20.78, "size": null, "method": "DTG", "quotePath": "/products/heavyweight-tee?sell=30&channel=etsy&quote_supplier=gelato#offers"}, {"supplier": "Printful", "supplierSlug": "printful", "baseUsd": 15.6, "shippingUsd": 5.35, "deliveredUsd": 20.95, "size": null, "method": "DTG", "quotePath": "/products/heavyweight-tee?sell=30&channel=etsy&quote_supplier=printful#offers"}]}, {"productKey": "pullover-hoodie", "choiceKey": "pullover-hoodie", "type": "Pullover Hoodie (Gildan 18500)", "price": 45, "basis": "US delivery", "category": "apparel", "suppliers": [{"supplier": "Printify", "supplierSlug": "printify", "baseUsd": 19.86, "shippingUsd": 9.19, "deliveredUsd": 29.05, "size": null, "method": "DTG", "quotePath": "/products/pullover-hoodie?sell=45&channel=etsy&quote_supplier=printify#offers"}, {"supplier": "Gelato", "supplierSlug": "gelato", "baseUsd": 21.59, "shippingUsd": 7.79, "deliveredUsd": 29.38, "size": null, "method": "DTG", "quotePath": "/products/pullover-hoodie?sell=45&channel=etsy&quote_supplier=gelato#offers"}, {"supplier": "CustomCat", "supplierSlug": "customcat", "baseUsd": 21.99, "shippingUsd": 8.39, "deliveredUsd": 30.38, "size": null, "method": "DIGISOFT", "quotePath": "/products/pullover-hoodie?sell=45&channel=etsy&quote_supplier=customcat#offers"}, {"supplier": "Fourthwall", "supplierSlug": "fourthwall", "baseUsd": 22.2, "shippingUsd": 8.29, "deliveredUsd": 30.49, "size": null, "method": "DTG", "quotePath": "/products/pullover-hoodie?sell=45&channel=etsy&quote_supplier=fourthwall#offers"}, {"supplier": "Printful", "supplierSlug": "printful", "baseUsd": 22.63, "shippingUsd": 9.19, "deliveredUsd": 31.82, "size": null, "method": "DTG", "quotePath": "/products/pullover-hoodie?sell=45&channel=etsy&quote_supplier=printful#offers"}, {"supplier": "Apliiq", "supplierSlug": "apliiq", "baseUsd": 23.99, "shippingUsd": 11.8, "deliveredUsd": 35.79, "size": null, "method": "DTG", "quotePath": "/products/pullover-hoodie?sell=45&channel=etsy&quote_supplier=apliiq#offers"}]}, {"productKey": "crewneck-sweatshirt", "choiceKey": "crewneck-sweatshirt", "type": "Crewneck Sweatshirt (Gildan 18000)", "price": 38, "basis": "US delivery", "category": "apparel", "suppliers": [{"supplier": "Gelato", "supplierSlug": "gelato", "baseUsd": 16.47, "shippingUsd": 7.79, "deliveredUsd": 24.26, "size": null, "method": "DTG", "quotePath": "/products/crewneck-sweatshirt?sell=38&channel=etsy&quote_supplier=gelato#offers"}, {"supplier": "CustomCat", "supplierSlug": "customcat", "baseUsd": 17.74, "shippingUsd": 8.39, "deliveredUsd": 26.13, "size": null, "method": "DIGISOFT", "quotePath": "/products/crewneck-sweatshirt?sell=38&channel=etsy&quote_supplier=customcat#offers"}, {"supplier": "Printify", "supplierSlug": "printify", "baseUsd": 17.87, "shippingUsd": 9.19, "deliveredUsd": 27.06, "size": null, "method": "DTG", "quotePath": "/products/crewneck-sweatshirt?sell=38&channel=etsy&quote_supplier=printify#offers"}, {"supplier": "Fourthwall", "supplierSlug": "fourthwall", "baseUsd": 18.79, "shippingUsd": 8.29, "deliveredUsd": 27.08, "size": null, "method": "DTG", "quotePath": "/products/crewneck-sweatshirt?sell=38&channel=etsy&quote_supplier=fourthwall#offers"}, {"supplier": "Printful", "supplierSlug": "printful", "baseUsd": 19.17, "shippingUsd": 9.19, "deliveredUsd": 28.36, "size": null, "method": "DTG", "quotePath": "/products/crewneck-sweatshirt?sell=38&channel=etsy&quote_supplier=printful#offers"}]}, {"productKey": "mug-11oz", "choiceKey": "mug-11oz", "type": "Ceramic Mug (11 oz)", "price": 18, "basis": "US delivery", "category": "drinkware", "suppliers": [{"supplier": "Teelaunch", "supplierSlug": "teelaunch", "baseUsd": 3.65, "shippingUsd": 5.49, "deliveredUsd": 9.14, "size": "11 oz", "method": "sublimation", "quotePath": "/products/mug-11oz?sell=18&channel=etsy&quote_supplier=teelaunch#offers"}, {"supplier": "PrintKK", "supplierSlug": "printkk", "baseUsd": 9.89, "shippingUsd": 0, "deliveredUsd": 9.89, "size": "11 oz", "method": "sublimation", "quotePath": "/products/mug-11oz?sell=18&channel=etsy&quote_supplier=printkk#offers"}, {"supplier": "CustomCat", "supplierSlug": "customcat", "baseUsd": 6.82, "shippingUsd": 5.39, "deliveredUsd": 12.21, "size": "11 oz", "method": "sublimation", "quotePath": "/products/mug-11oz?sell=18&channel=etsy&quote_supplier=customcat#offers"}, {"supplier": "Fourthwall", "supplierSlug": "fourthwall", "baseUsd": 5.95, "shippingUsd": 6.69, "deliveredUsd": 12.64, "size": "11 oz", "method": "sublimation", "quotePath": "/products/mug-11oz?sell=18&channel=etsy&quote_supplier=fourthwall#offers"}, {"supplier": "Printify", "supplierSlug": "printify", "baseUsd": 5.02, "shippingUsd": 7.69, "deliveredUsd": 12.71, "size": "11 oz", "method": "sublimation", "quotePath": "/products/mug-11oz?sell=18&channel=etsy&quote_supplier=printify#offers"}, {"supplier": "Gelato", "supplierSlug": "gelato", "baseUsd": 6.26, "shippingUsd": 6.89, "deliveredUsd": 13.15, "size": "11 oz", "method": "sublimation", "quotePath": "/products/mug-11oz?sell=18&channel=etsy&quote_supplier=gelato#offers"}, {"supplier": "Printful", "supplierSlug": "printful", "baseUsd": 6.07, "shippingUsd": 7.09, "deliveredUsd": 13.16, "size": "11 oz", "method": "sublimation", "quotePath": "/products/mug-11oz?sell=18&channel=etsy&quote_supplier=printful#offers"}]}, {"productKey": "poster-matte", "choiceKey": "poster-matte-18x24", "type": "Matte Poster (18x24 in)", "price": 24, "basis": "US delivery", "category": "wall-art", "suppliers": [{"supplier": "Printify", "supplierSlug": "printify", "baseUsd": 5.22, "shippingUsd": 7.39, "deliveredUsd": 12.61, "size": "18\u00d724 in", "method": null, "quotePath": "/products/poster-matte?sell=24&channel=etsy&size_in=18x24&quote_supplier=printify#offers"}, {"supplier": "Gelato", "supplierSlug": "gelato", "baseUsd": 11.7, "shippingUsd": 5.3, "deliveredUsd": 17, "size": "18\u00d724 in", "method": null, "quotePath": "/products/poster-matte?sell=24&channel=etsy&size_in=18x24&quote_supplier=gelato#offers"}, {"supplier": "Printful", "supplierSlug": "printful", "baseUsd": 13.15, "shippingUsd": 5.39, "deliveredUsd": 18.54, "size": "18\u00d724 in", "method": null, "quotePath": "/products/poster-matte?sell=24&channel=etsy&size_in=18x24&quote_supplier=printful#offers"}]}]</script>
+<!-- /live:sizes -->
   <!-- live:reach -->
   <script type="application/json" id="reach">{"printify": ["etsy", "shopify", "tiktok"], "printful": ["etsy", "shopify", "tiktok"], "gelato": ["etsy", "shopify", "tiktok"], "tapstitch": ["etsy", "shopify", "tiktok"], "teelaunch": ["etsy", "shopify", "tiktok"], "inkthreadable": ["etsy", "shopify", "tiktok"], "customcat": ["etsy", "shopify"], "printkk": ["etsy", "shopify"], "apliiq": ["etsy", "shopify"], "two-fifteen": ["etsy", "shopify"], "podbase": ["etsy", "shopify"], "fourthwall": ["tiktok"]}</script>
 <!-- /live:reach -->
   <script>
     const REACH = JSON.parse(document.getElementById("reach").textContent);
-    const CHANNELS = {
-      etsy: { label: "Etsy standard", pct: 0.095, fixed: 0.45 },
-      etsy15: { label: "Etsy + Offsite Ads 15%", pct: 0.245, fixed: 0.45 },
-      etsy12: { label: "Etsy + Offsite Ads 12%", pct: 0.215, fixed: 0.45 },
-      shopify: { label: "Shopify Basic", pct: 0.029, fixed: 0.30 },
-      tiktok: { label: "TikTok Shop US", pct: 0.06, fixed: 0.0 },
-      own: { label: "Sellfy / WooCommerce", pct: 0.029, fixed: 0.30 },
-      amazon: { label: "Amazon Seller", pct: 0.15, fixed: 0.0 }
-    };
-
     const fmtUsd = (n) => (n < 0 ? "-$" : "$") + Math.abs(n).toFixed(2);
     const fmtWhole = (n) => (n < 0 ? "-$" : "$") + Math.round(Math.abs(n)).toLocaleString("en-US");
     const esc = (s) => String(s || "").replace(/[&<>"']/g, (c) => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
 
     // The size each price is for, where a product comes in several (read from the API, Dec 29, 2026).
     const SIZES = {"kiss-cut-sticker": "3×3 in", "poster-matte": "8×10 in", "mug-11oz": "11 oz", "canvas": "6×6 in", "christmas-stocking": "10.25×16 in", "paper-gift-bag": "5.5×8.375 in", "blanket": "50×60 in", "sherpa-blanket": "50×60 in", "fleece-blanket": "50×60 in", "desk-calendar": "10×5 in", "framed-poster": "11×14 in", "spiral-notebook": "5.5×8.5 in", "temporary-tattoos": "2×3 in", "coloring-book": "8.5×11 in", "board-book": "6×6 in", "makeup-bag": "7×9.5 in", "scarf": "27×71 in", "golf-towel": "16×24 in", "bumper-sticker": "11×3 in", "license-plate": "12×6 in", "notepad": "5.5×6 in", "tumbler-40oz": "40 oz", "color-changing-mug": "11 oz", "glass-mug": "10 oz", "beer-stein": "22 oz", "shot-glass": "1.5 oz", "woven-blanket": "50×60 in", "hooded-blanket": "70.5×52 in", "baby-blanket": "30×40 in", "swaddle-blanket": "30×40 in", "window-curtains": "50×84 in", "outdoor-pillow": "18×18 in", "custom-shaped-pillow": "10×10 in", "body-pillow": "20×54 in", "yard-sign": "18×24 in", "serving-tray": "19×13.75 in", "glass-ornament": "3×3 in", "snow-globe": "3.4×3.5 in", "foam-board": "18×24 in", "wall-decal": "12×18 in"};
-    const sized = (r) => r.type + (SIZES[r.productKey] ? `, ${SIZES[r.productKey]}` : "");
-
+    const sized = r => {
+      const labels = [...new Set(r.suppliers.map(s => s.size).filter(Boolean))];
+      const size = labels.length > 1 ? "sizes vary" : labels[0] || (r.suppliers.some(s => "size" in s) ? "" : SIZES[r.productKey]);
+      return r.choiceKey ? r.type : r.type + (size ? ", " + size : "");
+    };
     let DATA = null;
+    let choices = [];
 
     async function loadData() {
       const urls = [
@@ -634,9 +635,22 @@
 
     function initUI() {
       const pSel = document.getElementById("p-product");
-      pSel.innerHTML = DATA.rows.map((r) => `<option value="${esc(r.productKey)}">${esc(sized(r))} (${esc(r.basis)})</option>`).join("");
-      const defaultKey = DATA.rows.find((r) => r.productKey === "unisex-tee") ? "unisex-tee" : DATA.rows[0].productKey;
-      pSel.value = defaultKey;
+      const sizedQuotes = JSON.parse(document.getElementById("size-quotes").textContent);
+      const catalog = new Map(DATA.rows.map(r => [r.productKey, r]));
+      for (const r of sizedQuotes) {
+        const original = catalog.get(r.productKey);
+        // Keep the benchmark's like-for-like row. Add the separate print size
+        // and blank models the general benchmark does not include.
+        if (!original || r.choiceKey !== r.productKey) catalog.set(r.choiceKey, r);
+        else if (!original.category) original.category = r.category;
+      }
+      choices = Array.from(catalog.values());
+      pSel.innerHTML = choices.map(r => '<option value="' + esc(r.choiceKey || r.productKey) + '">' + esc(sized(r)) + ' (' + esc(r.basis) + ')</option>').join("");
+      const query = new URLSearchParams(location.search);
+      const choice = choices.find(r => (r.choiceKey || r.productKey) === query.get("item"));
+      pSel.value = choice?.choiceKey || choice?.productKey || (DATA.rows.find(r => r.productKey === "unisex-tee") || DATA.rows[0]).productKey;
+      const price = Number(query.get("sell"));
+      if (choice && price > 0 && price <= 100000) document.getElementById("p-retail").value = cents(price) / 100;
 
       const tProds = DATA.rows.filter((r) => (r.markets && r.markets.length > 0) || r.productKey === "unisex-tee");
       const tSel = document.getElementById("t-product");
@@ -648,9 +662,9 @@
         document.getElementById(id).addEventListener("input", renderProfit);
         document.getElementById(id).addEventListener("change", () => {
           if (id === "p-product") {
-            const row = DATA.rows.find((r) => r.productKey === pSel.value);
-            if (row && row.etsyPriceFor30PctUsd) {
-              document.getElementById("p-retail").value = Math.round(row.etsyPriceFor30PctUsd);
+            const row = choices.find(r => (r.choiceKey || r.productKey) === pSel.value);
+            if (row?.price || row?.etsyPriceFor30PctUsd) {
+              document.getElementById("p-retail").value = row.price || row.etsyPriceFor30PctUsd;
             }
           }
           renderProfit();
@@ -672,60 +686,116 @@
       renderShipping();
     }
 
+    // Keep monetary arithmetic in cents, including half-cent shop fees.
+    const cents = n => Math.round(n * 100 + 1e-8);
+    const shopSlug = { etsy: "etsy", shopify: "shopify-own", tiktok: "tiktok-shop", own: "woocommerce", amazon: "amazon-seller" };
+    const perOrder = (sale, channel, category) => {
+      const rate = bps => Math.floor((sale * bps + 5000) / 10000);
+      if (channel === "amazon") {
+        if (category === "apparel") return Math.max(30, rate(sale <= 1500 ? 500 : sale <= 2000 ? 1000 : 1700));
+        return ["drinkware", "home", "wall-art"].includes(category) ? Math.max(30, rate(1500)) : null;
+      }
+      if (channel === "tiktok") return rate(600);
+      if (channel === "shopify" || channel === "own") return rate(290) + 30;
+      return rate(950) + 45 + rate(channel === "etsy15" ? 1500 : channel === "etsy12" ? 1200 : 0);
+    };
+
+    function priceFor30(cost, channel, category) {
+      // Check the actual cents left at each whole-cent price, including Amazon's fee steps.
+      for (let price = Math.ceil(cost * 10 / 7); price <= cost * 3 + 300; price++) {
+        const fee = perOrder(price, channel, category);
+        if (fee == null) return null;
+        if ((price - cost - fee) * 10 >= 3 * price) return price / 100;
+      }
+      return null;
+    }
+
+    function quoteUrl(row, supplier, channel, sale) {
+      const origin = "https://bestprintondemand.co";
+      const url = new URL(supplier.quotePath || row.productPath, origin);
+      if (url.origin !== origin || url.pathname !== "/products/" + row.productKey) return null;
+      const params = url.searchParams;
+      if (!supplier.quotePath) params.set("quote_supplier", supplier.supplierSlug);
+      if (channel) {
+        params.set("sell", String(sale / 100));
+        params.set("channel", channel);
+      } else {
+        params.delete("sell");
+        params.delete("channel");
+      }
+      params.set("utm_source", "github");
+      params.set("utm_medium", "pages-profit");
+      params.set("utm_campaign", "jan2027-pod-launch");
+      params.set("utm_content", "quote-" + row.productKey);
+      url.hash = "offers";
+      return url.href;
+    }
+
     function renderProfit() {
       const key = document.getElementById("p-product").value;
-      const ch = CHANNELS[document.getElementById("p-channel").value] || CHANNELS.etsy;
-      const retail = Number(document.getElementById("p-retail").value) || 28;
-      const orders = Math.max(1, Math.round(Number(document.getElementById("p-orders").value) || 50));
-      const row = DATA.rows.find((r) => r.productKey === key) || DATA.rows[0];
-      const fee = retail * ch.pct + ch.fixed;
-
-      // A supplier is ranked for a shop only when its own connection reaches it.
-      const shop = { etsy: "etsy", etsy15: "etsy", etsy12: "etsy", shopify: "shopify", tiktok: "tiktok" }[document.getElementById("p-channel").value];
-      const joins = (s) => !shop || (REACH[s.supplierSlug] || []).includes(shop);
+      const channel = document.getElementById("p-channel").value;
+      const price = document.getElementById("p-retail");
+      const units = document.getElementById("p-orders");
+      const sale = cents(price.valueAsNumber);
+      const orders = units.valueAsNumber;
+      const row = choices.find(r => (r.choiceKey || r.productKey) === key);
+      const kpis = document.getElementById("p-kpis");
+      const rows = document.getElementById("p-rows");
+      kpis.replaceChildren();
+      rows.replaceChildren();
+      const notice = text => {
+        const p = document.createElement("p");
+        p.className = "panel-note";
+        p.textContent = text;
+        rows.appendChild(p);
+      };
+      if (!row || !price.validity.valid || !units.validity.valid || !sale || !orders) {
+        notice("Enter a positive price in dollars and cents and 1 to 5,000 whole orders.");
+        return;
+      }
+      const shop = {etsy: "etsy", etsy15: "etsy", etsy12: "etsy", shopify: "shopify", tiktok: "tiktok"}[channel];
+      const joins = s => shop ? (REACH[s.supplierSlug] || []).includes(shop)
+        : channel !== "amazon" || !["printkk", "tapstitch", "customcat", "podbase"].includes(s.supplierSlug);
       const sorted = [...row.suppliers].sort((a, b) => a.deliveredUsd - b.deliveredUsd);
-      const list = sorted.some(joins) ? sorted.filter(joins) : sorted;
-      const left = sorted.filter((s) => !list.includes(s)).map((s) => s.supplier);
-      const note = left.length ? `Not ranked here, because we found no connection to this shop: ${left.join(", ")}.`
-        : !shop ? "Check that the supplier connects to your shop before you sign up."
-        : !sorted.some(joins) ? "We found no direct connection to this shop, so you would enter each order by hand." : "";
-      const best = list[0];
-      const bestNet = retail - fee - best.deliveredUsd;
-      const bestMargin = retail > 0 ? (bestNet / retail) * 100 : 0;
-      const target30 = (best.deliveredUsd + ch.fixed) / (1 - ch.pct - 0.30);
-
-      document.getElementById("p-kpis").innerHTML = `
-        <div class="kpi"><p class="k-label">Shop fees</p><p class="k-val">${fmtUsd(fee)}</p></div>
-        <div class="kpi"><p class="k-label">Best profit per order</p><p class="k-val">${fmtUsd(bestNet)}</p></div>
-        <div class="kpi"><p class="k-label">${orders} orders a month</p><p class="k-val">${fmtWhole(bestNet * orders)}</p></div>
-        <div class="kpi"><p class="k-label">Price to keep 30%</p><p class="k-val">${fmtUsd(target30)}</p></div>
-      `;
-
-      document.getElementById("p-rows").innerHTML = list.map((s, idx) => {
-        const net = retail - fee - s.deliveredUsd;
-        const pct = retail > 0 ? Math.round((net / retail) * 100) : 0;
-        const slug = encodeURIComponent(s.supplierSlug);
-        const supUrl = `https://bestprintondemand.co/suppliers/${slug}?utm_source=github&utm_medium=pages-profit&product=${encodeURIComponent(row.productKey)}`;
-        const costDetail = s.baseUsd != null && s.shippingUsd != null
-          ? `${fmtUsd(s.baseUsd)} item + ${fmtUsd(s.shippingUsd)} US shipping = ${fmtUsd(s.deliveredUsd)}`
-          : `${fmtUsd(s.deliveredUsd)} US delivered`;
-        const daysInfo = s.daysToDoor ? ` · ${s.daysToDoor.min}-${s.daysToDoor.max}d to door` : "";
-        return `
-          <div class="row ${idx === 0 ? "best" : ""}">
-            <div class="row-main">
-              <p class="row-title">${esc(s.supplier)}${idx === 0 ? '<span class="badge">Lowest cost</span>' : ""}</p>
-              <p class="row-sub">${esc(costDetail + daysInfo)}</p>
-            </div>
-            <div class="row-right">
-              <div class="row-num">
-                <p class="big">${fmtUsd(net)}</p>
-                <p class="small">${pct}% margin · ${fmtWhole(net * orders)}/mo</p>
-              </div>
-              <a class="cta" href="${supUrl}" target="_blank" rel="noopener">See prices</a>
-            </div>
-          </div>
-        `;
-      }).join("") + (note ? `<p class="disclosure" style="padding:12px 14px;">${esc(note)}</p>` : "");
+      const connected = sorted.filter(joins);
+      const list = connected.length ? connected : sorted;
+      const left = sorted.filter(s => !joins(s)).map(s => s.supplier);
+      const fee = connected.length ? perOrder(sale, channel, row.category) : null;
+      const view = fee == null ? null : shopSlug[channel];
+      if (fee != null && list.length) {
+        const cost = cents(list[0].deliveredUsd);
+        const bestNet = (sale - fee - cost) / 100;
+        kpis.innerHTML = [
+          ["Shop fees", fmtUsd(fee / 100)],
+          ["Best profit per order", fmtUsd(bestNet)],
+          [orders + " orders a month", fmtUsd(bestNet * orders)],
+          ["Price to keep 30%", fmtUsd(priceFor30(cost, channel, row.category))]
+        ].map(([label, amount]) => '<div class="kpi"><p class="k-label">' + esc(label) + '</p><p class="k-val">' + esc(amount) + '</p></div>').join("");
+      }
+      rows.innerHTML = list.map((s, idx) => {
+        const net = (sale - fee - cents(s.deliveredUsd)) / 100;
+        const url = quoteUrl(row, s, view, sale);
+        const detail = s.baseUsd != null && s.shippingUsd != null
+          ? fmtUsd(s.baseUsd) + " item + " + fmtUsd(s.shippingUsd) + " US shipping = " + fmtUsd(s.deliveredUsd)
+          : fmtUsd(s.deliveredUsd) + " US delivered";
+        const days = s.daysToDoor ? " · " + s.daysToDoor.min + "-" + s.daysToDoor.max + "d to door" : "";
+        const cost = (s.size || s.method ? (s.size || s.method) + " · " : "") + detail + days;
+        const label = view ? "Check profit" : "Check cost";
+        return '<div class="row' + (idx ? "" : " best") + '"><div class="row-main">' +
+          '<p class="row-title">' + esc(s.supplier) + (idx ? "" : '<span class="badge">Lowest cost</span>') + '</p>' +
+          '<p class="row-sub">' + esc(cost) + '</p></div><div class="row-right">' +
+          (fee == null ? "" : '<div class="row-num"><p class="big">' + fmtUsd(net) + '</p><p class="small">' +
+            Math.round(net * 10000 / sale) + '% margin · ' + fmtWhole(net * orders) + '/mo</p></div>') +
+          (url ? '<a class="cta" href="' + esc(url) + '" aria-label="' + label + ' at ' + esc(s.supplier) + '" target="_blank" rel="noopener">' + label + '</a>' : "") +
+          '</div></div>';
+      }).join("");
+      if (!connected.length) notice("No direct connection to this shop is listed. Check these delivered costs for manual orders.");
+      else {
+        if (left.length) notice("No direct shop connection listed for " + left.join(", ") + ".");
+        if (fee == null) notice("We don’t have a verified Amazon fee for this category. The figures above are delivery-inclusive costs only.");
+        else if (!view) notice("Profit here includes the Offsite Ads fee. The comparison opens on delivered costs only.");
+        if (!shop) notice("Confirm that the printer connects to your store before signing up.");
+      }
     }
 
     function renderTariff() {
@@ -786,7 +856,7 @@
         `;
 
         const regionCode = { eu: "EU", uk: "UK", canada: "CA", australia: "AU" }[market];
-        const calcUrl = `https://bestprintondemand.co/tools/shipping-calculator?product=${encodeURIComponent(row.productKey)}&region=${regionCode}&utm_source=github&utm_medium=pages-tariff`;
+        const calcUrl = mEntry?.path?.startsWith("/") && !mEntry.path.startsWith("//") ? "https://bestprintondemand.co" + mEntry.path + "?utm_source=github&utm_medium=pages-tariff" : `https://bestprintondemand.co/tools/shipping-calculator?product=${encodeURIComponent(row.productKey)}&region=${regionCode}&utm_source=github&utm_medium=pages-tariff`;
         rowsHtml = mEntry ? `
           <div class="row best">
             <div class="row-main">
@@ -798,7 +868,7 @@
                 <p class="big">${fmtUsd(mEntry.deliveredUsd)}</p>
                 <p class="small">${mEntry.madeLocally ? "Skips border duty" : "Check local options"}</p>
               </div>
-              <a class="cta" href="${calcUrl}" target="_blank" rel="noopener">Compare all ${regionCode} suppliers</a>
+              <a class="cta" href="${esc(calcUrl)}" target="_blank" rel="noopener">Compare all ${regionCode} suppliers</a>
             </div>
           </div>
         ` : `
@@ -808,7 +878,7 @@
               <p class="row-sub">See every local UK/EU/CA/AU supplier quote and VAT calculation on BestPrintOnDemand.</p>
             </div>
             <div class="row-right">
-              <a class="cta" href="${calcUrl}" target="_blank" rel="noopener">Open ${regionCode} calculator</a>
+              <a class="cta" href="${esc(calcUrl)}" target="_blank" rel="noopener">Open ${regionCode} calculator</a>
             </div>
           </div>
         `;

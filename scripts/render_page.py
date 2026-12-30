@@ -21,8 +21,9 @@ import time
 import urllib.parse
 import urllib.request
 
+from quotes import SITE, anchor, checked_offer, comparison_choice, link, quote, selection, verify_links
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SITE = "https://bestprintondemand.co"
 PAGE = "https://founden-bot.github.io/print-on-demand-benchmark-2027/"
 UA = "print-on-demand-benchmark-2027 refresh (+https://github.com/founden-bot/print-on-demand-benchmark-2027)"
 THREE = ["Printify", "Printful", "Gelato"]
@@ -109,10 +110,6 @@ def between(text, name, new, comment=("<!-- ", " -->")):
     return text[: text.index(a) + len(a)] + "\n" + new + "\n" + text[text.index(b):]
 
 
-def link(path, campaign_medium="jan2027-calc", source="github_pages"):
-    return f"{SITE}{path}?utm_source={source}&utm_medium={campaign_medium}&utm_campaign=jan2027-pod-launch"
-
-
 today = dt.datetime.now(dt.timezone.utc).date()
 DAY = f"{today:%B} {today.day}, {today.year}"
 
@@ -122,12 +119,16 @@ for slug, name, short, blank, price, size in PRODUCTS:
     if size:
         params["print_size"] = size
     data = get(f"products/{slug}/costs", **params)
-    offers = priced(data["offers"], blank)
+    selection(data["product"]["page"], slug, size, price)
+    offers = [checked_offer(data, o, slug, size, price) for o in priced(data["offers"], blank)]
+    for o in reaches(offers, "etsy"):
+        if (o.get("profit") or {}).get("profitUsd") != keeps(price, o["totalUsd"])["etsy"]:
+            raise ValueError(f"{slug} does not match the Etsy quote for {o['supplier']}")
     three = {s: next((o for o in offers if o["supplier"] == s), None) for s in THREE}
     if not all(three.values()):
         sys.exit(f"{slug}: no complete price for {[s for s, o in three.items() if not o]}")
     best = min(THREE, key=lambda s: three[s]["totalUsd"])
-    table.append({"slug": slug, "name": name, "short": short, "blank": blank, "price": price, "three": three, "best": best, "offers": offers, "all": priced(data["offers"])})
+    table.append({"slug": slug, "size": size, "category": data["product"]["category"].lower().replace(" ", "-"), "name": name, "short": short, "blank": blank, "price": price, "three": three, "best": best, "offers": offers, "all": priced(data["offers"])})
 
 by = {r["slug"]: r for r in table}
 duel = get("compare", supplier_a="printify", supplier_b="printful")
@@ -141,11 +142,11 @@ rows_html = []
 for r in table:
     k = keeps(r["price"], r["three"][r["best"]]["totalUsd"])
     rows_html.append(
-        f'            <tr><td><a href="{html.escape(link("/products/" + r["slug"]))}" target="_blank" rel="noopener">{html.escape(r["name"])}</a></td>'
+        f'            <tr><td><a href="{html.escape(quote(r))}" target="_blank" rel="noopener">{html.escape(r["name"])}</a></td>'
         + cell.format(usd(r["price"]))
-        + "".join(f'<td class="n{" low" if s == r["best"] else ""}">{usd(r["three"][s]["totalUsd"])}</td>' for s in THREE)
+        + "".join(f'<td class="n{" low" if s == r["best"] else ""}">{anchor(usd(r["three"][s]["totalUsd"]), quote(r, r["three"][s]))}</td>' for s in THREE)
         + f'<td class="low">{r["best"]}</td>'
-        + "".join(cell.format(usd(k[c])) for c in ("etsy", "shopify", "tiktok"))
+        + "".join(cell.format(anchor(usd(k[c]), quote(r, shop=c))) for c in ("etsy", "shopify", "tiktok"))
         + "</tr>"
     )
 
@@ -153,7 +154,7 @@ rows_md = []
 for r in table:
     k = keeps(r["price"], r["three"][r["best"]]["totalUsd"])
     rows_md.append(
-        f'| [{r["name"]}]({link("/products/" + r["slug"], "readme", "github")}) | {usd(r["price"])} | '
+        f'| [{r["name"]}]({quote(r, medium="readme", source="github")}) | {usd(r["price"])} | '
         + " | ".join(usd(r["three"][s]["totalUsd"]) for s in THREE)
         + f' | **{r["best"]}** | **{usd(k["etsy"])}** | **{usd(k["shopify"])}** | **{usd(k["tiktok"])}** |'
     )
@@ -202,7 +203,7 @@ else:
     note = "Shipping includes any holiday surcharge a supplier charges at the moment."
 intro_html = (
     f'      <p class="intro">Read on {DAY}. Each supplier price is one item on the free plan, printed and delivered in the US. '
-    f"The last three columns are what you keep with the cheapest of the three when you offer free US shipping, after the shop's fees and before ads. {note}</p>"
+    f"The last three columns show what you keep with the cheapest of the three after shop fees and before ads. Open a profit figure to check that shop’s fees and sale price. Tote sizes vary by supplier. {note}</p>"
 )
 
 ld = [
@@ -226,7 +227,7 @@ for r in table:
         k = keeps(r["price"], o["totalUsd"])
         pct = lambda v: f"{100 * v / r['price']:.1f}"
         w.writerow([today.isoformat(), r["slug"], r["name"], r["blank"] or "", s, o["baseUsd"], o["shippingUsd"], o["totalUsd"], f"{r['price']:.1f}",
-                    k["etsy"], pct(k["etsy"]), k["shopify"], pct(k["shopify"]), k["tiktok"], pct(k["tiktok"]), f"{SITE}/products/{r['slug']}"])
+                    k["etsy"], pct(k["etsy"]), k["shopify"], pct(k["shopify"]), k["tiktok"], pct(k["tiktok"]), quote(r, o, medium="margin-feed", source="google_sheets")])
 
 # --- one page per bestseller -----------------------------------------------------------------------
 # slug: file, title and heading, what the item price covers, what a different blank is called
@@ -262,9 +263,9 @@ def product_page(r):
         if cheaper:
             extra = f"      <p>Another {other} can cost less, with a different fabric and fit: " + html.escape(sentence([f"{usd(o['totalUsd'])} at {o['supplier']} ({o['blank'] or 'make not named'})" for o in cheaper[:3]])) + ".</p>\n"
     body = "\n".join(
-        f'          <tr><td><a href="{html.escape(link(urllib.parse.urlparse(o["supplierPage"]).path, "product-page"))}">{html.escape(o["supplier"])}</a></td>'
+        f'          <tr><td><a href="{html.escape(quote(r, o, "etsy" if "etsy" in REACH.get(o["supplier"], set()) else None, "product-page"))}">{html.escape(o["supplier"])}</a></td>'
         f'<td class="n low">{usd(o["totalUsd"])}</td>'
-        + "".join(f'<td class="n">{usd(keeps(price, o["totalUsd"])[c]) if c in REACH.get(o["supplier"], set()) else "No link"}</td>' for c, _ in SHOPS)
+        + "".join(f'<td class="n">{anchor(usd(keeps(price, o["totalUsd"])[c]), quote(r, o, c, "product-page")) if c in REACH.get(o["supplier"], set()) else "No link"}</td>' for c, _ in SHOPS)
         + f'<td class="n">{usd(o["baseUsd"])}</td><td class="n">{usd(o["shippingUsd"]) if o["shippingUsd"] else "Free"}</td></tr>' for o in offers)
     others = " · ".join(f'<a href="./{PAGES[x["slug"]][0]}.html">{html.escape(x["name"])}</a>' for x in table if x["slug"] in PAGES and x["slug"] != r["slug"])
     url = f"{PAGE}{file}.html"
@@ -299,7 +300,7 @@ def product_page(r):
       <p class="disclosure" style="margin-top:12px;">Some of the links are from our partners. We might earn a commission if you click one.</p>
       <p style="margin-top:16px;">Prices are for one item on each supplier's free plan, before tax, and are read again every day. "No link" means the supplier has no connection to that shop open to every seller. Suppliers that do not publish an exact shipping rate are left out.</p>
       <h3>Try your own price</h3>
-      <p>The <a href="./">free profit calculator</a> does the same sum for 99 products, and <a href="{html.escape(link("/products/" + r["slug"], "product-page"))}">BestPrintOnDemand</a> has sizes, colors, delivery times and prices for the UK, EU, Canada and Australia.</p>
+      <p>Open any profit figure to check that sale, or <a href="./?item={r['slug']}{'-' + r['size'] if r['size'] else ''}&amp;sell={price}#panel-profit">try a different selling price</a>. <a href="{html.escape(quote(r, low, "etsy" if "etsy" in REACH.get(low["supplier"], set()) else None, "product-page"))}">BestPrintOnDemand</a> has sizes, colors, delivery times and prices for the UK, EU, Canada and Australia.</p>
       <h3>Other bestsellers</h3>
       <p>{others}</p>
     </main>
@@ -313,10 +314,14 @@ pages = dict(product_page(r) for r in table if r["slug"] in PAGES)
 
 
 # --- four questions sellers ask in January ---------------------------------------------------------
+def answer_link(label, r, o=None, shop="etsy"):
+    return label, quote(r, o, shop, "answer-page")
+
+
 def rows_of(head, rows):
     """A table: the first column is words, the rest are figures."""
     h = "".join(f'<th{"" if i == 0 else " class=" + chr(34) + "n" + chr(34)}>{html.escape(x)}</th>' for i, x in enumerate(head))
-    b = "\n".join("          <tr>" + "".join(f'<td{"" if i == 0 else " class=" + chr(34) + ("n low" if i == 1 else "n") + chr(34)}>{html.escape(x)}</td>' for i, x in enumerate(r)) + "</tr>" for r in rows)
+    b = "\n".join("          <tr>" + "".join(f'<td{"" if i == 0 else " class=" + chr(34) + ("n low" if i == 1 else "n") + chr(34)}>{anchor(*x) if isinstance(x, tuple) else html.escape(x)}</td>' for i, x in enumerate(r)) + "</tr>" for r in rows)
     return f'      <div class="matrix fit" style="margin-top:16px;">\n        <table>\n          <tr>{h}</tr>\n{b}\n        </table>\n      </div>'
 
 
@@ -419,7 +424,7 @@ rows = []
 for r in table:
     o = reaches(r["offers"], "tiktok")[0]
     k = keeps(r["price"], o["totalUsd"])["tiktok"]
-    rows.append([f"{r['name']} at {usd(r['price'])}", usd(k), usd(k - fee(r["price"], 0.15, 0)), o["supplier"], usd(o["totalUsd"])])
+    rows.append([answer_link(f"{r['name']} at {usd(r['price'])}", r, o, "tiktok"), usd(k), usd(k - fee(r["price"], 0.15, 0)), o["supplier"], usd(o["totalUsd"])])
 t0 = reaches(by["unisex-tee"]["offers"], "tiktok")[0]
 k0 = keeps(25, t0["totalUsd"])["tiktok"]
 big = [o for o in three_sorted(tee)]
@@ -463,19 +468,19 @@ for r in table:
     edge = round(shop_net - etsy_net, 2)
     be = int((29.0 / edge) + 0.9999) if edge > 0 else 0
     etsy_shop_rows.append([
-        f"{r['name']} ({best_name})",
+        answer_link(f"{r['name']} ({best_name})", r),
         usd(landed),
         usd(price),
         usd(etsy_net),
         usd(etsy_oa_net),
-        usd(shop_net),
+        answer_link(usd(shop_net), r, shop="shopify"),
         f"{be} orders/mo" if be else "n/a",
     ])
 
 file, text = answer_page(
     "etsy-vs-shopify-print-on-demand-profit-2027",
     f"Etsy vs Shopify print-on-demand profit ({MONTH})",
-    "Shopify Basic ($29/mo) keeps $1.50 to $3.30 more per print-on-demand order than Etsy Standard, covering its monthly fee in roughly 9 to 20 orders depending on the product.",
+    "Compare what each sale leaves after shop fees and how many sales cover the monthly subscription.",
     [
         f"Every row below uses today's cheapest US delivered price among Printify, Printful and Gelato (read {DAY}) with free US shipping baked into the retail price.",
         rows_of(
@@ -497,17 +502,17 @@ ANSWERS[file] = "Etsy vs Shopify profit"
 
 # 6. Free January 2027 POD Unit-Economics & Profit Sheet Download Hub
 kit_rows = [
-    [r["name"], usd(r["three"]["Printify"]["totalUsd"]), usd(r["three"]["Printful"]["totalUsd"]), usd(r["three"]["Gelato"]["totalUsd"]), f"{r['best']} ({usd(r['three'][r['best']]['totalUsd'])})"]
+    [answer_link(r["name"], r), usd(r["three"]["Printify"]["totalUsd"]), usd(r["three"]["Printful"]["totalUsd"]), usd(r["three"]["Gelato"]["totalUsd"]), f"{r['best']} ({usd(r['three'][r['best']]['totalUsd'])})"]
     for r in table
 ]
 file, text = answer_page(
     "january-2027-pod-launch-kit",
     f"Free January 2027 print-on-demand profit sheet and launch kit ({MONTH})",
-    "Download the 6-tab Excel/Google Sheets profit calculator (238 live formulas) and 3-page PDF shipping-margin reference built from live Printify, Printful and Gelato US quotes.",
+    "Download the six-tab profit workbook and the three-page shipping reference. Both use the starting poster size (8×10 in). The table below prices the larger 18×24 in poster.",
     [
-        f"Comparing base print price alone misleads new sellers on wall art, mugs and framed prints because shipping accounts for 40% to 60% of true delivered cost. Below are today's US delivered totals (read {DAY}):",
+        f"Open a product to check its printed price and US shipping separately. We read these totals on {DAY}.",
         rows_of(["Product", "Printify landed", "Printful landed", "Gelato landed", "Cheapest landed"], kit_rows),
-        "      <ul><li><strong>6-tab Profit Workbook (.xlsx):</strong> interactive SKU and channel calculator, 11-SKU US landed matrix, shipping-margin traps, Etsy/Shopify/TikTok Shop fee schedule, and Printify Premium break-even analysis (<a href=\"https://github.com/founden-bot/print-on-demand-benchmark-2027/releases/download/v2027.5-jan-seller-kit/BestPrintOnDemand-2027-POD-Profit-Sheet.xlsx\">Download .xlsx</a>).</li><li><strong>3-page Visual Reference (.pdf):</strong> print-ready unit-economics and shipping-split summary for Q1 store launches (<a href=\"https://github.com/founden-bot/print-on-demand-benchmark-2027/releases/download/v2027.5-jan-seller-kit/BestPrintOnDemand-2027-POD-Unit-Economics-Reference.pdf\">Download .pdf</a>).</li></ul>",
+        "      <ul><li><strong>6-tab Profit Workbook (.xlsx):</strong> interactive SKU and channel calculator, 11-SKU US landed matrix, shipping-margin traps, Etsy/Shopify/TikTok Shop fee schedule, and Printify Premium break-even analysis (<a href=\"./BestPrintOnDemand-2027-POD-Profit-Sheet.xlsx\">Download .xlsx</a>).</li><li><strong>3-page Visual Reference (.pdf):</strong> print-ready unit-economics and shipping-split summary for Q1 store launches (<a href=\"./BestPrintOnDemand-2027-POD-Unit-Economics-Reference.pdf\">Download .pdf</a>).</li></ul>",
         "Need live quotes refreshed daily across 99+ products, UK/EU/CA/AU fulfillment, or multi-item Etsy combined shipping? Open the live calculators below.",
     ],
     [
@@ -527,6 +532,8 @@ page = between(page, "rows", "\n".join(rows_html))
 page = between(page, "answers", answers_html)
 page = between(page, "ld", ld_html)
 page = between(page, "pages", "      <p>" + " · ".join(f'<a href="./{PAGES[r["slug"]][0]}.html">{html.escape(r["name"])}</a>' for r in table if r["slug"] in PAGES) + "</p>\n      <h3>For sellers starting in January</h3>\n      <p>" + " · ".join(f'<a href="./{f}.html">{html.escape(w)}</a>' for f, w in ANSWERS.items()) + "</p>")
+choices = [comparison_choice(r) for r in table if r["slug"] in PAGES]
+page = between(page, "sizes", '  <script type="application/json" id="size-quotes">' + json.dumps(choices).replace("</", "<\\/") + "</script>")
 page = between(page, "reach", '  <script type="application/json" id="reach">' + json.dumps({k.lower().replace(" ", "-"): sorted(v) for k, v in REACH.items()}) + "</script>")
 readme = (ROOT / "README.md").read_text()
 readme = between(readme, "rows", "\n" + f"Read on {DAY}.\n\n| Product | You charge | Printify | Printful | Gelato | Cheapest | Kept on Etsy | Kept on Shopify | Kept on TikTok Shop |\n| --- | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: |\n" + "\n".join(rows_md) + "\n\nEvery supplier for one product: " + ", ".join(f'[{r["name"]}]({PAGE}{PAGES[r["slug"]][0]}.html)' for r in table if r["slug"] in PAGES) + ".\n\nFor sellers starting out: " + ", ".join(f"[{w}]({PAGE}{f}.html)" for f, w in ANSWERS.items()) + ".\n")
@@ -541,6 +548,7 @@ if "\u2014" in page + readme:
     sys.exit("long dash in the output")
 if any("\u2014" in p for p in pages.values()):
     sys.exit("long dash in a product page")
+verify_links(table, PAGES, pages, page, readme, buf.getvalue())
 (ROOT / "docs/index.html").write_text(page)
 for file, text in pages.items():
     (ROOT / "docs" / f"{file}.html").write_text(text)
