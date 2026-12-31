@@ -1,8 +1,8 @@
 # 2027 Print-on-Demand Shipping-Speed, Base-Cost & Tariff Benchmark
 
-> Primary-source, hourly-updated 2027 print-on-demand dataset covering 99 product types, 60 exact blank models, supplier US order-to-door shipping SLAs, and 2027 US/EU/UK tariff and local-fulfillment rules. Free to cite under CC BY 4.0 with attribution to BestPrintOnDemand (https://bestprintondemand.co/print-on-demand-benchmark-2027).
+> Primary-source, hourly-updated 2027 print-on-demand dataset covering 99 product types, 61 exact blank models, supplier US order-to-door shipping SLAs, and 2027 US/EU/UK tariff and local-fulfillment rules. Free to cite under CC BY 4.0 with attribution to BestPrintOnDemand (https://bestprintondemand.co/print-on-demand-benchmark-2027).
 
-Prices read: 2026-12-30. Tariffs read: 2026-12-25. Abroad costs read 2026-12-22, ECB rates of 2026-12-21; markets: UK, Canada, Australia, Europe.
+Prices read: 2026-12-31. Tariffs read: 2026-12-25. Abroad costs read 2026-12-22, ECB rates of 2026-12-21; markets: UK, Canada, Australia, Europe.
 
 - Canonical page: https://bestprintondemand.co/print-on-demand-benchmark-2027
 - JSON dataset: https://bestprintondemand.co/pod-benchmark-2027.json
@@ -19,7 +19,7 @@ Prices read: 2026-12-30. Tariffs read: 2026-12-25. Abroad costs read 2026-12-22,
 - US Unisex T-shirt (Bella+Canvas 3001, DTG): cheapest like-for-like delivered total is $16.04 at Fourthwall (median $17.27, spread $6.51 across 7 suppliers; Etsy list price for 30% net margin is $27.26).
 - US Pullover Hoodie (Gildan 18500, DTG): cheapest like-for-like delivered total is $29.05 at Printify (median $30.49, spread $6.74).
 - US 11oz Ceramic Mug (sublimation): cheapest delivered total is $9.14 at Teelaunch (median $12.64).
-- Exact blank benchmark (60 models compared across 2+ suppliers): Comfort Colors 1717 starts at $18.00 US delivered via Printify (median $19.78, spread $2.95).
+- Exact blank benchmark (61 models compared across 2+ suppliers): Comfort Colors 1717 starts at $18.00 US delivered via Printify (median $19.78, spread $2.95).
 - US shipping speed: fastest published order-to-door option is Printify Express Delivery at 2-3 business days (production included, Bella+Canvas 3001 & Gildan 5000 front prints); standard US DTG order-to-door runs 5-11 business days at Printful.
 - 2027 tariffs and local fulfillment: the $800 US de minimis exemption ended Aug 29, 2025 (statutory end Jul 1, 2027), leaving cross-border US orders facing 10% to 12.5% added duty (proposed 15% EU and up to 20% China, hearings Jan 25, 2027); EU imports add €5 per item kind (€3 duty + €2 handling). Printing inside the EU is cheaper on 40 of 40 comparable non-apparel products.
 
@@ -29,7 +29,7 @@ Prices read: 2026-12-30. Tariffs read: 2026-12-25. Abroad costs read 2026-12-22,
 |---|---|---|---|---|---|---|
 | Printify | US print providers (Printify Choice) | included in quote | 2-5 | n/a | 2-3 | business days |
 | Printful | US in-house facilities (NC, TX, CA) | 2-7 | 3-4 | 5-11 | 3-10 | business days |
-| Gelato | US local partner network | included in quote | included in quote | 12-14 | 7-8 | calendar days |
+| Gelato | US local partner network | included in quote | included in quote | 8-11 | 6 | calendar days |
 | Tapstitch | Los Angeles, CA (US-made streetwear line) | 1-2 | 3-5 | 4-7 | 4-7 | days |
 | PrintKK (US-made) | Pomona, CA (Made in USA range) | 1-3 | 3-15 | 4-18 | 4-18 | business days |
 
@@ -176,7 +176,7 @@ US local makers: 71 of 71 | EU local makers: 47 (cheaper than cross-border on 40
 | Foam Boards | print | $38.04 (Gelato) | $43.86 | 2 | n/a | $63.62 | n/a | n/a | C$57.19 | n/a |
 | Wall Decals | print | $24.86 (Printify) | $24.86 | 1 | n/a | $41.83 | n/a | n/a | n/a | n/a |
 
-## Summary by Exact Blank Model (60 Blanks)
+## Summary by Exact Blank Model (61 Blanks)
 
 | Blank model | Product | Cheapest US delivered | Median | Suppliers | Fastest to a US door | Price for 30% on Etsy |
 |---|---|---|---|---|---|---|
@@ -227,6 +227,7 @@ US local makers: 71 of 71 | EU local makers: 47 (cheaper than cross-border on 40
 | Econscious EC8000 | Organic Cotton Tote Bag | $20.96 (Printful) | $21.09 | 2 | 5-11 days (Printful) | $35.39 |
 | Flexfit 8110 | Visor | $23.44 (Printful) | $25.40 | 2 | 5-11 days (Printful) | $39.49 |
 | Gildan 18000B | Youth Crewneck Sweatshirt | $22.73 (Printful) | $23.88 | 2 | 5-11 days (Printful) | $38.32 |
+| Independent Trading PRM4500 | Embroidered Pigment-Dyed Hoodie | $56.01 (Printful) | $57.13 | 2 | 5-11 days (Printful) | $93.33 |
 | Independent Trading SS4500Z | Unisex Zip Hoodie | $45.54 (Printify) | $45.55 | 2 | 5-11 days (Printful) | $76.02 |
 | Jerzees 975MPR | Jerzees 975MPR Unisex Joggers | $32.19 (Printful) | $33.82 | 2 | 5-11 days (Printful) | $53.96 |
 | Port Authority K500 | Embroidered Polo Shirt | $26.11 (Printful) | $27.24 | 2 | 5-11 days (Printful) | $43.90 |
@@ -247,13 +248,13 @@ US local makers: 71 of 71 | EU local makers: 47 (cheaper than cross-border on 40
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Fourthwall | $11.75 | $4.29 | $16.04 | not stated |
-| Gelato | $10.69 | $5.39 | $16.08 | not stated |
-| Printify | $11.29 | $5.35 | $16.64 | not stated |
-| Printful | $11.92 | $5.35 | $17.27 | 5-11 |
-| Apliiq | $15.59 | $5.96 | $21.55 | not stated |
-| Inkthreadable | $10.23 | $11.46 | $21.69 | not stated |
-| Two Fifteen | $10.23 | $12.32 | $22.55 | not stated |
+| [Fourthwall](https://bestprintondemand.co/products/unisex-tee?quote_supplier=fourthwall#offers) | $11.75 | $4.29 | $16.04 | not stated |
+| [Gelato](https://bestprintondemand.co/products/unisex-tee?quote_supplier=gelato#offers) | $10.69 | $5.39 | $16.08 | not stated |
+| [Printify](https://bestprintondemand.co/products/unisex-tee?quote_supplier=printify#offers) | $11.29 | $5.35 | $16.64 | not stated |
+| [Printful](https://bestprintondemand.co/products/unisex-tee?quote_supplier=printful#offers) | $11.92 | $5.35 | $17.27 | 5-11 |
+| [Apliiq](https://bestprintondemand.co/products/unisex-tee?quote_supplier=apliiq#offers) | $15.59 | $5.96 | $21.55 | not stated |
+| [Inkthreadable](https://bestprintondemand.co/products/unisex-tee?quote_supplier=inkthreadable#offers) | $10.23 | $11.46 | $21.69 | not stated |
+| [Two Fifteen](https://bestprintondemand.co/products/unisex-tee?quote_supplier=two-fifteen#offers) | $10.23 | $12.32 | $22.55 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/unisex-tee
 
@@ -261,8 +262,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/unisex-tee
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $1.58 | $4.99 | $6.57 | not stated |
-| Printful | $2.34 | $4.89 | $7.23 | 5-9 |
+| [Printify](https://bestprintondemand.co/products/kiss-cut-sticker?quote_supplier=printify#offers) (3×3 in) | $1.58 | $4.99 | $6.57 | not stated |
+| [Printful](https://bestprintondemand.co/products/kiss-cut-sticker?quote_supplier=printful#offers) (3×3 in) | $2.34 | $4.89 | $7.23 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/kiss-cut-sticker
 
@@ -270,9 +271,9 @@ Every supplier's price for it: https://bestprintondemand.co/products/kiss-cut-st
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Gelato | $14.30 | $4.39 | $18.69 | not stated |
-| Printful | $14.94 | $5.09 | $20.03 | 5-11 |
-| Printify | $21.07 | $5.39 | $26.46 | 7-12 |
+| [Gelato](https://bestprintondemand.co/products/dad-hat?quote_supplier=gelato#offers) | $14.30 | $4.39 | $18.69 | not stated |
+| [Printful](https://bestprintondemand.co/products/dad-hat?quote_supplier=printful#offers) | $14.94 | $5.09 | $20.03 | 5-11 |
+| [Printify](https://bestprintondemand.co/products/dad-hat?quote_supplier=printify#offers) | $21.07 | $5.39 | $26.46 | 7-12 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/dad-hat
 
@@ -280,10 +281,10 @@ Every supplier's price for it: https://bestprintondemand.co/products/dad-hat
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Gelato | $10.40 | $4.79 | $15.19 | not stated |
-| Printify | $11.48 | $5.39 | $16.87 | not stated |
-| Podbase | $10.64 | $6.36 | $17.00 | 5-10 |
-| Printful | $14.23 | $5.59 | $19.82 | 5-9 |
+| [Gelato](https://bestprintondemand.co/products/phone-case?quote_supplier=gelato#offers) | $10.40 | $4.79 | $15.19 | not stated |
+| [Printify](https://bestprintondemand.co/products/phone-case?quote_supplier=printify#offers) | $11.48 | $5.39 | $16.87 | not stated |
+| [Podbase](https://bestprintondemand.co/products/phone-case?quote_supplier=podbase#offers) | $10.64 | $6.36 | $17.00 | 5-10 |
+| [Printful](https://bestprintondemand.co/products/phone-case?quote_supplier=printful#offers) | $14.23 | $5.59 | $19.82 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/phone-case
 
@@ -291,9 +292,9 @@ Every supplier's price for it: https://bestprintondemand.co/products/phone-case
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Gelato | $6.45 | $5.30 | $11.75 | not stated |
-| Printify | $4.87 | $7.39 | $12.26 | not stated |
-| Printful | $7.03 | $5.39 | $12.42 | 5-9 |
+| [Gelato](https://bestprintondemand.co/products/poster-matte?quote_supplier=gelato#offers) (8×10 in) | $6.45 | $5.30 | $11.75 | not stated |
+| [Printify](https://bestprintondemand.co/products/poster-matte?quote_supplier=printify#offers) (8×10 in) | $4.87 | $7.39 | $12.26 | not stated |
+| [Printful](https://bestprintondemand.co/products/poster-matte?quote_supplier=printful#offers) (8×10 in) | $7.03 | $5.39 | $12.42 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/poster-matte
 
@@ -301,11 +302,11 @@ Every supplier's price for it: https://bestprintondemand.co/products/poster-matt
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $19.86 | $9.19 | $29.05 | 8-13 |
-| Gelato | $21.59 | $7.79 | $29.38 | not stated |
-| Fourthwall | $22.20 | $8.29 | $30.49 | not stated |
-| Printful | $22.63 | $9.19 | $31.82 | 5-11 |
-| Apliiq | $23.99 | $11.80 | $35.79 | not stated |
+| [Printify](https://bestprintondemand.co/products/pullover-hoodie?quote_supplier=printify#offers) | $19.86 | $9.19 | $29.05 | 8-13 |
+| [Gelato](https://bestprintondemand.co/products/pullover-hoodie?quote_supplier=gelato#offers) | $21.59 | $7.79 | $29.38 | not stated |
+| [Fourthwall](https://bestprintondemand.co/products/pullover-hoodie?quote_supplier=fourthwall#offers) | $22.20 | $8.29 | $30.49 | not stated |
+| [Printful](https://bestprintondemand.co/products/pullover-hoodie?quote_supplier=printful#offers) | $22.63 | $9.19 | $31.82 | 5-11 |
+| [Apliiq](https://bestprintondemand.co/products/pullover-hoodie?quote_supplier=apliiq#offers) | $23.99 | $11.80 | $35.79 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/pullover-hoodie
 
@@ -313,13 +314,13 @@ Every supplier's price for it: https://bestprintondemand.co/products/pullover-ho
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Teelaunch | $3.65 | $5.49 | $9.14 | not stated |
-| PrintKK | $9.89 | $0.00 | $9.89 | 4-21 |
-| CustomCat | $6.82 | $5.39 | $12.21 | not stated |
-| Fourthwall | $5.95 | $6.69 | $12.64 | not stated |
-| Printify | $5.02 | $7.69 | $12.71 | 8-13 |
-| Gelato | $6.26 | $6.89 | $13.15 | not stated |
-| Printful | $6.07 | $7.09 | $13.16 | 5-9 |
+| [Teelaunch](https://bestprintondemand.co/products/mug-11oz?quote_supplier=teelaunch#offers) (11 oz) | $3.65 | $5.49 | $9.14 | not stated |
+| [PrintKK](https://bestprintondemand.co/products/mug-11oz?quote_supplier=printkk#offers) (11 oz) | $9.89 | $0.00 | $9.89 | 4-21 |
+| [CustomCat](https://bestprintondemand.co/products/mug-11oz?quote_supplier=customcat#offers) (11 oz) | $6.82 | $5.39 | $12.21 | not stated |
+| [Fourthwall](https://bestprintondemand.co/products/mug-11oz?quote_supplier=fourthwall#offers) (11 oz) | $5.95 | $6.69 | $12.64 | not stated |
+| [Printify](https://bestprintondemand.co/products/mug-11oz?quote_supplier=printify#offers) (11 oz) | $5.02 | $7.69 | $12.71 | 8-13 |
+| [Gelato](https://bestprintondemand.co/products/mug-11oz?quote_supplier=gelato#offers) (11 oz) | $6.26 | $6.89 | $13.15 | not stated |
+| [Printful](https://bestprintondemand.co/products/mug-11oz?quote_supplier=printful#offers) (11 oz) | $6.07 | $7.09 | $13.16 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/mug-11oz
 
@@ -327,8 +328,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/mug-11oz
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $7.14 | $5.09 | $12.23 | 5-9 |
-| Printify | $7.39 | $5.39 | $12.78 | 6-11 |
+| [Printful](https://bestprintondemand.co/products/socks?quote_supplier=printful#offers) | $7.14 | $5.09 | $12.23 | 5-9 |
+| [Printify](https://bestprintondemand.co/products/socks?quote_supplier=printify#offers) | $7.39 | $5.39 | $12.78 | 6-11 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/socks
 
@@ -336,8 +337,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/socks
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $9.67 | $5.35 | $15.02 | not stated |
-| Gelato | $11.36 | $4.06 | $15.42 | not stated |
+| [Printify](https://bestprintondemand.co/products/tote-bag?quote_supplier=printify#offers) (15×16 in) | $9.67 | $5.35 | $15.02 | not stated |
+| [Gelato](https://bestprintondemand.co/products/tote-bag?quote_supplier=gelato#offers) | $11.36 | $4.06 | $15.42 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/tote-bag
 
@@ -345,8 +346,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/tote-bag
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $13.72 | $7.19 | $20.91 | 5-9 |
-| Printify | $10.63 | $11.29 | $21.92 | 8-13 |
+| [Printful](https://bestprintondemand.co/products/canvas?quote_supplier=printful#offers) (6×6 in) | $13.72 | $7.19 | $20.91 | 5-9 |
+| [Printify](https://bestprintondemand.co/products/canvas?quote_supplier=printify#offers) (6×6 in) | $10.63 | $11.29 | $21.92 | 8-13 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/canvas
 
@@ -354,8 +355,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/canvas
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $23.88 | $5.09 | $28.97 | 5-9 |
-| Printify | $36.74 | $6.49 | $43.23 | not stated |
+| [Printful](https://bestprintondemand.co/products/leggings?quote_supplier=printful#offers) | $23.88 | $5.09 | $28.97 | 5-9 |
+| [Printify](https://bestprintondemand.co/products/leggings?quote_supplier=printify#offers) | $36.74 | $6.49 | $43.23 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/leggings
 
@@ -363,8 +364,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/leggings
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $6.15 | $5.89 | $12.04 | 5-9 |
-| Printify | $6.31 | $6.29 | $12.60 | not stated |
+| [Printful](https://bestprintondemand.co/products/ceramic-ornament?quote_supplier=printful#offers) | $6.15 | $5.89 | $12.04 | 5-9 |
+| [Printify](https://bestprintondemand.co/products/ceramic-ornament?quote_supplier=printify#offers) | $6.31 | $6.29 | $12.60 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/ceramic-ornament
 
@@ -372,8 +373,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/ceramic-orn
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $8.06 | $13.89 | $21.95 | not stated |
-| Printful | $8.37 | $14.39 | $22.76 | 5-9 |
+| [Printify](https://bestprintondemand.co/products/wrapping-paper?quote_supplier=printify#offers) (30×36 in) | $8.06 | $13.89 | $21.95 | not stated |
+| [Printful](https://bestprintondemand.co/products/wrapping-paper?quote_supplier=printful#offers) (30×36 in) | $8.37 | $14.39 | $22.76 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/wrapping-paper
 
@@ -381,8 +382,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/wrapping-pa
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $17.17 | $8.19 | $25.36 | 5-9 |
-| Printify | $17.13 | $9.19 | $26.32 | not stated |
+| [Printful](https://bestprintondemand.co/products/christmas-stocking?quote_supplier=printful#offers) (10.25×16 in) | $17.17 | $8.19 | $25.36 | 5-9 |
+| [Printify](https://bestprintondemand.co/products/christmas-stocking?quote_supplier=printify#offers) (10.25×16 in) | $17.13 | $9.19 | $26.32 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/christmas-stocking
 
@@ -390,8 +391,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/christmas-s
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $43.91 | $7.69 | $51.60 | not stated |
-| Printful | $43.95 | $8.19 | $52.14 | 5-9 |
+| [Printify](https://bestprintondemand.co/products/christmas-tree-skirt?quote_supplier=printify#offers) | $43.91 | $7.69 | $51.60 | not stated |
+| [Printful](https://bestprintondemand.co/products/christmas-tree-skirt?quote_supplier=printful#offers) | $43.95 | $8.19 | $52.14 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/christmas-tree-skirt
 
@@ -399,8 +400,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/christmas-t
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $5.35 | $6.39 | $11.74 | not stated |
-| Printful | $5.38 | $6.39 | $11.77 | 5-9 |
+| [Printify](https://bestprintondemand.co/products/paper-gift-bag?quote_supplier=printify#offers) (5.5×8.375 in) | $5.35 | $6.39 | $11.74 | not stated |
+| [Printful](https://bestprintondemand.co/products/paper-gift-bag?quote_supplier=printful#offers) (5.5×8.375 in) | $5.38 | $6.39 | $11.77 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/paper-gift-bag
 
@@ -408,7 +409,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/paper-gift-
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $35.32 | $8.69 | $44.01 | 5-9 |
+| [Printful](https://bestprintondemand.co/products/aop-sweatshirt?quote_supplier=printful#offers) | $35.32 | $8.69 | $44.01 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/aop-sweatshirt
 
@@ -416,9 +417,9 @@ Every supplier's price for it: https://bestprintondemand.co/products/aop-sweatsh
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| PrintKK | $25.18 | $0.00 | $25.18 | 9-26 |
-| Printify | $20.36 | $10.79 | $31.15 | 6-11 |
-| Printful | $29.36 | $8.69 | $38.05 | 5-9 |
+| [PrintKK](https://bestprintondemand.co/products/blanket?quote_supplier=printkk#offers) (50×60 in) | $25.18 | $0.00 | $25.18 | 9-26 |
+| [Printify](https://bestprintondemand.co/products/blanket?quote_supplier=printify#offers) (50×60 in) | $20.36 | $10.79 | $31.15 | 6-11 |
+| [Printful](https://bestprintondemand.co/products/blanket?quote_supplier=printful#offers) (50×60 in) | $29.36 | $8.69 | $38.05 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/blanket
 
@@ -426,8 +427,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/blanket
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $30.89 | $10.79 | $41.68 | not stated |
-| Printful | $35.76 | $14.39 | $50.15 | 5-9 |
+| [Printify](https://bestprintondemand.co/products/sherpa-blanket?quote_supplier=printify#offers) (50×60 in) | $30.89 | $10.79 | $41.68 | not stated |
+| [Printful](https://bestprintondemand.co/products/sherpa-blanket?quote_supplier=printful#offers) (50×60 in) | $35.76 | $14.39 | $50.15 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/sherpa-blanket
 
@@ -435,8 +436,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/sherpa-blan
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $24.58 | $10.79 | $35.37 | not stated |
-| Printful | $27.80 | $9.19 | $36.99 | 5-9 |
+| [Printify](https://bestprintondemand.co/products/fleece-blanket?quote_supplier=printify#offers) (50×60 in) | $24.58 | $10.79 | $35.37 | not stated |
+| [Printful](https://bestprintondemand.co/products/fleece-blanket?quote_supplier=printful#offers) (50×60 in) | $27.80 | $9.19 | $36.99 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/fleece-blanket
 
@@ -444,9 +445,9 @@ Every supplier's price for it: https://bestprintondemand.co/products/fleece-blan
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Gelato | $7.91 | $8.39 | $16.30 | not stated |
-| Printify | $11.87 | $7.49 | $19.36 | not stated |
-| Printful | $11.67 | $9.19 | $20.86 | 5-9 |
+| [Gelato](https://bestprintondemand.co/products/wall-calendar?quote_supplier=gelato#offers) (8.5×11 in) | $7.91 | $8.39 | $16.30 | not stated |
+| [Printify](https://bestprintondemand.co/products/wall-calendar?quote_supplier=printify#offers) (10.8×8.4 in) | $11.87 | $7.49 | $19.36 | not stated |
+| [Printful](https://bestprintondemand.co/products/wall-calendar?quote_supplier=printful#offers) (10.8×8.4 in) | $11.67 | $9.19 | $20.86 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/wall-calendar
 
@@ -454,8 +455,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/wall-calend
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $6.56 | $8.19 | $14.75 | 5-9 |
-| Printify | $6.88 | $8.19 | $15.07 | 6-11 |
+| [Printful](https://bestprintondemand.co/products/desk-calendar?quote_supplier=printful#offers) (10×5 in) | $6.56 | $8.19 | $14.75 | 5-9 |
+| [Printify](https://bestprintondemand.co/products/desk-calendar?quote_supplier=printify#offers) (10×5 in) | $6.88 | $8.19 | $15.07 | 6-11 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/desk-calendar
 
@@ -463,8 +464,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/desk-calend
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $2.55 | $4.89 | $7.44 | 5-9 |
-| Printify | $4.32 | $6.39 | $10.71 | not stated |
+| [Printful](https://bestprintondemand.co/products/greeting-card?quote_supplier=printful#offers) (4×6 in) | $2.55 | $4.89 | $7.44 | 5-9 |
+| [Printify](https://bestprintondemand.co/products/greeting-card?quote_supplier=printify#offers) (5×7 in) | $4.32 | $6.39 | $10.71 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/greeting-card
 
@@ -472,9 +473,9 @@ Every supplier's price for it: https://bestprintondemand.co/products/greeting-ca
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $32.20 | $11.29 | $43.49 | 5-9 |
-| Gelato | $32.04 | $14.30 | $46.34 | not stated |
-| Printify | $35.89 | $12.89 | $48.78 | not stated |
+| [Printful](https://bestprintondemand.co/products/framed-poster?quote_supplier=printful#offers) (11×14 in) | $32.20 | $11.29 | $43.49 | 5-9 |
+| [Gelato](https://bestprintondemand.co/products/framed-poster?quote_supplier=gelato#offers) (11×14 in) | $32.04 | $14.30 | $46.34 | not stated |
+| [Printify](https://bestprintondemand.co/products/framed-poster?quote_supplier=printify#offers) (11×14 in) | $35.89 | $12.89 | $48.78 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/framed-poster
 
@@ -482,8 +483,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/framed-post
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $12.43 | $5.09 | $17.52 | 5-9 |
-| Printify | $14.65 | $12.99 | $27.64 | not stated |
+| [Printful](https://bestprintondemand.co/products/spiral-notebook?quote_supplier=printful#offers) (5.5×8.5 in) | $12.43 | $5.09 | $17.52 | 5-9 |
+| [Printify](https://bestprintondemand.co/products/spiral-notebook?quote_supplier=printify#offers) (5.5×8.5 in) | $14.65 | $12.99 | $27.64 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/spiral-notebook
 
@@ -491,8 +492,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/spiral-note
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $41.56 | $8.69 | $50.25 | 5-9 |
-| Printify | $60.43 | $9.79 | $70.22 | not stated |
+| [Printful](https://bestprintondemand.co/products/aop-hoodie?quote_supplier=printful#offers) | $41.56 | $8.69 | $50.25 | 5-9 |
+| [Printify](https://bestprintondemand.co/products/aop-hoodie?quote_supplier=printify#offers) | $60.43 | $9.79 | $70.22 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/aop-hoodie
 
@@ -500,7 +501,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/aop-hoodie
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| PrintKK | $24.11 | $0.00 | $24.11 | 6-22 |
+| [PrintKK](https://bestprintondemand.co/products/pajama-pants?quote_supplier=printkk#offers) | $24.11 | $0.00 | $24.11 | 6-22 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/pajama-pants
 
@@ -508,7 +509,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/pajama-pant
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $24.56 | $8.69 | $33.25 | not stated |
+| [Printify](https://bestprintondemand.co/products/satin-robe?quote_supplier=printify#offers) | $24.56 | $8.69 | $33.25 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/satin-robe
 
@@ -516,7 +517,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/satin-robe
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $62.40 | $10.79 | $73.19 | 6-11 |
+| [Printify](https://bestprintondemand.co/products/puffer-jacket?quote_supplier=printify#offers) | $62.40 | $10.79 | $73.19 | 6-11 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/puffer-jacket
 
@@ -524,7 +525,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/puffer-jack
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $42.04 | $6.29 | $48.33 | 6-11 |
+| [Printify](https://bestprintondemand.co/products/hawaiian-shirt?quote_supplier=printify#offers) | $42.04 | $6.29 | $48.33 | 6-11 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/hawaiian-shirt
 
@@ -532,8 +533,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/hawaiian-sh
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $30.87 | $6.29 | $37.16 | 6-11 |
-| Printful | $36.36 | $5.35 | $41.71 | 5-9 |
+| [Printify](https://bestprintondemand.co/products/baseball-jersey?quote_supplier=printify#offers) | $30.87 | $6.29 | $37.16 | 6-11 |
+| [Printful](https://bestprintondemand.co/products/baseball-jersey?quote_supplier=printful#offers) | $36.36 | $5.35 | $41.71 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/baseball-jersey
 
@@ -541,8 +542,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/baseball-je
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $26.24 | $6.79 | $33.03 | not stated |
-| Printful | $31.16 | $5.09 | $36.25 | 5-9 |
+| [Printify](https://bestprintondemand.co/products/sports-jersey?quote_supplier=printify#offers) | $26.24 | $6.79 | $33.03 | not stated |
+| [Printful](https://bestprintondemand.co/products/sports-jersey?quote_supplier=printful#offers) | $31.16 | $5.09 | $36.25 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/sports-jersey
 
@@ -550,7 +551,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/sports-jers
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $33.24 | $5.35 | $38.59 | 5-9 |
+| [Printful](https://bestprintondemand.co/products/hockey-jersey?quote_supplier=printful#offers) | $33.24 | $5.35 | $38.59 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/hockey-jersey
 
@@ -558,7 +559,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/hockey-jers
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $41.97 | $13.89 | $55.86 | 5-11 |
+| [Printful](https://bestprintondemand.co/products/denim-jacket?quote_supplier=printful#offers) | $41.97 | $13.89 | $55.86 | 5-11 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/denim-jacket
 
@@ -566,7 +567,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/denim-jacke
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $35.32 | $5.09 | $40.41 | 5-9 |
+| [Printful](https://bestprintondemand.co/products/rash-guard?quote_supplier=printful#offers) | $35.32 | $5.09 | $40.41 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/rash-guard
 
@@ -574,7 +575,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/rash-guard
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $14.79 | $8.69 | $23.48 | 5-11 |
+| [Printful](https://bestprintondemand.co/products/toddler-sweatshirt?quote_supplier=printful#offers) | $14.79 | $8.69 | $23.48 | 5-11 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/toddler-sweatshirt
 
@@ -582,8 +583,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/toddler-swe
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Gelato | $16.49 | $5.39 | $21.88 | not stated |
-| Printify | $18.15 | $5.35 | $23.50 | not stated |
+| [Gelato](https://bestprintondemand.co/products/performance-tee?quote_supplier=gelato#offers) | $16.49 | $5.39 | $21.88 | not stated |
+| [Printify](https://bestprintondemand.co/products/performance-tee?quote_supplier=printify#offers) | $18.15 | $5.35 | $23.50 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/performance-tee
 
@@ -591,9 +592,9 @@ Every supplier's price for it: https://bestprintondemand.co/products/performance
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Gelato | $29.86 | $7.79 | $37.65 | not stated |
-| Printful | $30.59 | $9.19 | $39.78 | 5-11 |
-| Printify | $31.29 | $9.19 | $40.48 | not stated |
+| [Gelato](https://bestprintondemand.co/products/garment-dye-sweatshirt?quote_supplier=gelato#offers) | $29.86 | $7.79 | $37.65 | not stated |
+| [Printful](https://bestprintondemand.co/products/garment-dye-sweatshirt?quote_supplier=printful#offers) | $30.59 | $9.19 | $39.78 | 5-11 |
+| [Printify](https://bestprintondemand.co/products/garment-dye-sweatshirt?quote_supplier=printify#offers) | $31.29 | $9.19 | $40.48 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/garment-dye-sweatshirt
 
@@ -601,8 +602,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/garment-dye
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $38.01 | $9.19 | $47.20 | 7-12 |
-| Printful | $40.75 | $9.19 | $49.94 | 5-11 |
+| [Printify](https://bestprintondemand.co/products/garment-dye-hoodie?quote_supplier=printify#offers) | $38.01 | $9.19 | $47.20 | 7-12 |
+| [Printful](https://bestprintondemand.co/products/garment-dye-hoodie?quote_supplier=printful#offers) | $40.75 | $9.19 | $49.94 | 5-11 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/garment-dye-hoodie
 
@@ -610,9 +611,9 @@ Every supplier's price for it: https://bestprintondemand.co/products/garment-dye
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $20.01 | $5.35 | $25.36 | 5-11 |
-| Gelato | $20.20 | $5.39 | $25.59 | not stated |
-| Printify | $22.32 | $5.35 | $27.67 | not stated |
+| [Printful](https://bestprintondemand.co/products/garment-dye-long-sleeve?quote_supplier=printful#offers) | $20.01 | $5.35 | $25.36 | 5-11 |
+| [Gelato](https://bestprintondemand.co/products/garment-dye-long-sleeve?quote_supplier=gelato#offers) | $20.20 | $5.39 | $25.59 | not stated |
+| [Printify](https://bestprintondemand.co/products/garment-dye-long-sleeve?quote_supplier=printify#offers) | $22.32 | $5.35 | $27.67 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/garment-dye-long-sleeve
 
@@ -620,7 +621,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/garment-dye
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $13.04 | $6.09 | $19.13 | not stated |
+| [Printify](https://bestprintondemand.co/products/pet-collar?quote_supplier=printify#offers) | $13.04 | $6.09 | $19.13 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/pet-collar
 
@@ -628,7 +629,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/pet-collar
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $17.65 | $7.69 | $25.34 | not stated |
+| [Printify](https://bestprintondemand.co/products/pet-leash?quote_supplier=printify#offers) | $17.65 | $7.69 | $25.34 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/pet-leash
 
@@ -636,8 +637,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/pet-leash
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| PrintKK | $15.63 | $0.00 | $15.63 | 5-21 |
-| Gelato | $33.64 | $23.39 | $57.03 | not stated |
+| [PrintKK](https://bestprintondemand.co/products/pet-hoodie?quote_supplier=printkk#offers) | $15.63 | $0.00 | $15.63 | 5-21 |
+| [Gelato](https://bestprintondemand.co/products/pet-hoodie?quote_supplier=gelato#offers) | $33.64 | $23.39 | $57.03 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/pet-hoodie
 
@@ -645,7 +646,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/pet-hoodie
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $9.19 | $7.59 | $16.78 | 7-12 |
+| [Printify](https://bestprintondemand.co/products/temporary-tattoos?quote_supplier=printify#offers) (2×3 in) | $9.19 | $7.59 | $16.78 | 7-12 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/temporary-tattoos
 
@@ -653,7 +654,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/temporary-t
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $6.08 | $6.49 | $12.57 | not stated |
+| [Printify](https://bestprintondemand.co/products/bookmark?quote_supplier=printify#offers) | $6.08 | $6.49 | $12.57 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/bookmark
 
@@ -661,8 +662,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/bookmark
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $8.13 | $6.59 | $14.72 | not stated |
-| Printful | $8.16 | $6.59 | $14.75 | 5-9 |
+| [Printify](https://bestprintondemand.co/products/coloring-book?quote_supplier=printify#offers) (8.5×11 in) | $8.13 | $6.59 | $14.72 | not stated |
+| [Printful](https://bestprintondemand.co/products/coloring-book?quote_supplier=printful#offers) | $8.16 | $6.59 | $14.75 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/coloring-book
 
@@ -670,8 +671,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/coloring-bo
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $16.83 | $6.59 | $23.42 | 5-9 |
-| Printify | $21.38 | $6.59 | $27.97 | not stated |
+| [Printful](https://bestprintondemand.co/products/board-book?quote_supplier=printful#offers) (6×6 in) | $16.83 | $6.59 | $23.42 | 5-9 |
+| [Printify](https://bestprintondemand.co/products/board-book?quote_supplier=printify#offers) (6×6 in) | $21.38 | $6.59 | $27.97 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/board-book
 
@@ -679,7 +680,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/board-book
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $13.47 | $6.29 | $19.76 | not stated |
+| [Printify](https://bestprintondemand.co/products/necklace?quote_supplier=printify#offers) | $13.47 | $6.29 | $19.76 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/necklace
 
@@ -687,7 +688,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/necklace
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $21.22 | $5.35 | $26.57 | not stated |
+| [Printify](https://bestprintondemand.co/products/makeup-bag?quote_supplier=printify#offers) (7×9.5 in) | $21.22 | $5.35 | $26.57 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/makeup-bag
 
@@ -695,7 +696,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/makeup-bag
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $8.15 | $5.35 | $13.50 | not stated |
+| [Printify](https://bestprintondemand.co/products/accessory-pouch?quote_supplier=printify#offers) | $8.15 | $5.35 | $13.50 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/accessory-pouch
 
@@ -703,7 +704,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/accessory-p
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $25.05 | $6.49 | $31.54 | not stated |
+| [Printify](https://bestprintondemand.co/products/sling-bag?quote_supplier=printify#offers) | $25.05 | $6.49 | $31.54 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/sling-bag
 
@@ -711,8 +712,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/sling-bag
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $132.79 | $57.29 | $190.08 | 5-9 |
-| Printify | $147.76 | $55.09 | $202.85 | not stated |
+| [Printful](https://bestprintondemand.co/products/suitcase?quote_supplier=printful#offers) | $132.79 | $57.29 | $190.08 | 5-9 |
+| [Printify](https://bestprintondemand.co/products/suitcase?quote_supplier=printify#offers) | $147.76 | $55.09 | $202.85 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/suitcase
 
@@ -720,7 +721,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/suitcase
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $18.35 | $5.09 | $23.44 | 5-11 |
+| [Printful](https://bestprintondemand.co/products/visor?quote_supplier=printful#offers) | $18.35 | $5.09 | $23.44 | 5-11 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/visor
 
@@ -728,7 +729,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/visor
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $9.85 | $12.39 | $22.24 | 6-11 |
+| [Printify](https://bestprintondemand.co/products/slippers?quote_supplier=printify#offers) | $9.85 | $12.39 | $22.24 | 6-11 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/slippers
 
@@ -736,7 +737,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/slippers
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $36.95 | $9.59 | $46.54 | 4-10 |
+| [Printify](https://bestprintondemand.co/products/slides?quote_supplier=printify#offers) | $36.95 | $9.59 | $46.54 | 4-10 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/slides
 
@@ -744,7 +745,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/slides
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $24.34 | $6.79 | $31.13 | not stated |
+| [Printify](https://bestprintondemand.co/products/scarf?quote_supplier=printify#offers) (27×71 in) | $24.34 | $6.79 | $31.13 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/scarf
 
@@ -752,7 +753,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/scarf
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $12.38 | $6.29 | $18.67 | not stated |
+| [Printify](https://bestprintondemand.co/products/necktie?quote_supplier=printify#offers) | $12.38 | $6.29 | $18.67 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/necktie
 
@@ -760,7 +761,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/necktie
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $24.60 | $7.19 | $31.79 | not stated |
+| [Printify](https://bestprintondemand.co/products/lunch-bag?quote_supplier=printify#offers) | $24.60 | $7.19 | $31.79 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/lunch-bag
 
@@ -768,7 +769,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/lunch-bag
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $67.82 | $20.09 | $87.91 | not stated |
+| [Printify](https://bestprintondemand.co/products/car-mats?quote_supplier=printify#offers) | $67.82 | $20.09 | $87.91 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/car-mats
 
@@ -776,7 +777,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/car-mats
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $21.73 | $10.09 | $31.82 | not stated |
+| [Printify](https://bestprintondemand.co/products/golf-balls?quote_supplier=printify#offers) | $21.73 | $10.09 | $31.82 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/golf-balls
 
@@ -784,7 +785,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/golf-balls
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $10.79 | $5.99 | $16.78 | not stated |
+| [Printify](https://bestprintondemand.co/products/golf-towel?quote_supplier=printify#offers) (16×24 in) | $10.79 | $5.99 | $16.78 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/golf-towel
 
@@ -792,7 +793,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/golf-towel
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $4.69 | $5.69 | $10.38 | not stated |
+| [Printify](https://bestprintondemand.co/products/bumper-sticker?quote_supplier=printify#offers) (11×3 in) | $4.69 | $5.69 | $10.38 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/bumper-sticker
 
@@ -800,8 +801,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/bumper-stic
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $9.66 | $7.99 | $17.65 | not stated |
-| Printful | $9.69 | $7.99 | $17.68 | 5-9 |
+| [Printify](https://bestprintondemand.co/products/license-plate?quote_supplier=printify#offers) (12×6 in) | $9.66 | $7.99 | $17.65 | not stated |
+| [Printful](https://bestprintondemand.co/products/license-plate?quote_supplier=printful#offers) (12×6 in) | $9.69 | $7.99 | $17.68 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/license-plate
 
@@ -809,7 +810,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/license-pla
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Podbase | $18.13 | $8.50 | $26.63 | 5-10 |
+| [Podbase](https://bestprintondemand.co/products/macbook-case?quote_supplier=podbase#offers) | $18.13 | $8.50 | $26.63 | 5-10 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/macbook-case
 
@@ -817,8 +818,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/macbook-cas
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $16.10 | $7.59 | $23.69 | not stated |
-| Printful | $16.13 | $8.19 | $24.32 | 5-9 |
+| [Printify](https://bestprintondemand.co/products/kindle-case?quote_supplier=printify#offers) | $16.10 | $7.59 | $23.69 | not stated |
+| [Printful](https://bestprintondemand.co/products/kindle-case?quote_supplier=printful#offers) | $16.13 | $8.19 | $24.32 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/kindle-case
 
@@ -826,7 +827,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/kindle-case
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Podbase | $20.27 | $8.50 | $28.77 | 5-10 |
+| [Podbase](https://bestprintondemand.co/products/ipad-case?quote_supplier=podbase#offers) | $20.27 | $8.50 | $28.77 | 5-10 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/ipad-case
 
@@ -834,7 +835,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/ipad-case
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Podbase | $9.57 | $6.36 | $15.93 | 5-10 |
+| [Podbase](https://bestprintondemand.co/products/phone-grip?quote_supplier=podbase#offers) | $9.57 | $6.36 | $15.93 | 5-10 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/phone-grip
 
@@ -842,8 +843,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/phone-grip
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| PrintKK | $13.81 | $0.00 | $13.81 | 5-12 |
-| Printify | $18.85 | $6.09 | $24.94 | not stated |
+| [PrintKK](https://bestprintondemand.co/products/magsafe-wallet?quote_supplier=printkk#offers) | $13.81 | $0.00 | $13.81 | 5-12 |
+| [Printify](https://bestprintondemand.co/products/magsafe-wallet?quote_supplier=printify#offers) | $18.85 | $6.09 | $24.94 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/magsafe-wallet
 
@@ -851,7 +852,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/magsafe-wal
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $21.32 | $6.09 | $27.41 | not stated |
+| [Printify](https://bestprintondemand.co/products/watch-band?quote_supplier=printify#offers) | $21.32 | $6.09 | $27.41 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/watch-band
 
@@ -859,9 +860,9 @@ Every supplier's price for it: https://bestprintondemand.co/products/watch-band
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| PrintKK | $4.86 | $4.46 | $9.32 | 3-22 |
-| Printful | $10.35 | $5.09 | $15.44 | 5-9 |
-| Printify | $11.46 | $5.39 | $16.85 | not stated |
+| [PrintKK](https://bestprintondemand.co/products/neck-gaiter?quote_supplier=printkk#offers) | $4.86 | $4.46 | $9.32 | 3-22 |
+| [Printful](https://bestprintondemand.co/products/neck-gaiter?quote_supplier=printful#offers) | $10.35 | $5.09 | $15.44 | 5-9 |
+| [Printify](https://bestprintondemand.co/products/neck-gaiter?quote_supplier=printify#offers) | $11.46 | $5.39 | $16.85 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/neck-gaiter
 
@@ -869,7 +870,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/neck-gaiter
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $10.35 | $5.09 | $15.44 | 5-9 |
+| [Printful](https://bestprintondemand.co/products/bandana?quote_supplier=printful#offers) | $10.35 | $5.09 | $15.44 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/bandana
 
@@ -877,7 +878,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/bandana
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $6.76 | $2.99 | $9.75 | 5-9 |
+| [Printful](https://bestprintondemand.co/products/notepad?quote_supplier=printful#offers) (5.5×6 in) | $6.76 | $2.99 | $9.75 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/notepad
 
@@ -885,7 +886,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/notepad
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $29.23 | $10.79 | $40.02 | 6-11 |
+| [Printify](https://bestprintondemand.co/products/umbrella?quote_supplier=printify#offers) | $29.23 | $10.79 | $40.02 | 6-11 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/umbrella
 
@@ -893,7 +894,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/umbrella
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $12.35 | $7.39 | $19.74 | not stated |
+| [Printify](https://bestprintondemand.co/products/compact-mirror?quote_supplier=printify#offers) | $12.35 | $7.39 | $19.74 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/compact-mirror
 
@@ -901,7 +902,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/compact-mir
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $26.53 | $6.89 | $33.42 | 5-9 |
+| [Printful](https://bestprintondemand.co/products/teddy-bear?quote_supplier=printful#offers) | $26.53 | $6.89 | $33.42 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/teddy-bear
 
@@ -909,7 +910,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/teddy-bear
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| PrintKK | $21.70 | $0.00 | $21.70 | 5-22 |
+| [PrintKK](https://bestprintondemand.co/products/tumbler-40oz?quote_supplier=printkk#offers) (40 oz) | $21.70 | $0.00 | $21.70 | 5-22 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/tumbler-40oz
 
@@ -917,8 +918,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/tumbler-40o
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| PrintKK | $11.36 | $0.00 | $11.36 | 5-20 |
-| Printify | $9.03 | $7.69 | $16.72 | not stated |
+| [PrintKK](https://bestprintondemand.co/products/color-changing-mug?quote_supplier=printkk#offers) (11 oz) | $11.36 | $0.00 | $11.36 | 5-20 |
+| [Printify](https://bestprintondemand.co/products/color-changing-mug?quote_supplier=printify#offers) (11 oz) | $9.03 | $7.69 | $16.72 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/color-changing-mug
 
@@ -926,7 +927,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/color-chang
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $17.80 | $7.69 | $25.49 | not stated |
+| [Printify](https://bestprintondemand.co/products/glass-mug?quote_supplier=printify#offers) (10 oz) | $17.80 | $7.69 | $25.49 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/glass-mug
 
@@ -934,7 +935,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/glass-mug
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $20.80 | $10.69 | $31.49 | 4-10 |
+| [Printify](https://bestprintondemand.co/products/beer-stein?quote_supplier=printify#offers) (22 oz) | $20.80 | $10.69 | $31.49 | 4-10 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/beer-stein
 
@@ -942,7 +943,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/beer-stein
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $9.33 | $7.59 | $16.92 | 7-12 |
+| [Printify](https://bestprintondemand.co/products/shot-glass?quote_supplier=printify#offers) (1.5 oz) | $9.33 | $7.59 | $16.92 | 7-12 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/shot-glass
 
@@ -950,7 +951,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/shot-glass
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $37.52 | $10.79 | $48.31 | 5-10 |
+| [Printify](https://bestprintondemand.co/products/woven-blanket?quote_supplier=printify#offers) (50×60 in) | $37.52 | $10.79 | $48.31 | 5-10 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/woven-blanket
 
@@ -958,7 +959,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/woven-blank
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $60.10 | $17.09 | $77.19 | not stated |
+| [Printify](https://bestprintondemand.co/products/hooded-blanket?quote_supplier=printify#offers) (70.5×52 in) | $60.10 | $17.09 | $77.19 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/hooded-blanket
 
@@ -966,7 +967,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/hooded-blan
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $18.25 | $7.79 | $26.04 | not stated |
+| [Printify](https://bestprintondemand.co/products/baby-blanket?quote_supplier=printify#offers) (30×40 in) | $18.25 | $7.79 | $26.04 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/baby-blanket
 
@@ -974,7 +975,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/baby-blanke
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $27.31 | $6.79 | $34.10 | not stated |
+| [Printify](https://bestprintondemand.co/products/swaddle-blanket?quote_supplier=printify#offers) (30×40 in) | $27.31 | $6.79 | $34.10 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/swaddle-blanket
 
@@ -982,8 +983,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/swaddle-bla
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $39.46 | $11.49 | $50.95 | 5-9 |
-| Printify | $39.43 | $11.89 | $51.32 | not stated |
+| [Printful](https://bestprintondemand.co/products/window-curtains?quote_supplier=printful#offers) (50×84 in) | $39.46 | $11.49 | $50.95 | 5-9 |
+| [Printify](https://bestprintondemand.co/products/window-curtains?quote_supplier=printify#offers) (50×84 in) | $39.43 | $11.89 | $51.32 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/window-curtains
 
@@ -991,9 +992,9 @@ Every supplier's price for it: https://bestprintondemand.co/products/window-curt
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| PrintKK | $9.73 | $6.98 | $16.71 | 4-24 |
-| Printful | $23.25 | $5.09 | $28.34 | 5-9 |
-| Printify | $28.95 | $8.69 | $37.64 | not stated |
+| [PrintKK](https://bestprintondemand.co/products/flag?quote_supplier=printkk#offers) (5×8 ft) | $9.73 | $6.98 | $16.71 | 4-24 |
+| [Printful](https://bestprintondemand.co/products/flag?quote_supplier=printful#offers) | $23.25 | $5.09 | $28.34 | 5-9 |
+| [Printify](https://bestprintondemand.co/products/flag?quote_supplier=printify#offers) (60×36 in) | $28.95 | $8.69 | $37.64 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/flag
 
@@ -1001,8 +1002,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/flag
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $18.18 | $11.49 | $29.67 | 5-9 |
-| Printify | $18.14 | $12.49 | $30.63 | not stated |
+| [Printful](https://bestprintondemand.co/products/outdoor-pillow?quote_supplier=printful#offers) (18×18 in) | $18.18 | $11.49 | $29.67 | 5-9 |
+| [Printify](https://bestprintondemand.co/products/outdoor-pillow?quote_supplier=printify#offers) (18×18 in) | $18.14 | $12.49 | $30.63 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/outdoor-pillow
 
@@ -1010,7 +1011,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/outdoor-pil
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printful | $14.51 | $6.59 | $21.10 | 5-9 |
+| [Printful](https://bestprintondemand.co/products/custom-shaped-pillow?quote_supplier=printful#offers) (10×10 in) | $14.51 | $6.59 | $21.10 | 5-9 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/custom-shaped-pillow
 
@@ -1018,7 +1019,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/custom-shap
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $58.36 | $18.09 | $76.45 | not stated |
+| [Printify](https://bestprintondemand.co/products/body-pillow?quote_supplier=printify#offers) (20×54 in) | $58.36 | $18.09 | $76.45 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/body-pillow
 
@@ -1026,7 +1027,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/body-pillow
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $22.53 | $17.09 | $39.62 | not stated |
+| [Printify](https://bestprintondemand.co/products/yard-sign?quote_supplier=printify#offers) (18×24 in) | $22.53 | $17.09 | $39.62 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/yard-sign
 
@@ -1034,7 +1035,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/yard-sign
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $45.69 | $24.39 | $70.08 | not stated |
+| [Printify](https://bestprintondemand.co/products/serving-tray?quote_supplier=printify#offers) (19×13.75 in) | $45.69 | $24.39 | $70.08 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/serving-tray
 
@@ -1042,7 +1043,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/serving-tra
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $5.59 | $6.29 | $11.88 | 5-10 |
+| [Printify](https://bestprintondemand.co/products/glass-ornament?quote_supplier=printify#offers) (3×3 in) | $5.59 | $6.29 | $11.88 | 5-10 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/glass-ornament
 
@@ -1050,7 +1051,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/glass-ornam
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $13.29 | $12.19 | $25.48 | 7-12 |
+| [Printify](https://bestprintondemand.co/products/snow-globe?quote_supplier=printify#offers) (3.4×3.5 in) | $13.29 | $12.19 | $25.48 | 7-12 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/snow-globe
 
@@ -1058,7 +1059,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/snow-globe
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $21.07 | $6.59 | $27.66 | not stated |
+| [Printify](https://bestprintondemand.co/products/oven-mitts?quote_supplier=printify#offers) | $21.07 | $6.59 | $27.66 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/oven-mitts
 
@@ -1066,7 +1067,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/oven-mitts
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| PrintKK | $14.80 | $8.30 | $23.10 | 3-18 |
+| [PrintKK](https://bestprintondemand.co/products/wallpaper?quote_supplier=printkk#offers) (17.7×118 in) | $14.80 | $8.30 | $23.10 | 3-18 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/wallpaper
 
@@ -1074,7 +1075,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/wallpaper
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| PrintKK | $8.46 | $0.00 | $8.46 | 3-22 |
+| [PrintKK](https://bestprintondemand.co/products/metal-sign?quote_supplier=printkk#offers) (8×12 in) | $8.46 | $0.00 | $8.46 | 3-22 |
 
 Every supplier's price for it: https://bestprintondemand.co/products/metal-sign
 
@@ -1082,8 +1083,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/metal-sign
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| PrintKK | $4.01 | $5.58 | $9.59 | 4-22 |
-| Gelato | $18.73 | $20.03 | $38.76 | not stated |
+| [PrintKK](https://bestprintondemand.co/products/wood-sign?quote_supplier=printkk#offers) | $4.01 | $5.58 | $9.59 | 4-22 |
+| [Gelato](https://bestprintondemand.co/products/wood-sign?quote_supplier=gelato#offers) (8×8 in) | $18.73 | $20.03 | $38.76 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/wood-sign
 
@@ -1091,8 +1092,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/wood-sign
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Gelato | $24.24 | $13.80 | $38.04 | not stated |
-| Printify | $29.98 | $19.69 | $49.67 | not stated |
+| [Gelato](https://bestprintondemand.co/products/foam-board?quote_supplier=gelato#offers) (18×24 in) | $24.24 | $13.80 | $38.04 | not stated |
+| [Printify](https://bestprintondemand.co/products/foam-board?quote_supplier=printify#offers) (18×24 in) | $29.98 | $19.69 | $49.67 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/foam-board
 
@@ -1100,7 +1101,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/foam-board
 
 | Supplier | Item, printed | Shipping | Delivered to a US customer | Days to door |
 |---|---|---|---|---|
-| Printify | $18.77 | $6.09 | $24.86 | not stated |
+| [Printify](https://bestprintondemand.co/products/wall-decal?quote_supplier=printify#offers) (12×18 in) | $18.77 | $6.09 | $24.86 | not stated |
 
 Every supplier's price for it: https://bestprintondemand.co/products/wall-decal
 
@@ -1115,8 +1116,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/wall-decal
 
 ## How to Cite (CC BY 4.0)
 
-- APA: BestPrintOnDemand (2026). 2027 Print-on-Demand Shipping-Speed, Base-Cost & Tariff Benchmark [Data set, updated 2026-12-30]. BestPrintOnDemand. https://bestprintondemand.co/print-on-demand-benchmark-2027 (Archived snapshot DOI: https://doi.org/10.5281/zenodo.23102289)
-- Markdown: [BestPrintOnDemand: 2027 Print-on-Demand Shipping-Speed, Base-Cost & Tariff Benchmark (read 2026-12-30)](https://bestprintondemand.co/print-on-demand-benchmark-2027)
+- APA: BestPrintOnDemand (2026). 2027 Print-on-Demand Shipping-Speed, Base-Cost & Tariff Benchmark [Data set, updated 2026-12-31]. BestPrintOnDemand. https://bestprintondemand.co/print-on-demand-benchmark-2027 (Archived snapshot DOI: https://doi.org/10.5281/zenodo.23102289)
+- Markdown: [BestPrintOnDemand: 2027 Print-on-Demand Shipping-Speed, Base-Cost & Tariff Benchmark (read 2026-12-31)](https://bestprintondemand.co/print-on-demand-benchmark-2027)
 
 ```bibtex
 @dataset{bestprintondemand_2027_benchmark,
@@ -1125,7 +1126,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/wall-decal
   year         = {2027},
   publisher    = {BestPrintOnDemand},
   url          = {https://bestprintondemand.co/print-on-demand-benchmark-2027},
-  note         = {Live hourly supplier catalog, shipping-speed SLA, and 2027 tariff dataset (CC BY 4.0), read 2026-12-30}
+  note         = {Live hourly supplier catalog, shipping-speed SLA, and 2027 tariff dataset (CC BY 4.0), read 2026-12-31}
 }
 ```
 

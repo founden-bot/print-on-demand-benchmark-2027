@@ -10,7 +10,7 @@ Each supplier price is one item on the free plan, printed and delivered in the U
 
 <!-- live:rows -->
 
-Read on December 30, 2026.
+Read on December 31, 2026.
 
 | Product | You charge | Printify | Printful | Gelato | Cheapest | Kept on Etsy | Kept on Shopify | Kept on TikTok Shop |
 | --- | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: |
@@ -58,7 +58,7 @@ Use this open 2027 dataset directly inside your seller workflow or website:
 - US Unisex T-shirt (Bella+Canvas 3001, DTG): cheapest like-for-like delivered total is $16.04 at Fourthwall (median $17.27, spread $6.51 across 7 suppliers; Etsy list price for 30% net margin is $27.26).
 - US Pullover Hoodie (Gildan 18500, DTG): cheapest like-for-like delivered total is $29.05 at Printify (median $30.49, spread $6.74).
 - US 11oz Ceramic Mug (sublimation): cheapest delivered total is $9.14 at Teelaunch (median $12.64).
-- Exact blank benchmark (60 models compared across 2+ suppliers): Comfort Colors 1717 starts at $18.00 US delivered via Printify (median $19.78, spread $2.95).
+- Exact blank benchmark (61 models compared across 2+ suppliers): Comfort Colors 1717 starts at $18.00 US delivered via Printify (median $19.78, spread $2.95).
 - US shipping speed: fastest published order-to-door option is Printify Express Delivery at 2-3 business days (production included, Bella+Canvas 3001 & Gildan 5000 front prints); standard US DTG order-to-door runs 5-11 business days at Printful.
 - 2027 tariffs and local fulfillment: the $800 US de minimis exemption ended Aug 29, 2025 (statutory end Jul 1, 2027), leaving cross-border US orders facing 10% to 12.5% added duty (proposed 15% EU and up to 20% China, hearings Jan 25, 2027); EU imports add €5 per item kind (€3 duty + €2 handling). Printing inside the EU is cheaper on 40 of 40 comparable non-apparel products.
 
@@ -68,7 +68,7 @@ Use this open 2027 dataset directly inside your seller workflow or website:
 |---|---|---|---|---|---|---|
 | Printify | US print providers (Printify Choice) | included in quote | 2-5 | n/a | 2-3 | business days |
 | Printful | US in-house facilities (NC, TX, CA) | 2-7 | 3-4 | 5-11 | 3-10 | business days |
-| Gelato | US local partner network | included in quote | included in quote | 12-14 | 7-8 | calendar days |
+| Gelato | US local partner network | included in quote | included in quote | 8-11 | 6 | calendar days |
 | Tapstitch | Los Angeles, CA (US-made streetwear line) | 1-2 | 3-5 | 4-7 | 4-7 | days |
 | PrintKK (US-made) | Pomona, CA (Made in USA range) | 1-3 | 3-15 | 4-18 | 4-18 | business days |
 
@@ -215,7 +215,7 @@ US local makers: 71 of 71 | EU local makers: 47 (cheaper than cross-border on 40
 | Foam Boards | print | $38.04 (Gelato) | $43.86 | 2 | n/a | $63.62 | n/a | n/a | C$57.19 | n/a |
 | Wall Decals | print | $24.86 (Printify) | $24.86 | 1 | n/a | $41.83 | n/a | n/a | n/a | n/a |
 
-## Summary by Exact Blank Model (60 Blanks)
+## Summary by Exact Blank Model (61 Blanks)
 
 | Blank model | Product | Cheapest US delivered | Median | Suppliers | Fastest to a US door | Price for 30% on Etsy |
 |---|---|---|---|---|---|---|
@@ -266,6 +266,7 @@ US local makers: 71 of 71 | EU local makers: 47 (cheaper than cross-border on 40
 | Econscious EC8000 | Organic Cotton Tote Bag | $20.96 (Printful) | $21.09 | 2 | 5-11 days (Printful) | $35.39 |
 | Flexfit 8110 | Visor | $23.44 (Printful) | $25.40 | 2 | 5-11 days (Printful) | $39.49 |
 | Gildan 18000B | Youth Crewneck Sweatshirt | $22.73 (Printful) | $23.88 | 2 | 5-11 days (Printful) | $38.32 |
+| Independent Trading PRM4500 | Embroidered Pigment-Dyed Hoodie | $56.01 (Printful) | $57.13 | 2 | 5-11 days (Printful) | $93.33 |
 | Independent Trading SS4500Z | Unisex Zip Hoodie | $45.54 (Printify) | $45.55 | 2 | 5-11 days (Printful) | $76.02 |
 | Jerzees 975MPR | Jerzees 975MPR Unisex Joggers | $32.19 (Printful) | $33.82 | 2 | 5-11 days (Printful) | $53.96 |
 | Port Authority K500 | Embroidered Polo Shirt | $26.11 (Printful) | $27.24 | 2 | 5-11 days (Printful) | $43.90 |
