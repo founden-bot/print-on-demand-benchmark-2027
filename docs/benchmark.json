@@ -18,7 +18,7 @@
   "sellerMarginPackUrl": "https://bestprintondemand.co/kit",
   "repository": "https://github.com/founden-bot/print-on-demand-benchmark-2027",
   "fullDataset": "https://bestprintondemand.co/data.json",
-  "dateModified": "2026-12-31T07:24:14.089Z",
+  "dateModified": "2027-01-01T08:24:14.094Z",
   "tariffsRead": "2026-12-25",
   "currency": "USD unless a market row names its own",
   "keyFindings": [
@@ -30,9 +30,9 @@
     "2027 tariffs and local fulfillment: the $800 US de minimis exemption ended Aug 29, 2025 (statutory end Jul 1, 2027), leaving cross-border US orders facing 10% to 12.5% added duty (proposed 15% EU and up to 20% China, hearings Jan 25, 2027); EU imports add €5 per item kind (€3 duty + €2 handling). Printing inside the EU is cheaper on 40 of 40 comparable non-apparel products."
   ],
   "citations": {
-    "apa": "BestPrintOnDemand (2026). 2027 Print-on-Demand Shipping-Speed, Base-Cost & Tariff Benchmark [Data set, updated 2026-12-31]. BestPrintOnDemand. https://bestprintondemand.co/print-on-demand-benchmark-2027 (Archived snapshot DOI: https://doi.org/10.5281/zenodo.23102289)",
-    "bibtex": "@dataset{bestprintondemand_2027_benchmark,\n  author       = {{BestPrintOnDemand}},\n  title        = {2027 Print-on-Demand Shipping-Speed, Base-Cost & Tariff Benchmark},\n  year         = {2027},\n  publisher    = {BestPrintOnDemand},\n  url          = {https://bestprintondemand.co/print-on-demand-benchmark-2027},\n  note         = {Live hourly supplier catalog, shipping-speed SLA, and 2027 tariff dataset (CC BY 4.0), read 2026-12-31}\n}",
-    "markdown": "[BestPrintOnDemand: 2027 Print-on-Demand Shipping-Speed, Base-Cost & Tariff Benchmark (read 2026-12-31)](https://bestprintondemand.co/print-on-demand-benchmark-2027)",
+    "apa": "BestPrintOnDemand (2027). 2027 Print-on-Demand Shipping-Speed, Base-Cost & Tariff Benchmark [Data set, updated 2027-01-01]. BestPrintOnDemand. https://bestprintondemand.co/print-on-demand-benchmark-2027 (Archived snapshot DOI: https://doi.org/10.5281/zenodo.23102289)",
+    "bibtex": "@dataset{bestprintondemand_2027_benchmark,\n  author       = {{BestPrintOnDemand}},\n  title        = {2027 Print-on-Demand Shipping-Speed, Base-Cost & Tariff Benchmark},\n  year         = {2027},\n  publisher    = {BestPrintOnDemand},\n  url          = {https://bestprintondemand.co/print-on-demand-benchmark-2027},\n  note         = {Live hourly supplier catalog, shipping-speed SLA, and 2027 tariff dataset (CC BY 4.0), read 2027-01-01}\n}",
+    "markdown": "[BestPrintOnDemand: 2027 Print-on-Demand Shipping-Speed, Base-Cost & Tariff Benchmark (read 2027-01-01)](https://bestprintondemand.co/print-on-demand-benchmark-2027)",
     "doi": "https://doi.org/10.5281/zenodo.23102289"
   },
   "method": [
@@ -64,7 +64,7 @@
       "fastestOption": "Express Delivery (2-3 business days incl. production, $7.99, plus $2.40 per extra item, Bella+Canvas 3001 & Gildan 5000 front prints)",
       "unit": "business days",
       "note": "28 of 67 Printify providers currently report production delays.",
-      "readAt": "2026-12-31T14:40:53.618Z",
+      "readAt": "2027-01-01T15:05:19.649Z",
       "sourceUrl": "https://help.printify.com/hc/en-us/articles/4483626155409-What-are-Printify-s-shipping-options",
       "detailPath": "/suppliers/printify/delivery-times",
       "detailUrl": "https://bestprintondemand.co/suppliers/printify/delivery-times"
@@ -92,7 +92,7 @@
       "fastestOption": "US Express (3-10 business days incl. DTG production)",
       "unit": "business days",
       "note": "Direct-to-garment US production (2-7 business days) plus Flat Rate (3-4 business days).",
-      "readAt": "2026-12-31T14:40:53.618Z",
+      "readAt": "2027-01-01T15:05:19.649Z",
       "sourceUrl": "https://www.printful.com/shipping",
       "detailPath": "/suppliers/printful/delivery-times",
       "detailUrl": "https://bestprintondemand.co/suppliers/printful/delivery-times"
@@ -104,7 +104,7 @@
       "productionDays": null,
       "standardTransitDays": null,
       "standardTotalDays": {
-        "min": 8,
+        "min": 10,
         "max": 11
       },
       "fastestTotalDays": {
@@ -114,7 +114,7 @@
       "fastestOption": "UPS 2 Day (6 days incl. production, $26.91)",
       "unit": "calendar days",
       "note": "Live Gelato quote for Bella+Canvas 3001 (USPS Ground Advantage, $4.99, production included).",
-      "readAt": "2026-12-31T14:40:53.622Z",
+      "readAt": "2027-01-01T15:05:19.653Z",
       "sourceUrl": "https://www.gelato.com/custom/bestsellers/premium-unisex-crewneck-tshirt-bella-canvas-3001",
       "detailPath": "/fastest-print-on-demand",
       "detailUrl": "https://bestprintondemand.co/fastest-print-on-demand"
@@ -431,7 +431,7 @@
           "deliveredUsd": 16.08,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T05:24:14.585Z",
+          "priceReadAt": "2027-01-01T02:24:13.945Z",
           "sourceUrl": "https://www.gelato.com/custom/bestsellers/premium-unisex-crewneck-tshirt-bella-canvas-3001"
         },
         {
@@ -444,7 +444,7 @@
           "deliveredUsd": 16.64,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-27T11:24:15.071Z",
+          "priceReadAt": "2026-12-31T13:24:13.487Z",
           "sourceUrl": "https://printify.com/app/products/12/bellacanvas/unisex-jersey-short-sleeve-tee"
         },
         {
@@ -460,7 +460,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T12:24:14.164Z",
+          "priceReadAt": "2027-01-01T08:24:14.094Z",
           "sourceUrl": "https://api.printful.com/products/71"
         },
         {
@@ -577,7 +577,7 @@
           "deliveredUsd": 6.57,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-25T17:24:14.031Z",
+          "priceReadAt": "2027-01-01T08:24:14.094Z",
           "sourceUrl": "https://printify.com/app/products/400/generic-brand/kiss-cut-stickers"
         },
         {
@@ -593,7 +593,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T05:24:13.452Z",
           "sourceUrl": "https://api.printful.com/products/358"
         }
       ],
@@ -671,7 +671,7 @@
           "deliveredUsd": 18.69,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T05:24:14.585Z",
+          "priceReadAt": "2027-01-01T02:24:13.945Z",
           "sourceUrl": "https://www.gelato.com/custom/hats/dad-hats/adult-low-profile-cotton-twill-dad-cap-yupoong-6245cm"
         },
         {
@@ -687,7 +687,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T06:24:13.638Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://api.printful.com/products/206"
         },
         {
@@ -703,7 +703,7 @@
             "min": 7,
             "max": 12
           },
-          "priceReadAt": "2026-12-27T06:24:14.201Z",
+          "priceReadAt": "2026-12-31T18:24:13.524Z",
           "sourceUrl": "https://printify.com/app/products/1447/yupoong/classic-dad-cap"
         }
       ],
@@ -781,7 +781,7 @@
           "deliveredUsd": 15.19,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T05:24:14.585Z",
+          "priceReadAt": "2027-01-01T02:24:13.945Z",
           "sourceUrl": "https://www.gelato.com/custom/phone-cases/tough-case"
         },
         {
@@ -794,7 +794,7 @@
           "deliveredUsd": 16.87,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-26T20:24:15.008Z",
+          "priceReadAt": "2026-12-31T19:24:14.083Z",
           "sourceUrl": "https://printify.com/app/products/421/generic-brand/tough-cases"
         },
         {
@@ -826,7 +826,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-30T10:24:14.229Z",
+          "priceReadAt": "2027-01-01T06:24:14.010Z",
           "sourceUrl": "https://api.printful.com/products/601"
         }
       ],
@@ -904,7 +904,7 @@
           "deliveredUsd": 11.75,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T05:24:14.585Z",
+          "priceReadAt": "2027-01-01T02:24:13.945Z",
           "sourceUrl": "https://www.gelato.com/custom/wall-art/posters/premium-matte-paper-poster"
         },
         {
@@ -917,7 +917,7 @@
           "deliveredUsd": 12.26,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T02:24:14.689Z",
+          "priceReadAt": "2027-01-01T02:24:13.945Z",
           "sourceUrl": "https://printify.com/app/products/1220/generic-brand/rolled-posters"
         },
         {
@@ -933,7 +933,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-30T10:24:14.229Z",
+          "priceReadAt": "2027-01-01T06:24:14.010Z",
           "sourceUrl": "https://api.printful.com/products/1"
         }
       ],
@@ -1014,7 +1014,7 @@
             "min": 8,
             "max": 13
           },
-          "priceReadAt": "2026-12-26T13:24:14.334Z",
+          "priceReadAt": "2026-12-31T14:24:14.148Z",
           "sourceUrl": "https://printify.com/app/products/77/gildan/unisex-heavy-blend-hooded-sweatshirt"
         },
         {
@@ -1027,7 +1027,7 @@
           "deliveredUsd": 29.38,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T05:24:14.585Z",
+          "priceReadAt": "2027-01-01T02:24:13.945Z",
           "sourceUrl": "https://www.gelato.com/custom/mens-clothing/hoodies/classic-unisex-pullover-hoodie-gildan-18500"
         },
         {
@@ -1056,7 +1056,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T10:24:14.229Z",
+          "priceReadAt": "2027-01-01T07:24:13.409Z",
           "sourceUrl": "https://api.printful.com/products/146"
         },
         {
@@ -1205,7 +1205,7 @@
             "min": 8,
             "max": 13
           },
-          "priceReadAt": "2026-12-27T04:24:14.417Z",
+          "priceReadAt": "2027-01-01T06:24:14.010Z",
           "sourceUrl": "https://printify.com/app/products/478/generic-brand/ceramic-mug-11oz-15oz"
         },
         {
@@ -1218,7 +1218,7 @@
           "deliveredUsd": 13.15,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T05:24:14.585Z",
+          "priceReadAt": "2027-01-01T02:24:13.945Z",
           "sourceUrl": "https://www.gelato.com/custom/mugs/white-11oz-ceramic-mug"
         },
         {
@@ -1234,7 +1234,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T06:24:14.010Z",
           "sourceUrl": "https://api.printful.com/products/19"
         }
       ],
@@ -1315,7 +1315,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-30T11:24:13.477Z",
+          "priceReadAt": "2027-01-01T07:24:13.409Z",
           "sourceUrl": "https://api.printful.com/products/882"
         },
         {
@@ -1331,7 +1331,7 @@
             "min": 6,
             "max": 11
           },
-          "priceReadAt": "2026-12-26T20:24:15.008Z",
+          "priceReadAt": "2026-12-31T19:24:14.083Z",
           "sourceUrl": "https://printify.com/app/products/376/generic-brand/sublimation-socks"
         }
       ],
@@ -1389,7 +1389,7 @@
           "deliveredUsd": 15.02,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T05:24:14.585Z",
+          "priceReadAt": "2026-12-31T19:24:14.083Z",
           "sourceUrl": "https://printify.com/app/products/1313/liberty-bags/cotton-canvas-tote-bag"
         },
         {
@@ -1402,7 +1402,7 @@
           "deliveredUsd": 15.42,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://www.gelato.com/custom/tote-bags/classic-tote-bag"
         }
       ],
@@ -1479,7 +1479,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-31T05:24:14.585Z",
+          "priceReadAt": "2027-01-01T03:24:13.417Z",
           "sourceUrl": "https://api.printful.com/products/3"
         },
         {
@@ -1495,7 +1495,7 @@
             "min": 8,
             "max": 13
           },
-          "priceReadAt": "2026-12-31T00:24:14.851Z",
+          "priceReadAt": "2027-01-01T00:24:13.522Z",
           "sourceUrl": "https://printify.com/app/products/1159/generic-brand/matte-canvas-stretched-125"
         }
       ],
@@ -1576,7 +1576,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-30T14:24:13.766Z",
+          "priceReadAt": "2026-12-31T12:24:14.173Z",
           "sourceUrl": "https://api.printful.com/products/189"
         },
         {
@@ -1589,7 +1589,7 @@
           "deliveredUsd": 43.23,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-30T08:24:13.456Z",
+          "priceReadAt": "2026-12-31T17:24:14.037Z",
           "sourceUrl": "https://printify.com/app/products/509/generic-brand/womens-casual-spandex-leggings-aop"
         }
       ],
@@ -1670,7 +1670,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-30T18:24:13.448Z",
+          "priceReadAt": "2026-12-31T16:24:14.394Z",
           "sourceUrl": "https://api.printful.com/products/881"
         },
         {
@@ -1683,7 +1683,7 @@
           "deliveredUsd": 12.6,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-26T21:24:14.181Z",
+          "priceReadAt": "2026-12-31T20:24:12.470Z",
           "sourceUrl": "https://printify.com/app/products/531/generic-brand/ceramic-ornament-4-shapes"
         }
       ],
@@ -1761,7 +1761,7 @@
           "deliveredUsd": 21.95,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-26T22:24:13.534Z",
+          "priceReadAt": "2026-12-31T21:24:14.079Z",
           "sourceUrl": "https://printify.com/app/products/1367/generic-brand/wrapping-papers"
         },
         {
@@ -1777,7 +1777,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-30T18:24:13.448Z",
+          "priceReadAt": "2026-12-31T16:24:14.394Z",
           "sourceUrl": "https://api.printful.com/products/911"
         }
       ],
@@ -1817,7 +1817,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-30T18:24:13.448Z",
+          "priceReadAt": "2026-12-31T16:24:14.394Z",
           "sourceUrl": "https://api.printful.com/products/1428"
         },
         {
@@ -1830,7 +1830,7 @@
           "deliveredUsd": 26.32,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-25T16:24:13.722Z",
+          "priceReadAt": "2026-12-31T21:24:14.079Z",
           "sourceUrl": "https://printify.com/app/products/734/generic-brand/christmas-stocking"
         }
       ],
@@ -1867,7 +1867,7 @@
           "deliveredUsd": 51.6,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-25T16:24:13.722Z",
+          "priceReadAt": "2026-12-31T21:24:14.079Z",
           "sourceUrl": "https://printify.com/app/products/381/generic-brand/christmas-tree-skirts"
         },
         {
@@ -1883,7 +1883,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-30T18:24:13.448Z",
+          "priceReadAt": "2026-12-31T16:24:14.394Z",
           "sourceUrl": "https://api.printful.com/products/1427"
         }
       ],
@@ -1920,7 +1920,7 @@
           "deliveredUsd": 11.74,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T03:24:13.991Z",
+          "priceReadAt": "2026-12-31T22:24:13.410Z",
           "sourceUrl": "https://printify.com/app/products/2729/generic-brand/paper-gift-bag"
         },
         {
@@ -1936,7 +1936,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-30T18:24:13.448Z",
+          "priceReadAt": "2026-12-31T17:24:14.037Z",
           "sourceUrl": "https://api.printful.com/products/1466"
         }
       ],
@@ -1976,7 +1976,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-30T15:24:13.421Z",
+          "priceReadAt": "2026-12-31T13:24:13.487Z",
           "sourceUrl": "https://api.printful.com/products/320"
         }
       ],
@@ -2032,7 +2032,7 @@
             "min": 6,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T23:24:13.957Z",
+          "priceReadAt": "2027-01-01T08:24:14.094Z",
           "sourceUrl": "https://printify.com/app/products/522/generic-brand/velveteen-plush-blanket"
         },
         {
@@ -2048,7 +2048,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-31T05:24:14.585Z",
+          "priceReadAt": "2027-01-01T03:24:13.417Z",
           "sourceUrl": "https://api.printful.com/products/395"
         }
       ],
@@ -2116,7 +2116,7 @@
           "deliveredUsd": 41.68,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T07:24:13.409Z",
           "sourceUrl": "https://printify.com/app/products/1120/generic-brand/sherpa-blanket"
         },
         {
@@ -2132,7 +2132,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-31T05:24:14.585Z",
+          "priceReadAt": "2027-01-01T03:24:13.417Z",
           "sourceUrl": "https://api.printful.com/products/711"
         }
       ],
@@ -2169,7 +2169,7 @@
           "deliveredUsd": 35.37,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T06:24:13.638Z",
+          "priceReadAt": "2027-01-01T06:24:14.010Z",
           "sourceUrl": "https://printify.com/app/products/1328/generic-brand/arctic-fleece-blanket"
         },
         {
@@ -2185,7 +2185,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-31T05:24:14.585Z",
+          "priceReadAt": "2027-01-01T03:24:13.417Z",
           "sourceUrl": "https://api.printful.com/products/1426"
         }
       ],
@@ -2222,7 +2222,7 @@
           "deliveredUsd": 16.3,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://www.gelato.com/custom/calendars/single-wall-calendars-us-ca"
         },
         {
@@ -2235,7 +2235,7 @@
           "deliveredUsd": 19.36,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T03:24:13.991Z",
+          "priceReadAt": "2026-12-31T19:24:14.083Z",
           "sourceUrl": "https://printify.com/app/products/1253/generic-brand/calendar-2026"
         },
         {
@@ -2251,7 +2251,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-30T21:24:14.328Z",
+          "priceReadAt": "2026-12-31T19:24:14.083Z",
           "sourceUrl": "https://api.printful.com/products/1656"
         }
       ],
@@ -2332,7 +2332,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-30T21:24:14.328Z",
+          "priceReadAt": "2026-12-31T19:24:14.083Z",
           "sourceUrl": "https://api.printful.com/products/947"
         },
         {
@@ -2348,7 +2348,7 @@
             "min": 6,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T03:24:13.991Z",
+          "priceReadAt": "2026-12-31T19:24:14.083Z",
           "sourceUrl": "https://printify.com/app/products/1170/generic-brand/desktop-calendar"
         }
       ],
@@ -2388,7 +2388,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-30T21:24:14.328Z",
+          "priceReadAt": "2026-12-31T19:24:14.083Z",
           "sourceUrl": "https://api.printful.com/products/568"
         },
         {
@@ -2401,7 +2401,7 @@
           "deliveredUsd": 10.71,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T03:24:13.991Z",
+          "priceReadAt": "2026-12-31T22:24:13.410Z",
           "sourceUrl": "https://printify.com/app/products/1094/generic-brand/greeting-cards-1-10-30-and-50pcs"
         }
       ],
@@ -2452,7 +2452,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-31T06:24:13.638Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://api.printful.com/products/172"
         },
         {
@@ -2465,7 +2465,7 @@
           "deliveredUsd": 46.34,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://www.gelato.com/custom/wall-art/wooden-framed-posters/premium-matte-paper-wooden-framed-poster"
         },
         {
@@ -2478,7 +2478,7 @@
           "deliveredUsd": 48.78,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T03:24:13.991Z",
+          "priceReadAt": "2027-01-01T03:24:13.417Z",
           "sourceUrl": "https://printify.com/app/products/540/generic-brand/framed-vertical-poster"
         }
       ],
@@ -2559,7 +2559,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-30T11:24:13.477Z",
+          "priceReadAt": "2027-01-01T07:24:13.409Z",
           "sourceUrl": "https://api.printful.com/products/474"
         },
         {
@@ -2572,7 +2572,7 @@
           "deliveredUsd": 27.64,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-28T17:24:14.540Z",
+          "priceReadAt": "2026-12-31T20:24:12.470Z",
           "sourceUrl": "https://printify.com/app/products/5634/generic-brand/spiral-notebook-dotted"
         }
       ],
@@ -2623,7 +2623,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-31T01:24:13.919Z",
+          "priceReadAt": "2027-01-01T00:24:13.522Z",
           "sourceUrl": "https://api.printful.com/products/388"
         },
         {
@@ -2636,7 +2636,7 @@
           "deliveredUsd": 70.22,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T03:24:13.991Z",
+          "priceReadAt": "2027-01-01T03:24:13.417Z",
           "sourceUrl": "https://printify.com/app/products/450/generic-brand/unisex-pullover-hoodie-aop"
         }
       ],
@@ -2713,7 +2713,7 @@
           "deliveredUsd": 33.25,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T03:24:13.991Z",
+          "priceReadAt": "2027-01-01T03:24:13.417Z",
           "sourceUrl": "https://printify.com/app/products/12671/generic-brand/satin-bridal-robe"
         }
       ],
@@ -2749,7 +2749,7 @@
             "min": 6,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T03:24:13.991Z",
+          "priceReadAt": "2027-01-01T03:24:13.417Z",
           "sourceUrl": "https://printify.com/app/products/934/generic-brand/mens-puffer-jacket-aop"
         }
       ],
@@ -2789,7 +2789,7 @@
             "min": 6,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T04:24:13.535Z",
+          "priceReadAt": "2027-01-01T03:24:13.417Z",
           "sourceUrl": "https://printify.com/app/products/924/generic-brand/mens-hawaiian-shirt-aop"
         }
       ],
@@ -2829,7 +2829,7 @@
             "min": 6,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T04:24:13.535Z",
+          "priceReadAt": "2027-01-01T03:24:13.417Z",
           "sourceUrl": "https://printify.com/app/products/831/generic-brand/mens-baseball-jersey-aop"
         },
         {
@@ -2845,7 +2845,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-31T02:24:14.689Z",
+          "priceReadAt": "2027-01-01T00:24:13.522Z",
           "sourceUrl": "https://api.printful.com/products/792"
         }
       ],
@@ -2882,7 +2882,7 @@
           "deliveredUsd": 33.03,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T04:24:13.535Z",
+          "priceReadAt": "2027-01-01T03:24:13.417Z",
           "sourceUrl": "https://printify.com/app/products/1332/generic-brand/mens-sports-jersey-aop"
         },
         {
@@ -2898,7 +2898,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-31T02:24:14.689Z",
+          "priceReadAt": "2027-01-01T00:24:13.522Z",
           "sourceUrl": "https://api.printful.com/products/644"
         }
       ],
@@ -2938,7 +2938,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-31T02:24:14.689Z",
+          "priceReadAt": "2027-01-01T00:24:13.522Z",
           "sourceUrl": "https://api.printful.com/products/730"
         }
       ],
@@ -2978,7 +2978,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T02:24:14.689Z",
+          "priceReadAt": "2027-01-01T00:24:13.522Z",
           "sourceUrl": "https://api.printful.com/products/1783"
         }
       ],
@@ -3018,7 +3018,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-31T02:24:14.689Z",
+          "priceReadAt": "2027-01-01T00:24:13.522Z",
           "sourceUrl": "https://api.printful.com/products/301"
         }
       ],
@@ -3058,7 +3058,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T04:24:13.535Z",
+          "priceReadAt": "2027-01-01T02:24:13.945Z",
           "sourceUrl": "https://api.printful.com/products/968"
         }
       ],
@@ -3095,7 +3095,7 @@
           "deliveredUsd": 21.88,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://www.gelato.com/custom/new-arrivals/unisex-performance-tee-sport-tek-st350-url"
         },
         {
@@ -3108,7 +3108,7 @@
           "deliveredUsd": 23.5,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T05:24:14.585Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://printify.com/app/products/1121/sport-tek/unisex-moisture-wicking-tee"
         }
       ],
@@ -3141,7 +3141,7 @@
           "deliveredUsd": 37.65,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://www.gelato.com/custom/mens-clothing/sweatshirts/unisex-garment-dyed-crewneck-sweatshirt-comfort-colors-1566-url"
         },
         {
@@ -3157,7 +3157,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T02:24:14.689Z",
+          "priceReadAt": "2027-01-01T00:24:13.522Z",
           "sourceUrl": "https://api.printful.com/products/839"
         },
         {
@@ -3170,7 +3170,7 @@
           "deliveredUsd": 40.48,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T05:24:14.585Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://printify.com/app/products/1296/comfort-colors/unisex-garment-dyed-sweatshirt"
         }
       ],
@@ -3251,7 +3251,7 @@
             "min": 7,
             "max": 12
           },
-          "priceReadAt": "2026-12-31T05:24:14.585Z",
+          "priceReadAt": "2027-01-01T05:24:13.452Z",
           "sourceUrl": "https://printify.com/app/products/1298/comfort-colors/unisex-garment-dyed-hoodie"
         },
         {
@@ -3267,7 +3267,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T02:24:14.689Z",
+          "priceReadAt": "2027-01-01T01:24:14.216Z",
           "sourceUrl": "https://api.printful.com/products/970"
         }
       ],
@@ -3307,7 +3307,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T03:24:13.991Z",
+          "priceReadAt": "2027-01-01T01:24:14.216Z",
           "sourceUrl": "https://api.printful.com/products/753"
         },
         {
@@ -3320,7 +3320,7 @@
           "deliveredUsd": 25.59,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://www.gelato.com/custom/brands/comfort-colors/mens-heavyweight-rs-long-sleeve-t-shirt-comfort-colors-6014-url"
         },
         {
@@ -3333,7 +3333,7 @@
           "deliveredUsd": 27.67,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T05:24:14.585Z",
+          "priceReadAt": "2027-01-01T05:24:13.452Z",
           "sourceUrl": "https://printify.com/app/products/710/comfort-colors/unisex-garment-dyed-long-sleeve-t-shirt"
         }
       ],
@@ -3370,7 +3370,7 @@
           "deliveredUsd": 19.13,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T05:24:14.585Z",
+          "priceReadAt": "2027-01-01T05:24:13.452Z",
           "sourceUrl": "https://printify.com/app/products/1677/generic-brand/clip-on-pet-collar"
         }
       ],
@@ -3403,7 +3403,7 @@
           "deliveredUsd": 25.34,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T05:24:14.585Z",
+          "priceReadAt": "2027-01-01T05:24:13.452Z",
           "sourceUrl": "https://printify.com/app/products/2791/generic-brand/retractable-pet-leash"
         }
       ],
@@ -3452,7 +3452,7 @@
           "deliveredUsd": 57.03,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://www.gelato.com/custom/pet-products/dog-hoodie-portman-pooch-pp002"
         }
       ],
@@ -3513,7 +3513,7 @@
             "min": 7,
             "max": 12
           },
-          "priceReadAt": "2026-12-31T06:24:13.638Z",
+          "priceReadAt": "2027-01-01T01:24:14.216Z",
           "sourceUrl": "https://printify.com/app/products/2036/generic-brand/temporary-tattoos"
         }
       ],
@@ -3550,7 +3550,7 @@
           "deliveredUsd": 12.57,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T06:24:13.638Z",
+          "priceReadAt": "2027-01-01T05:24:13.452Z",
           "sourceUrl": "https://printify.com/app/products/765/generic-brand/bookmark"
         }
       ],
@@ -3583,7 +3583,7 @@
           "deliveredUsd": 14.72,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T06:24:13.638Z",
+          "priceReadAt": "2027-01-01T06:24:14.010Z",
           "sourceUrl": "https://printify.com/app/products/2721/generic-brand/coloring-book"
         },
         {
@@ -3599,7 +3599,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-31T03:24:13.991Z",
+          "priceReadAt": "2027-01-01T01:24:14.216Z",
           "sourceUrl": "https://api.printful.com/products/1558"
         }
       ],
@@ -3639,7 +3639,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-31T03:24:13.991Z",
+          "priceReadAt": "2027-01-01T01:24:14.216Z",
           "sourceUrl": "https://api.printful.com/products/1556"
         },
         {
@@ -3652,7 +3652,7 @@
           "deliveredUsd": 27.97,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T06:24:13.638Z",
+          "priceReadAt": "2027-01-01T06:24:14.010Z",
           "sourceUrl": "https://printify.com/app/products/2727/generic-brand/board-book"
         }
       ],
@@ -3689,7 +3689,7 @@
           "deliveredUsd": 19.76,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T06:24:13.638Z",
+          "priceReadAt": "2027-01-01T06:24:14.010Z",
           "sourceUrl": "https://printify.com/app/products/778/generic-brand/oval-necklace"
         }
       ],
@@ -3722,7 +3722,7 @@
           "deliveredUsd": 26.57,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T06:24:13.638Z",
+          "priceReadAt": "2027-01-01T06:24:14.010Z",
           "sourceUrl": "https://printify.com/app/products/641/generic-brand/cosmetic-bag"
         }
       ],
@@ -3755,7 +3755,7 @@
           "deliveredUsd": 13.5,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T02:24:13.945Z",
           "sourceUrl": "https://printify.com/app/products/356/generic-brand/accessory-pouch"
         }
       ],
@@ -3788,7 +3788,7 @@
           "deliveredUsd": 31.54,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T06:24:13.638Z",
+          "priceReadAt": "2027-01-01T06:24:14.010Z",
           "sourceUrl": "https://printify.com/app/products/5659/comfort-colors/explorer-sling-bag-embroidery"
         }
       ],
@@ -3824,7 +3824,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-31T03:24:13.991Z",
+          "priceReadAt": "2027-01-01T01:24:14.216Z",
           "sourceUrl": "https://api.printful.com/products/891"
         },
         {
@@ -3837,7 +3837,7 @@
           "deliveredUsd": 202.85,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T02:24:13.945Z",
           "sourceUrl": "https://printify.com/app/products/624/generic-brand/suitcase"
         }
       ],
@@ -3877,7 +3877,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T03:24:13.991Z",
+          "priceReadAt": "2027-01-01T01:24:14.216Z",
           "sourceUrl": "https://api.printful.com/products/265"
         }
       ],
@@ -3917,7 +3917,7 @@
             "min": 6,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T06:24:14.010Z",
           "sourceUrl": "https://printify.com/app/products/1095/generic-brand/womens-indoor-slippers"
         }
       ],
@@ -3957,7 +3957,7 @@
             "min": 4,
             "max": 10
           },
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T06:24:14.010Z",
           "sourceUrl": "https://printify.com/app/products/1145/deco-slides/mens-removable-strap-sandals"
         }
       ],
@@ -3994,7 +3994,7 @@
           "deliveredUsd": 31.13,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T06:24:14.010Z",
           "sourceUrl": "https://printify.com/app/products/1327/generic-brand/light-scarf"
         }
       ],
@@ -4027,7 +4027,7 @@
           "deliveredUsd": 18.67,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T07:24:13.409Z",
           "sourceUrl": "https://printify.com/app/products/453/generic-brand/necktie"
         }
       ],
@@ -4060,7 +4060,7 @@
           "deliveredUsd": 31.79,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T07:24:13.409Z",
           "sourceUrl": "https://printify.com/app/products/1042/generic-brand/polyester-lunch-bag"
         }
       ],
@@ -4093,7 +4093,7 @@
           "deliveredUsd": 87.91,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T07:24:13.409Z",
           "sourceUrl": "https://printify.com/app/products/893/generic-brand/car-mats-set-of-4"
         }
       ],
@@ -4126,7 +4126,7 @@
           "deliveredUsd": 31.82,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T07:24:13.409Z",
           "sourceUrl": "https://printify.com/app/products/1196/generic-brand/golf-balls-6pcs"
         }
       ],
@@ -4159,7 +4159,7 @@
           "deliveredUsd": 16.78,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T07:24:13.409Z",
           "sourceUrl": "https://printify.com/app/products/1614/generic-brand/golf-towels"
         }
       ],
@@ -4192,7 +4192,7 @@
           "deliveredUsd": 10.38,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T02:24:13.945Z",
           "sourceUrl": "https://printify.com/app/products/598/generic-brand/bumper-stickers"
         }
       ],
@@ -4225,7 +4225,7 @@
           "deliveredUsd": 17.65,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-28T04:24:14.440Z",
+          "priceReadAt": "2027-01-01T07:24:13.409Z",
           "sourceUrl": "https://printify.com/app/products/1137/generic-brand/vanity-plate"
         },
         {
@@ -4241,7 +4241,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-31T03:24:13.991Z",
+          "priceReadAt": "2027-01-01T01:24:14.216Z",
           "sourceUrl": "https://api.printful.com/products/875"
         }
       ],
@@ -4318,7 +4318,7 @@
           "deliveredUsd": 23.69,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-30T01:24:13.478Z",
+          "priceReadAt": "2027-01-01T07:24:13.409Z",
           "sourceUrl": "https://printify.com/app/products/4752/generic-brand/kindle-case"
         },
         {
@@ -4334,7 +4334,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-31T03:24:13.991Z",
+          "priceReadAt": "2027-01-01T01:24:14.216Z",
           "sourceUrl": "https://api.printful.com/products/1744"
         }
       ],
@@ -4467,7 +4467,7 @@
           "deliveredUsd": 24.94,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-26T13:24:14.334Z",
+          "priceReadAt": "2027-01-01T08:24:14.094Z",
           "sourceUrl": "https://printify.com/app/products/1719/generic-brand/vegan-wallet-magsafe-compatible"
         }
       ],
@@ -4504,7 +4504,7 @@
           "deliveredUsd": 27.41,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-27T07:24:14.628Z",
+          "priceReadAt": "2027-01-01T08:24:14.094Z",
           "sourceUrl": "https://printify.com/app/products/426/generic-brand/watch-band"
         }
       ],
@@ -4556,7 +4556,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-31T03:24:13.991Z",
+          "priceReadAt": "2027-01-01T01:24:14.216Z",
           "sourceUrl": "https://api.printful.com/products/420"
         },
         {
@@ -4569,7 +4569,7 @@
           "deliveredUsd": 16.85,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-27T07:24:14.628Z",
+          "priceReadAt": "2027-01-01T08:24:14.094Z",
           "sourceUrl": "https://printify.com/app/products/959/generic-brand/lightweight-neck-gaiter"
         }
       ],
@@ -4609,7 +4609,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-31T03:24:13.991Z",
+          "priceReadAt": "2027-01-01T02:24:13.945Z",
           "sourceUrl": "https://api.printful.com/products/630"
         }
       ],
@@ -4649,7 +4649,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-31T04:24:13.535Z",
+          "priceReadAt": "2027-01-01T02:24:13.945Z",
           "sourceUrl": "https://api.printful.com/products/786"
         }
       ],
@@ -4689,7 +4689,7 @@
             "min": 6,
             "max": 11
           },
-          "priceReadAt": "2026-12-27T07:24:14.628Z",
+          "priceReadAt": "2027-01-01T08:24:14.094Z",
           "sourceUrl": "https://printify.com/app/products/1495/generic-brand/semi-automatic-foldable-umbrella"
         }
       ],
@@ -4726,7 +4726,7 @@
           "deliveredUsd": 19.74,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-28T05:24:14.233Z",
+          "priceReadAt": "2027-01-01T08:24:14.094Z",
           "sourceUrl": "https://printify.com/app/products/712/generic-brand/compact-travel-mirror"
         }
       ],
@@ -4762,7 +4762,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-31T04:24:13.535Z",
+          "priceReadAt": "2027-01-01T02:24:13.945Z",
           "sourceUrl": "https://api.printful.com/products/805"
         }
       ],
@@ -4855,7 +4855,7 @@
           "deliveredUsd": 16.72,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-30T01:24:13.478Z",
+          "priceReadAt": "2026-12-31T09:24:13.657Z",
           "sourceUrl": "https://printify.com/app/products/1156/generic-brand/color-morphing-mug-11oz"
         }
       ],
@@ -4933,7 +4933,7 @@
           "deliveredUsd": 25.49,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-30T02:24:14.088Z",
+          "priceReadAt": "2026-12-31T09:24:13.657Z",
           "sourceUrl": "https://printify.com/app/products/1682/generic-brand/glass-mug-10oz"
         }
       ],
@@ -4969,7 +4969,7 @@
             "min": 4,
             "max": 10
           },
-          "priceReadAt": "2026-12-26T13:24:14.334Z",
+          "priceReadAt": "2026-12-31T10:24:13.221Z",
           "sourceUrl": "https://printify.com/app/products/1088/orca-coatings/beer-stein-mug"
         }
       ],
@@ -5009,7 +5009,7 @@
             "min": 7,
             "max": 12
           },
-          "priceReadAt": "2026-12-26T14:24:14.126Z",
+          "priceReadAt": "2026-12-31T10:24:13.221Z",
           "sourceUrl": "https://printify.com/app/products/1245/generic-brand/shot-glass-15oz"
         }
       ],
@@ -5049,7 +5049,7 @@
             "min": 5,
             "max": 10
           },
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T07:24:13.409Z",
           "sourceUrl": "https://printify.com/app/products/1626/generic-brand/woven-blanket"
         }
       ],
@@ -5086,7 +5086,7 @@
           "deliveredUsd": 77.19,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-26T10:24:14.077Z",
+          "priceReadAt": "2026-12-31T10:24:13.221Z",
           "sourceUrl": "https://printify.com/app/products/736/generic-brand/hooded-sherpa-fleece-blanket"
         }
       ],
@@ -5119,7 +5119,7 @@
           "deliveredUsd": 26.04,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-26T16:24:14.459Z",
+          "priceReadAt": "2026-12-31T10:24:13.221Z",
           "sourceUrl": "https://printify.com/app/products/575/generic-brand/soft-fleece-baby-blanket"
         }
       ],
@@ -5152,7 +5152,7 @@
           "deliveredUsd": 34.1,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-26T17:24:14.876Z",
+          "priceReadAt": "2026-12-31T10:24:13.221Z",
           "sourceUrl": "https://printify.com/app/products/585/generic-brand/baby-swaddle-blanket"
         }
       ],
@@ -5188,7 +5188,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-31T04:24:13.535Z",
+          "priceReadAt": "2027-01-01T02:24:13.945Z",
           "sourceUrl": "https://api.printful.com/products/1737"
         },
         {
@@ -5201,7 +5201,7 @@
           "deliveredUsd": 51.32,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-26T17:24:14.876Z",
+          "priceReadAt": "2026-12-31T10:24:13.221Z",
           "sourceUrl": "https://printify.com/app/products/1099/generic-brand/window-curtains-1-piece"
         }
       ],
@@ -5257,7 +5257,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-31T04:24:13.535Z",
+          "priceReadAt": "2027-01-01T02:24:13.945Z",
           "sourceUrl": "https://api.printful.com/products/490"
         },
         {
@@ -5270,7 +5270,7 @@
           "deliveredUsd": 37.64,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-26T14:24:14.126Z",
+          "priceReadAt": "2027-01-01T03:24:13.417Z",
           "sourceUrl": "https://printify.com/app/products/1347/generic-brand/flag"
         }
       ],
@@ -5310,7 +5310,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-31T04:24:13.535Z",
+          "priceReadAt": "2027-01-01T02:24:13.945Z",
           "sourceUrl": "https://api.printful.com/products/1742"
         },
         {
@@ -5323,7 +5323,7 @@
           "deliveredUsd": 30.63,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-26T15:24:13.695Z",
+          "priceReadAt": "2027-01-01T03:24:13.417Z",
           "sourceUrl": "https://printify.com/app/products/1007/generic-brand/outdoor-pillows"
         }
       ],
@@ -5363,7 +5363,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-31T04:24:13.535Z",
+          "priceReadAt": "2027-01-01T02:24:13.945Z",
           "sourceUrl": "https://api.printful.com/products/743"
         }
       ],
@@ -5400,7 +5400,7 @@
           "deliveredUsd": 76.45,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-26T15:24:13.695Z",
+          "priceReadAt": "2026-12-31T10:24:13.221Z",
           "sourceUrl": "https://printify.com/app/products/2758/generic-brand/body-pillow"
         }
       ],
@@ -5433,7 +5433,7 @@
           "deliveredUsd": 39.62,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-26T16:24:14.459Z",
+          "priceReadAt": "2027-01-01T03:24:13.417Z",
           "sourceUrl": "https://printify.com/app/products/1503/generic-brand/yard-signs"
         }
       ],
@@ -5466,7 +5466,7 @@
           "deliveredUsd": 70.08,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-26T17:24:14.876Z",
+          "priceReadAt": "2026-12-31T10:24:13.221Z",
           "sourceUrl": "https://printify.com/app/products/1996/unisub/large-serving-tray"
         }
       ],
@@ -5502,7 +5502,7 @@
             "min": 5,
             "max": 10
           },
-          "priceReadAt": "2026-12-26T17:24:14.876Z",
+          "priceReadAt": "2026-12-31T11:24:13.510Z",
           "sourceUrl": "https://printify.com/app/products/2769/generic-brand/glass-ornament-single"
         }
       ],
@@ -5542,7 +5542,7 @@
             "min": 7,
             "max": 12
           },
-          "priceReadAt": "2026-12-26T18:24:13.561Z",
+          "priceReadAt": "2026-12-31T11:24:13.510Z",
           "sourceUrl": "https://printify.com/app/products/1579/generic-brand/snow-globe"
         }
       ],
@@ -5579,7 +5579,7 @@
           "deliveredUsd": 27.66,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-28T07:24:14.176Z",
+          "priceReadAt": "2026-12-31T11:24:13.510Z",
           "sourceUrl": "https://printify.com/app/products/714/generic-brand/oven-mitts"
         }
       ],
@@ -5708,7 +5708,7 @@
           "deliveredUsd": 38.76,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://www.gelato.com/custom/personalized-favourites/wood-prints"
         }
       ],
@@ -5786,7 +5786,7 @@
           "deliveredUsd": 38.04,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://www.gelato.com/custom/wall-art/foam-print/foam-square"
         },
         {
@@ -5799,7 +5799,7 @@
           "deliveredUsd": 49.67,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-26T18:24:13.561Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://printify.com/app/products/1208/generic-brand/foam-board"
         }
       ],
@@ -5843,7 +5843,7 @@
           "deliveredUsd": 24.86,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-26T19:24:14.498Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://printify.com/app/products/759/generic-brand/wall-decals"
         }
       ],
@@ -5892,7 +5892,7 @@
           "deliveredUsd": 16.08,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T05:24:14.585Z",
+          "priceReadAt": "2027-01-01T02:24:13.945Z",
           "sourceUrl": "https://www.gelato.com/custom/bestsellers/premium-unisex-crewneck-tshirt-bella-canvas-3001"
         },
         {
@@ -5905,7 +5905,7 @@
           "deliveredUsd": 16.64,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-27T11:24:15.071Z",
+          "priceReadAt": "2026-12-31T13:24:13.487Z",
           "sourceUrl": "https://printify.com/app/products/12/bellacanvas/unisex-jersey-short-sleeve-tee"
         },
         {
@@ -5934,7 +5934,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T12:24:14.164Z",
+          "priceReadAt": "2027-01-01T08:24:14.094Z",
           "sourceUrl": "https://api.printful.com/products/71"
         },
         {
@@ -6027,7 +6027,7 @@
             "min": 8,
             "max": 13
           },
-          "priceReadAt": "2026-12-26T13:24:14.334Z",
+          "priceReadAt": "2026-12-31T14:24:14.148Z",
           "sourceUrl": "https://printify.com/app/products/77/gildan/unisex-heavy-blend-hooded-sweatshirt"
         },
         {
@@ -6040,7 +6040,7 @@
           "deliveredUsd": 29.38,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T05:24:14.585Z",
+          "priceReadAt": "2027-01-01T02:24:13.945Z",
           "sourceUrl": "https://www.gelato.com/custom/mens-clothing/hoodies/classic-unisex-pullover-hoodie-gildan-18500"
         },
         {
@@ -6082,7 +6082,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T10:24:14.229Z",
+          "priceReadAt": "2027-01-01T07:24:13.409Z",
           "sourceUrl": "https://api.printful.com/products/146"
         },
         {
@@ -6133,7 +6133,7 @@
           "deliveredUsd": 18,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-29T07:24:14.602Z",
+          "priceReadAt": "2026-12-31T13:24:13.487Z",
           "sourceUrl": "https://printify.com/app/products/706/comfort-colors/unisex-garment-dyed-t-shirt"
         },
         {
@@ -6172,7 +6172,7 @@
           "deliveredUsd": 20.78,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T02:24:14.689Z",
+          "priceReadAt": "2027-01-01T06:24:14.010Z",
           "sourceUrl": "https://www.gelato.com/custom/mens-clothing/t-shirts/heavyweight-crewneck-t-shirt-comfort-colors-c1717"
         },
         {
@@ -6188,7 +6188,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T05:24:13.452Z",
           "sourceUrl": "https://api.printful.com/products/586"
         }
       ],
@@ -6226,7 +6226,7 @@
           "deliveredUsd": 24.26,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T02:24:14.689Z",
+          "priceReadAt": "2027-01-01T06:24:14.010Z",
           "sourceUrl": "https://www.gelato.com/custom/mens-clothing/sweatshirts/unisex-crewneck-sweatshirt-gildan-18000"
         },
         {
@@ -6252,7 +6252,7 @@
           "deliveredUsd": 27.06,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-29T08:24:14.164Z",
+          "priceReadAt": "2026-12-31T14:24:14.148Z",
           "sourceUrl": "https://printify.com/app/products/49/gildan/unisex-heavy-blend-crewneck-sweatshirt"
         },
         {
@@ -6281,7 +6281,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T06:24:13.638Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://api.printful.com/products/145"
         }
       ],
@@ -6338,7 +6338,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T06:24:13.638Z",
+          "priceReadAt": "2027-01-01T05:24:13.452Z",
           "sourceUrl": "https://api.printful.com/products/438"
         },
         {
@@ -6364,7 +6364,7 @@
           "deliveredUsd": 14.98,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T05:24:14.585Z",
+          "priceReadAt": "2027-01-01T02:24:13.945Z",
           "sourceUrl": "https://www.gelato.com/custom/mens-clothing/t-shirts/heavyweight-unisex-crewneck-tshirt-gildan-5000"
         },
         {
@@ -6377,7 +6377,7 @@
           "deliveredUsd": 15.03,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-27T02:24:14.591Z",
+          "priceReadAt": "2027-01-01T06:24:14.010Z",
           "sourceUrl": "https://printify.com/app/products/6/gildan/unisex-heavy-cotton-tee"
         }
       ],
@@ -6428,7 +6428,7 @@
           "deliveredUsd": 17.01,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-26T13:24:14.334Z",
+          "priceReadAt": "2026-12-31T13:24:13.487Z",
           "sourceUrl": "https://printify.com/app/products/420/bellacanvas/youth-short-sleeve-tee"
         },
         {
@@ -6441,7 +6441,7 @@
           "deliveredUsd": 17.1,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://www.gelato.com/custom/seasonal/back-to-school/kids-premium-crewneck-t-shirt-bellacanvas-3001y"
         },
         {
@@ -6457,7 +6457,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T12:24:14.164Z",
+          "priceReadAt": "2027-01-01T08:24:14.094Z",
           "sourceUrl": "https://api.printful.com/products/307"
         }
       ],
@@ -6508,7 +6508,7 @@
           "deliveredUsd": 22.06,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://www.gelato.com/custom/new-arrivals/unisex-heavyweight-t-shirt-bella-canvas-3010-url"
         },
         {
@@ -6524,7 +6524,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T22:24:13.647Z",
+          "priceReadAt": "2026-12-31T20:24:12.470Z",
           "sourceUrl": "https://api.printful.com/products/1592"
         },
         {
@@ -6540,7 +6540,7 @@
             "min": 7,
             "max": 12
           },
-          "priceReadAt": "2026-12-25T16:24:13.722Z",
+          "priceReadAt": "2026-12-31T21:24:14.079Z",
           "sourceUrl": "https://printify.com/app/products/1382/bellacanvas/unisex-oversized-boxy-tee"
         }
       ],
@@ -6578,7 +6578,7 @@
           "deliveredUsd": 26.09,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T06:24:13.638Z",
+          "priceReadAt": "2027-01-01T03:24:13.417Z",
           "sourceUrl": "https://www.gelato.com/custom/dtf-products/classic-kids-pullover-hoodie-gildan-18500b"
         },
         {
@@ -6594,7 +6594,7 @@
             "min": 7,
             "max": 12
           },
-          "priceReadAt": "2026-12-31T03:24:13.991Z",
+          "priceReadAt": "2026-12-31T22:24:13.410Z",
           "sourceUrl": "https://printify.com/app/products/314/gildan/youth-heavy-blend-hooded-sweatshirt"
         },
         {
@@ -6610,7 +6610,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T22:24:13.647Z",
+          "priceReadAt": "2026-12-31T21:24:14.079Z",
           "sourceUrl": "https://api.printful.com/products/689"
         },
         {
@@ -6664,7 +6664,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T11:24:13.477Z",
+          "priceReadAt": "2027-01-01T07:24:13.409Z",
           "sourceUrl": "https://api.printful.com/products/12"
         },
         {
@@ -6677,7 +6677,7 @@
           "deliveredUsd": 15.1,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-27T12:24:13.502Z",
+          "priceReadAt": "2026-12-31T14:24:14.148Z",
           "sourceUrl": "https://printify.com/app/products/145/gildan/unisex-softstyle-t-shirt"
         },
         {
@@ -6703,7 +6703,7 @@
           "deliveredUsd": 15.48,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T05:24:14.585Z",
+          "priceReadAt": "2027-01-01T02:24:13.945Z",
           "sourceUrl": "https://www.gelato.com/custom/mens-clothing/t-shirts/classic-unisex-crewneck-t-shirt-gildan-64000"
         }
       ],
@@ -6741,7 +6741,7 @@
           "deliveredUsd": 42.46,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://www.gelato.com/custom/niches/streetwear/unisex-relaxed-hoodie-as-colour-5161"
         },
         {
@@ -6757,7 +6757,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T22:24:13.647Z",
+          "priceReadAt": "2026-12-31T20:24:12.470Z",
           "sourceUrl": "https://api.printful.com/products/734"
         },
         {
@@ -6770,7 +6770,7 @@
           "deliveredUsd": 56.76,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-27T21:24:14.819Z",
+          "priceReadAt": "2026-12-31T22:24:13.410Z",
           "sourceUrl": "https://printify.com/app/products/1684/as-colour/relaxed-hoodie"
         }
       ],
@@ -6808,7 +6808,7 @@
           "deliveredUsd": 15.98,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-29T17:24:14.097Z",
+          "priceReadAt": "2026-12-31T22:24:13.410Z",
           "sourceUrl": "https://printify.com/app/products/580/bellacanvas/toddler-short-sleeve-tee"
         },
         {
@@ -6824,7 +6824,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T23:24:13.957Z",
+          "priceReadAt": "2026-12-31T21:24:14.079Z",
           "sourceUrl": "https://api.printful.com/products/306"
         },
         {
@@ -6837,7 +6837,7 @@
           "deliveredUsd": 19.75,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T06:24:13.638Z",
+          "priceReadAt": "2027-01-01T03:24:13.417Z",
           "sourceUrl": "https://www.gelato.com/custom/kids-and-baby-clothing/t-shirts/toddler-staple-t-shirt---bella-canvas-3001t"
         }
       ],
@@ -6875,7 +6875,7 @@
           "deliveredUsd": 19.91,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-29T08:24:14.164Z",
+          "priceReadAt": "2026-12-31T15:24:13.423Z",
           "sourceUrl": "https://printify.com/app/products/48/bellacanvas/unisex-jersey-short-sleeve-v-neck-tee"
         },
         {
@@ -6904,7 +6904,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T12:24:14.164Z",
+          "priceReadAt": "2027-01-01T08:24:14.094Z",
           "sourceUrl": "https://api.printful.com/products/223"
         }
       ],
@@ -6958,7 +6958,7 @@
             "min": 11,
             "max": 16
           },
-          "priceReadAt": "2026-12-26T20:24:15.008Z",
+          "priceReadAt": "2026-12-31T14:24:14.148Z",
           "sourceUrl": "https://printify.com/app/products/184/bellacanvas/unisex-triblend-tee"
         },
         {
@@ -6974,7 +6974,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T12:24:14.164Z",
+          "priceReadAt": "2027-01-01T08:24:14.094Z",
           "sourceUrl": "https://api.printful.com/products/162"
         }
       ],
@@ -7012,7 +7012,7 @@
           "deliveredUsd": 18.71,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-30T05:24:13.497Z",
+          "priceReadAt": "2026-12-31T13:24:13.487Z",
           "sourceUrl": "https://printify.com/app/products/39/bellacanvas/unisex-jersey-tank"
         },
         {
@@ -7041,7 +7041,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T11:24:13.477Z",
+          "priceReadAt": "2027-01-01T07:24:13.409Z",
           "sourceUrl": "https://api.printful.com/products/248"
         }
       ],
@@ -7092,7 +7092,7 @@
           "deliveredUsd": 23.78,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-30T05:24:13.497Z",
+          "priceReadAt": "2026-12-31T13:24:13.487Z",
           "sourceUrl": "https://printify.com/app/products/41/bellacanvas/unisex-jersey-long-sleeve-tee"
         },
         {
@@ -7108,7 +7108,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T05:24:13.452Z",
           "sourceUrl": "https://api.printful.com/products/356"
         }
       ],
@@ -7149,7 +7149,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T13:24:13.430Z",
+          "priceReadAt": "2026-12-31T11:24:13.510Z",
           "sourceUrl": "https://api.printful.com/products/294"
         },
         {
@@ -7162,7 +7162,7 @@
           "deliveredUsd": 43.81,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://www.gelato.com/custom/mens-clothing/hoodies/unisex-pullover-hoodie---bella-canvas-3719"
         },
         {
@@ -7175,7 +7175,7 @@
           "deliveredUsd": 46.74,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-26T21:24:14.181Z",
+          "priceReadAt": "2026-12-31T15:24:13.423Z",
           "sourceUrl": "https://printify.com/app/products/175/bellacanvas/unisex-sponge-fleece-pullover-hoodie"
         }
       ],
@@ -7213,7 +7213,7 @@
           "deliveredUsd": 17.75,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-29T07:24:14.602Z",
+          "priceReadAt": "2026-12-31T13:24:13.487Z",
           "sourceUrl": "https://printify.com/app/products/472/bellacanvas/womens-cotton-tee"
         },
         {
@@ -7229,7 +7229,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T12:24:14.164Z",
+          "priceReadAt": "2027-01-01T08:24:14.094Z",
           "sourceUrl": "https://api.printful.com/products/360"
         },
         {
@@ -7242,7 +7242,7 @@
           "deliveredUsd": 20.06,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://www.gelato.com/custom/womens-clothing/t-shirts/womens-relaxed-t-shirt---bella-canvas-6400"
         }
       ],
@@ -7280,7 +7280,7 @@
           "deliveredUsd": 42.35,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-30T07:24:14.063Z",
+          "priceReadAt": "2026-12-31T15:24:13.423Z",
           "sourceUrl": "https://printify.com/app/products/1915/bellacanvas/womens-cropped-hoodie"
         },
         {
@@ -7296,7 +7296,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T13:24:13.430Z",
+          "priceReadAt": "2026-12-31T11:24:13.510Z",
           "sourceUrl": "https://api.printful.com/products/317"
         },
         {
@@ -7309,7 +7309,7 @@
           "deliveredUsd": 44.58,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T06:24:13.638Z",
+          "priceReadAt": "2027-01-01T03:24:13.417Z",
           "sourceUrl": "https://www.gelato.com/custom/personalized-favourites/womens-cropped-hoodie---bella-canvas-7502"
         }
       ],
@@ -7347,7 +7347,7 @@
           "deliveredUsd": 37.65,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://www.gelato.com/custom/mens-clothing/sweatshirts/unisex-garment-dyed-crewneck-sweatshirt-comfort-colors-1566-url"
         },
         {
@@ -7363,7 +7363,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T02:24:14.689Z",
+          "priceReadAt": "2027-01-01T00:24:13.522Z",
           "sourceUrl": "https://api.printful.com/products/839"
         },
         {
@@ -7376,7 +7376,7 @@
           "deliveredUsd": 40.48,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T05:24:14.585Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://printify.com/app/products/1296/comfort-colors/unisex-garment-dyed-sweatshirt"
         }
       ],
@@ -7417,7 +7417,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T13:24:13.430Z",
+          "priceReadAt": "2026-12-31T11:24:13.510Z",
           "sourceUrl": "https://api.printful.com/products/862"
         },
         {
@@ -7430,7 +7430,7 @@
           "deliveredUsd": 22.36,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T02:24:14.689Z",
+          "priceReadAt": "2027-01-01T06:24:14.010Z",
           "sourceUrl": "https://www.gelato.com/custom/womens-clothing/t-shirts/womens-heavyweight-cropped-t-shirt-comfort-colors-3023cl-url"
         },
         {
@@ -7443,7 +7443,7 @@
           "deliveredUsd": 24.08,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-26T23:24:14.908Z",
+          "priceReadAt": "2026-12-31T15:24:13.423Z",
           "sourceUrl": "https://printify.com/app/products/1393/comfort-colors/womens-boxy-tee"
         }
       ],
@@ -7484,7 +7484,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T03:24:13.991Z",
+          "priceReadAt": "2027-01-01T01:24:14.216Z",
           "sourceUrl": "https://api.printful.com/products/753"
         },
         {
@@ -7497,7 +7497,7 @@
           "deliveredUsd": 25.59,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://www.gelato.com/custom/brands/comfort-colors/mens-heavyweight-rs-long-sleeve-t-shirt-comfort-colors-6014-url"
         },
         {
@@ -7510,7 +7510,7 @@
           "deliveredUsd": 27.67,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T05:24:14.585Z",
+          "priceReadAt": "2027-01-01T05:24:13.452Z",
           "sourceUrl": "https://printify.com/app/products/710/comfort-colors/unisex-garment-dyed-long-sleeve-t-shirt"
         }
       ],
@@ -7548,7 +7548,7 @@
           "deliveredUsd": 22.6,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://www.gelato.com/custom/brands/comfort-colors/unisex-heavyweight-tank-comfort-colors-9360-url"
         },
         {
@@ -7564,7 +7564,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T03:24:13.991Z",
+          "priceReadAt": "2027-01-01T01:24:14.216Z",
           "sourceUrl": "https://api.printful.com/products/907"
         },
         {
@@ -7577,7 +7577,7 @@
           "deliveredUsd": 25.14,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T05:24:14.585Z",
+          "priceReadAt": "2027-01-01T05:24:13.452Z",
           "sourceUrl": "https://printify.com/app/products/1459/comfort-colors/unisex-garment-dyed-tank-top"
         }
       ],
@@ -7618,7 +7618,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T06:24:13.638Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://api.printful.com/products/849"
         },
         {
@@ -7631,7 +7631,7 @@
           "deliveredUsd": 16.16,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-27T12:24:13.502Z",
+          "priceReadAt": "2026-12-31T14:24:14.148Z",
           "sourceUrl": "https://printify.com/app/products/88/gildan/womens-softstyle-tee"
         },
         {
@@ -7644,7 +7644,7 @@
           "deliveredUsd": 16.18,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T01:24:13.919Z",
+          "priceReadAt": "2027-01-01T05:24:13.452Z",
           "sourceUrl": "https://www.gelato.com/custom/womens-clothing/t-shirts/womens-crewneck-t-shirt-gildan-64000l"
         }
       ],
@@ -7685,7 +7685,7 @@
             "min": 5,
             "max": 10
           },
-          "priceReadAt": "2026-12-28T10:24:13.575Z",
+          "priceReadAt": "2026-12-31T15:24:13.423Z",
           "sourceUrl": "https://printify.com/app/products/696/independent-trading-company/unisex-hooded-sweatshirt"
         },
         {
@@ -7698,7 +7698,7 @@
           "deliveredUsd": 37.09,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T01:24:13.919Z",
+          "priceReadAt": "2027-01-01T05:24:13.452Z",
           "sourceUrl": "https://www.gelato.com/custom/mens-clothing/hoodies/hooded-sweatshirt-independent-ss4500"
         },
         {
@@ -7714,7 +7714,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T05:24:13.452Z",
           "sourceUrl": "https://api.printful.com/products/602"
         }
       ],
@@ -7752,7 +7752,7 @@
           "deliveredUsd": 37.48,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T06:24:13.638Z",
+          "priceReadAt": "2027-01-01T03:24:13.417Z",
           "sourceUrl": "https://www.gelato.com/custom/niches/streetwear/heavy-hoodie-ls19001"
         },
         {
@@ -7765,7 +7765,7 @@
           "deliveredUsd": 37.85,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-28T19:24:14.733Z",
+          "priceReadAt": "2026-12-31T22:24:13.410Z",
           "sourceUrl": "https://printify.com/app/products/2001/lane-seven/unisex-heavyweight-pullover-hoodie"
         },
         {
@@ -7781,7 +7781,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T22:24:13.647Z",
+          "priceReadAt": "2026-12-31T20:24:12.470Z",
           "sourceUrl": "https://api.printful.com/products/1669"
         }
       ],
@@ -7819,7 +7819,7 @@
           "deliveredUsd": 16.66,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-28T09:24:14.327Z",
+          "priceReadAt": "2026-12-31T13:24:13.487Z",
           "sourceUrl": "https://printify.com/app/products/5/next-level/unisex-cotton-crew-tee"
         },
         {
@@ -7832,7 +7832,7 @@
           "deliveredUsd": 20.75,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://www.gelato.com/custom/mens-clothing/t-shirts/mens-fitted-t-shirt---next-level-3600"
         },
         {
@@ -7848,7 +7848,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T10:24:14.229Z",
+          "priceReadAt": "2027-01-01T06:24:14.010Z",
           "sourceUrl": "https://api.printful.com/products/108"
         }
       ],
@@ -7889,7 +7889,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T14:24:13.766Z",
+          "priceReadAt": "2026-12-31T12:24:14.173Z",
           "sourceUrl": "https://api.printful.com/products/959"
         },
         {
@@ -7902,7 +7902,7 @@
           "deliveredUsd": 20.71,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://www.gelato.com/custom/mens-clothing/t-shirts/unisex-ringer-t-shirt-next-level-3604"
         },
         {
@@ -7915,7 +7915,7 @@
           "deliveredUsd": 22.94,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-27T00:24:13.594Z",
+          "priceReadAt": "2026-12-31T16:24:14.394Z",
           "sourceUrl": "https://printify.com/app/products/1321/next-level/unisex-cotton-ringer-t-shirt"
         }
       ],
@@ -7956,7 +7956,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T10:24:14.229Z",
+          "priceReadAt": "2027-01-01T06:24:14.010Z",
           "sourceUrl": "https://api.printful.com/products/665"
         },
         {
@@ -7969,7 +7969,7 @@
           "deliveredUsd": 18.09,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-28T10:24:13.575Z",
+          "priceReadAt": "2026-12-31T14:24:14.148Z",
           "sourceUrl": "https://printify.com/app/products/1317/next-level/unisex-cvc-jersey-t-shirt"
         },
         {
@@ -7982,7 +7982,7 @@
           "deliveredUsd": 20.48,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://www.gelato.com/custom/mens-clothing/t-shirts/unisex-crewneck-next-level-n6210"
         }
       ],
@@ -8023,7 +8023,7 @@
             "min": 11,
             "max": 16
           },
-          "priceReadAt": "2026-12-27T00:24:13.594Z",
+          "priceReadAt": "2026-12-31T16:24:14.394Z",
           "sourceUrl": "https://printify.com/app/products/141/next-level/womens-tri-blend-racerback-tank"
         },
         {
@@ -8039,7 +8039,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T14:24:13.766Z",
+          "priceReadAt": "2026-12-31T12:24:14.173Z",
           "sourceUrl": "https://api.printful.com/products/163"
         },
         {
@@ -8052,7 +8052,7 @@
           "deliveredUsd": 23.78,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T04:24:13.535Z",
+          "priceReadAt": "2027-01-01T08:24:14.094Z",
           "sourceUrl": "https://www.gelato.com/custom/womens-clothing/tank-tops/womens-racerback-tank-top---next-level-6733"
         }
       ],
@@ -8093,7 +8093,7 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-30T11:24:13.477Z",
+          "priceReadAt": "2027-01-01T07:24:13.409Z",
           "sourceUrl": "https://api.printful.com/products/903"
         },
         {
@@ -8106,7 +8106,7 @@
           "deliveredUsd": 29.82,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-25T15:24:13.916Z",
+          "priceReadAt": "2026-12-31T20:24:12.470Z",
           "sourceUrl": "https://printify.com/app/products/1106/sport-tek/unisex-quarter-zip-pullover"
         },
         {
@@ -8119,7 +8119,7 @@
           "deliveredUsd": 29.9,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T02:24:14.689Z",
+          "priceReadAt": "2027-01-01T06:24:14.010Z",
           "sourceUrl": "https://www.gelato.com/custom/new-arrivals/unisex-quarter-zip-pullover-sport-tek-st357-url"
         }
       ],
@@ -8157,7 +8157,7 @@
           "deliveredUsd": 19.24,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://www.gelato.com/custom/new-arrivals/5-panel-trucker-cap-yupoong-6006-url"
         },
         {
@@ -8173,7 +8173,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T00:24:14.851Z",
+          "priceReadAt": "2026-12-31T22:24:13.410Z",
           "sourceUrl": "https://api.printful.com/products/100"
         },
         {
@@ -8186,7 +8186,7 @@
           "deliveredUsd": 22.78,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T00:24:14.851Z",
+          "priceReadAt": "2027-01-01T00:24:13.522Z",
           "sourceUrl": "https://printify.com/app/products/1734/yupoong/5-panel-trucker-cap"
         }
       ],
@@ -8227,7 +8227,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T22:24:13.647Z",
+          "priceReadAt": "2026-12-31T20:24:12.470Z",
           "sourceUrl": "https://api.printful.com/products/713"
         },
         {
@@ -8240,7 +8240,7 @@
           "deliveredUsd": 35.32,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-30T15:24:13.421Z",
+          "priceReadAt": "2026-12-31T21:24:14.079Z",
           "sourceUrl": "https://printify.com/app/products/1457/as-colour/unisex-heavy-faded-tee"
         }
       ],
@@ -8265,7 +8265,7 @@
       "claim": "cheapest",
       "cheapest": {
         "supplier": "Printify",
-        "deliveredUsd": 57.97
+        "deliveredUsd": 58
       },
       "suppliers": [
         {
@@ -8273,12 +8273,12 @@
           "supplierSlug": "printify",
           "size": null,
           "quotePath": "/products/letterman-jacket?quote_supplier=printify#offers",
-          "baseUsd": 47.18,
+          "baseUsd": 47.21,
           "shippingUsd": 10.79,
-          "deliveredUsd": 57.97,
+          "deliveredUsd": 58,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-26T23:24:14.908Z",
+          "priceReadAt": "2026-12-31T22:24:13.410Z",
           "sourceUrl": "https://printify.com/app/products/1690/awdis/unisex-heavyweight-letterman-jacket"
         },
         {
@@ -8294,18 +8294,18 @@
             "min": 5,
             "max": 9
           },
-          "priceReadAt": "2026-12-30T23:24:13.957Z",
+          "priceReadAt": "2026-12-31T21:24:14.079Z",
           "sourceUrl": "https://api.printful.com/products/1465"
         }
       ],
-      "medianDeliveredUsd": 62.43,
-      "spreadUsd": 8.92,
+      "medianDeliveredUsd": 62.45,
+      "spreadUsd": 8.89,
       "fastestDaysToDoor": {
         "supplier": "Printful",
         "min": 5,
         "max": 9
       },
-      "etsyPriceFor30PctUsd": 96.56,
+      "etsyPriceFor30PctUsd": 96.62,
       "blankUrl": "https://bestprintondemand.co/blanks/awdis-jh043",
       "productUrl": "https://bestprintondemand.co/products/letterman-jacket"
     },
@@ -8335,7 +8335,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T15:24:13.421Z",
+          "priceReadAt": "2026-12-31T14:24:14.148Z",
           "sourceUrl": "https://api.printful.com/products/305"
         },
         {
@@ -8351,7 +8351,7 @@
             "min": 6,
             "max": 11
           },
-          "priceReadAt": "2026-12-28T11:24:13.726Z",
+          "priceReadAt": "2026-12-31T16:24:14.394Z",
           "sourceUrl": "https://printify.com/app/products/1058/bellacanvas/baby-short-sleeve-t-shirt"
         }
       ],
@@ -8392,7 +8392,7 @@
             "min": 7,
             "max": 12
           },
-          "priceReadAt": "2026-12-26T20:24:15.008Z",
+          "priceReadAt": "2026-12-31T15:24:13.423Z",
           "sourceUrl": "https://printify.com/app/products/2039/bellacanvas/unisex-jersey-muscle-tank"
         },
         {
@@ -8408,7 +8408,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T12:24:14.164Z",
+          "priceReadAt": "2027-01-01T08:24:14.094Z",
           "sourceUrl": "https://api.printful.com/products/365"
         }
       ],
@@ -8449,7 +8449,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T02:24:14.689Z",
+          "priceReadAt": "2027-01-01T00:24:13.522Z",
           "sourceUrl": "https://api.printful.com/products/511"
         },
         {
@@ -8462,7 +8462,7 @@
           "deliveredUsd": 23.74,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T04:24:13.535Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://printify.com/app/products/1702/bellacanvas/youth-jersey-long-sleeve-tee"
         }
       ],
@@ -8503,7 +8503,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T13:24:13.430Z",
+          "priceReadAt": "2026-12-31T11:24:13.510Z",
           "sourceUrl": "https://api.printful.com/products/688"
         },
         {
@@ -8516,7 +8516,7 @@
           "deliveredUsd": 26.42,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-30T07:24:14.063Z",
+          "priceReadAt": "2026-12-31T15:24:13.423Z",
           "sourceUrl": "https://printify.com/app/products/1926/bellacanvas/unisex-hooded-long-sleeve-tee"
         }
       ],
@@ -8557,7 +8557,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T13:24:13.430Z",
+          "priceReadAt": "2026-12-31T11:24:13.510Z",
           "sourceUrl": "https://api.printful.com/products/895"
         },
         {
@@ -8570,7 +8570,7 @@
           "deliveredUsd": 52.07,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-27T13:24:13.832Z",
+          "priceReadAt": "2026-12-31T16:24:14.394Z",
           "sourceUrl": "https://printify.com/app/products/2771/bellacanvas/unisex-heavyweight-sweatpants"
         }
       ],
@@ -8611,7 +8611,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T19:24:14.199Z",
+          "priceReadAt": "2026-12-31T17:24:14.037Z",
           "sourceUrl": "https://api.printful.com/products/379"
         },
         {
@@ -8627,7 +8627,7 @@
             "min": 8,
             "max": 13
           },
-          "priceReadAt": "2026-12-27T07:24:14.628Z",
+          "priceReadAt": "2026-12-31T18:24:13.524Z",
           "sourceUrl": "https://printify.com/app/products/1910/big-accessories/bucket-hat-embroidery"
         }
       ],
@@ -8668,7 +8668,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T13:24:13.430Z",
+          "priceReadAt": "2026-12-31T12:24:14.173Z",
           "sourceUrl": "https://api.printful.com/products/898"
         },
         {
@@ -8684,7 +8684,7 @@
             "min": 7,
             "max": 12
           },
-          "priceReadAt": "2026-12-28T11:24:13.726Z",
+          "priceReadAt": "2026-12-31T16:24:14.394Z",
           "sourceUrl": "https://printify.com/app/products/1588/comfort-colors/unisex-garment-dyed-fleece-sweatpants"
         }
       ],
@@ -8725,7 +8725,7 @@
             "min": 7,
             "max": 12
           },
-          "priceReadAt": "2026-12-31T05:24:14.585Z",
+          "priceReadAt": "2027-01-01T05:24:13.452Z",
           "sourceUrl": "https://printify.com/app/products/1298/comfort-colors/unisex-garment-dyed-hoodie"
         },
         {
@@ -8741,7 +8741,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T02:24:14.689Z",
+          "priceReadAt": "2027-01-01T01:24:14.216Z",
           "sourceUrl": "https://api.printful.com/products/970"
         }
       ],
@@ -8779,7 +8779,7 @@
           "deliveredUsd": 24.13,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-26T22:24:13.534Z",
+          "priceReadAt": "2026-12-31T15:24:13.423Z",
           "sourceUrl": "https://printify.com/app/products/1390/comfort-colors/unisex-garment-dyed-pocket-t-shirt"
         },
         {
@@ -8795,7 +8795,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T13:24:13.430Z",
+          "priceReadAt": "2026-12-31T11:24:13.510Z",
           "sourceUrl": "https://api.printful.com/products/593"
         }
       ],
@@ -8836,7 +8836,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T14:24:13.766Z",
+          "priceReadAt": "2026-12-31T12:24:14.173Z",
           "sourceUrl": "https://api.printful.com/products/412"
         },
         {
@@ -8852,7 +8852,7 @@
             "min": 8,
             "max": 13
           },
-          "priceReadAt": "2026-12-29T06:24:13.986Z",
+          "priceReadAt": "2026-12-31T12:24:14.173Z",
           "sourceUrl": "https://printify.com/app/products/1731/cotton-heritage/unisex-fleece-sweatpants-embroidery"
         }
       ],
@@ -8893,7 +8893,7 @@
             "min": 6,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T06:24:13.638Z",
+          "priceReadAt": "2027-01-01T05:24:13.452Z",
           "sourceUrl": "https://printify.com/app/products/571/doggie-skins/pet-tank-top"
         },
         {
@@ -8906,7 +8906,7 @@
           "deliveredUsd": 29.62,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://www.gelato.com/custom/pet-products/doggie-tank-doggie-skins-3902"
         }
       ],
@@ -8947,7 +8947,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T01:24:13.919Z",
+          "priceReadAt": "2026-12-31T23:24:14.121Z",
           "sourceUrl": "https://api.printful.com/products/367"
         },
         {
@@ -8960,7 +8960,7 @@
           "deliveredUsd": 21.21,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T01:24:13.919Z",
+          "priceReadAt": "2027-01-01T01:24:14.216Z",
           "sourceUrl": "https://printify.com/app/products/1920/econscious/eco-tote-bag"
         }
       ],
@@ -9001,7 +9001,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T03:24:13.991Z",
+          "priceReadAt": "2027-01-01T01:24:14.216Z",
           "sourceUrl": "https://api.printful.com/products/265"
         },
         {
@@ -9017,7 +9017,7 @@
             "min": 7,
             "max": 12
           },
-          "priceReadAt": "2026-12-28T08:24:14.484Z",
+          "priceReadAt": "2026-12-31T12:24:14.173Z",
           "sourceUrl": "https://printify.com/app/products/9025/flexfit/visor"
         }
       ],
@@ -9058,7 +9058,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T02:24:14.689Z",
+          "priceReadAt": "2027-01-01T00:24:13.522Z",
           "sourceUrl": "https://api.printful.com/products/677"
         },
         {
@@ -9071,7 +9071,7 @@
           "deliveredUsd": 25.03,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T04:24:13.535Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://printify.com/app/products/1256/gildan/youth-crewneck-sweatshirt"
         }
       ],
@@ -9112,7 +9112,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T22:24:13.647Z",
+          "priceReadAt": "2026-12-31T20:24:12.470Z",
           "sourceUrl": "https://api.printful.com/products/542"
         },
         {
@@ -9128,7 +9128,7 @@
             "min": 8,
             "max": 13
           },
-          "priceReadAt": "2026-12-28T19:24:14.733Z",
+          "priceReadAt": "2026-12-31T22:24:13.410Z",
           "sourceUrl": "https://printify.com/app/products/1908/independent-trading-company/unisex-pigment-dyed-hoodie"
         }
       ],
@@ -9166,7 +9166,7 @@
           "deliveredUsd": 45.54,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-30T06:24:13.696Z",
+          "priceReadAt": "2026-12-31T14:24:14.148Z",
           "sourceUrl": "https://printify.com/app/products/1925/independent-trading-company/unisex-fleece-zip-up-hoodie"
         },
         {
@@ -9182,7 +9182,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T12:24:14.164Z",
+          "priceReadAt": "2027-01-01T08:24:14.094Z",
           "sourceUrl": "https://api.printful.com/products/584"
         }
       ],
@@ -9223,7 +9223,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T05:24:13.452Z",
           "sourceUrl": "https://api.printful.com/products/342"
         },
         {
@@ -9239,7 +9239,7 @@
             "min": 8,
             "max": 13
           },
-          "priceReadAt": "2026-12-26T12:24:14.828Z",
+          "priceReadAt": "2026-12-31T12:24:14.173Z",
           "sourceUrl": "https://printify.com/app/products/1903/jerzees/unisex-joggers-embroidery"
         }
       ],
@@ -9280,7 +9280,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T06:24:13.638Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://api.printful.com/products/340"
         },
         {
@@ -9296,7 +9296,7 @@
             "min": 8,
             "max": 13
           },
-          "priceReadAt": "2026-12-30T06:24:13.696Z",
+          "priceReadAt": "2026-12-31T14:24:14.148Z",
           "sourceUrl": "https://printify.com/app/products/1730/port-authority/unisex-polo-shirt-embroidery"
         }
       ],
@@ -9334,7 +9334,7 @@
           "deliveredUsd": 43.77,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T06:24:13.638Z",
+          "priceReadAt": "2027-01-01T05:24:13.452Z",
           "sourceUrl": "https://printify.com/app/products/10741/portman-pooch/pet-hoodie-with-collar-hole"
         },
         {
@@ -9347,7 +9347,7 @@
           "deliveredUsd": 57.03,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://www.gelato.com/custom/pet-products/dog-hoodie-portman-pooch-pp002"
         }
       ],
@@ -9384,7 +9384,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-31T04:24:13.535Z",
+          "priceReadAt": "2027-01-01T02:24:13.945Z",
           "sourceUrl": "https://api.printful.com/products/968"
         },
         {
@@ -9400,7 +9400,7 @@
             "min": 7,
             "max": 12
           },
-          "priceReadAt": "2026-12-31T04:24:13.535Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://printify.com/app/products/1644/rabbit-skins/toddler-sweatshirt"
         }
       ],
@@ -9441,7 +9441,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T23:24:13.957Z",
+          "priceReadAt": "2026-12-31T21:24:14.079Z",
           "sourceUrl": "https://api.printful.com/products/939"
         },
         {
@@ -9454,7 +9454,7 @@
           "deliveredUsd": 29.13,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-30T15:24:13.421Z",
+          "priceReadAt": "2026-12-31T22:24:13.410Z",
           "sourceUrl": "https://printify.com/app/products/603/rabbit-skins/toddler-pullover-fleece-hoodie"
         }
       ],
@@ -9492,7 +9492,7 @@
           "deliveredUsd": 16.12,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-29T09:24:13.490Z",
+          "priceReadAt": "2026-12-31T16:24:14.394Z",
           "sourceUrl": "https://printify.com/app/products/33/rabbit-skins/infant-fine-jersey-bodysuit"
         },
         {
@@ -9508,7 +9508,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T16:24:13.900Z",
+          "priceReadAt": "2026-12-31T14:24:14.148Z",
           "sourceUrl": "https://api.printful.com/products/843"
         }
       ],
@@ -9546,7 +9546,7 @@
           "deliveredUsd": 21.28,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://www.gelato.com/custom/accessories-new/trucker-cap-richardson-112"
         },
         {
@@ -9562,7 +9562,7 @@
             "min": 8,
             "max": 13
           },
-          "priceReadAt": "2026-12-31T00:24:14.851Z",
+          "priceReadAt": "2026-12-31T23:24:14.121Z",
           "sourceUrl": "https://printify.com/app/products/1743/richardson/snapback-trucker-cap"
         }
       ],
@@ -9600,7 +9600,7 @@
           "deliveredUsd": 21.88,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T07:24:14.089Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://www.gelato.com/custom/new-arrivals/unisex-performance-tee-sport-tek-st350-url"
         },
         {
@@ -9613,7 +9613,7 @@
           "deliveredUsd": 23.5,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T05:24:14.585Z",
+          "priceReadAt": "2027-01-01T04:24:14.124Z",
           "sourceUrl": "https://printify.com/app/products/1121/sport-tek/unisex-moisture-wicking-tee"
         }
       ],
@@ -9650,7 +9650,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T22:24:13.647Z",
+          "priceReadAt": "2026-12-31T20:24:12.470Z",
           "sourceUrl": "https://api.printful.com/products/822"
         },
         {
@@ -9663,7 +9663,7 @@
           "deliveredUsd": 55.44,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-29T17:24:14.097Z",
+          "priceReadAt": "2026-12-31T22:24:13.410Z",
           "sourceUrl": "https://printify.com/app/products/2689/stanley-stella/unisex-organic-oversized-sweatshirt-radder-20"
         }
       ],
@@ -9704,7 +9704,7 @@
             "min": 5,
             "max": 11
           },
-          "priceReadAt": "2026-12-30T22:24:13.647Z",
+          "priceReadAt": "2026-12-31T20:24:12.470Z",
           "sourceUrl": "https://api.printful.com/products/824"
         },
         {
@@ -9717,7 +9717,7 @@
           "deliveredUsd": 21.95,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-25T16:24:13.722Z",
+          "priceReadAt": "2026-12-31T21:24:14.079Z",
           "sourceUrl": "https://printify.com/app/products/1954/stanley-stella/unisex-crafter-organic-mid-light-t-shirt"
         }
       ],
@@ -9755,7 +9755,7 @@
           "deliveredUsd": 16.95,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T05:24:14.585Z",
+          "priceReadAt": "2027-01-01T02:24:13.945Z",
           "sourceUrl": "https://www.gelato.com/custom/hats/beanies/beanie-flexfit1501kc_hats_beanies_classic"
         },
         {
@@ -9771,7 +9771,7 @@
             "min": 8,
             "max": 13
           },
-          "priceReadAt": "2026-12-27T06:24:14.201Z",
+          "priceReadAt": "2026-12-31T18:24:13.524Z",
           "sourceUrl": "https://printify.com/app/products/1691/yupoong/classic-cuffed-beanie-embroidery"
         }
       ],
@@ -9809,7 +9809,7 @@
           "deliveredUsd": 18.69,
           "shippingEstimated": false,
           "daysToDoor": null,
-          "priceReadAt": "2026-12-31T05:24:14.585Z",
+          "priceReadAt": "2027-01-01T02:24:13.945Z",
           "sourceUrl": "https://www.gelato.com/custom/hats/dad-hats/adult-low-profile-cotton-twill-dad-cap-yupoong-6245cm"
         },
         {
@@ -9825,7 +9825,7 @@
             "min": 7,
             "max": 12
           },
-          "priceReadAt": "2026-12-27T06:24:14.201Z",
+          "priceReadAt": "2026-12-31T18:24:13.524Z",
           "sourceUrl": "https://printify.com/app/products/1447/yupoong/classic-dad-cap"
         }
       ],

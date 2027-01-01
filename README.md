@@ -10,7 +10,7 @@ Each supplier price is one item on the free plan, printed and delivered in the U
 
 <!-- live:rows -->
 
-Read on December 31, 2026.
+Read on January 1, 2027.
 
 | Product | You charge | Printify | Printful | Gelato | Cheapest | Kept on Etsy | Kept on Shopify | Kept on TikTok Shop |
 | --- | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: |
@@ -68,7 +68,7 @@ Use this open 2027 dataset directly inside your seller workflow or website:
 |---|---|---|---|---|---|---|
 | Printify | US print providers (Printify Choice) | included in quote | 2-5 | n/a | 2-3 | business days |
 | Printful | US in-house facilities (NC, TX, CA) | 2-7 | 3-4 | 5-11 | 3-10 | business days |
-| Gelato | US local partner network | included in quote | included in quote | 8-11 | 6 | calendar days |
+| Gelato | US local partner network | included in quote | included in quote | 10-11 | 6 | calendar days |
 | Tapstitch | Los Angeles, CA (US-made streetwear line) | 1-2 | 3-5 | 4-7 | 4-7 | days |
 | PrintKK (US-made) | Pomona, CA (Made in USA range) | 1-3 | 3-15 | 4-18 | 4-18 | business days |
 
@@ -251,7 +251,7 @@ US local makers: 71 of 71 | EU local makers: 47 (cheaper than cross-border on 40
 | Sport-Tek ST357 | Sport-Tek ST357 Unisex Quarter-Zip Pullover | $29.09 (Printful) | $29.82 | 3 | 5-9 days (Printful) | $48.83 |
 | Yupoong 6006 | 5-Panel Trucker Cap | $19.24 (Gelato) | $20.18 | 3 | 5-11 days (Printful) | $32.55 |
 | AS Colour 5082 | Heavy Faded Oversized Tee | $29.75 (Printful) | $32.53 | 2 | 5-11 days (Printful) | $49.92 |
-| AWDis JH043 | Heavyweight Letterman Jacket | $57.97 (Printify) | $62.43 | 2 | 5-9 days (Printful) | $96.56 |
+| AWDis JH043 | Heavyweight Letterman Jacket | $58.00 (Printify) | $62.45 | 2 | 5-9 days (Printful) | $96.62 |
 | Bella+Canvas 3001B | Infant Jersey Tee | $17.52 (Printful) | $18.45 | 2 | 5-11 days (Printful) | $29.70 |
 | Bella+Canvas 3483 | Unisex Muscle Tank | $20.82 (Printify) | $21.39 | 2 | 5-11 days (Printful) | $35.16 |
 | Bella+Canvas 3501Y | Youth Long Sleeve Tee | $21.91 (Printful) | $22.83 | 2 | 5-11 days (Printful) | $36.96 |
