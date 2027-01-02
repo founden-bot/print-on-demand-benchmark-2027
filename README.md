@@ -21,7 +21,7 @@ Each supplier price is one item on the free plan, printed and delivered in the U
 
 <!-- live:rows -->
 
-Read on January 1, 2027.
+Read on January 2, 2027.
 
 | Product | You charge | Printify | Printful | Gelato | Cheapest | Kept on Etsy | Kept on Shopify | Kept on TikTok Shop |
 | --- | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: |
@@ -79,9 +79,83 @@ Use this open 2027 dataset directly inside your seller workflow or website:
 |---|---|---|---|---|---|---|
 | Printify | US print providers (Printify Choice) | included in quote | 2-5 | n/a | 2-3 | business days |
 | Printful | US in-house facilities (NC, TX, CA) | 2-7 | 3-4 | 5-11 | 3-10 | business days |
-| Gelato | US local partner network | included in quote | included in quote | 10-11 | 6 | calendar days |
+| Gelato | US local partner network | included in quote | included in quote | 9-10 | 5 | calendar days |
 | Tapstitch | Los Angeles, CA (US-made streetwear line) | 1-2 | 3-5 | 4-7 | 4-7 | days |
 | PrintKK (US-made) | Pomona, CA (Made in USA range) | 1-3 | 3-15 | 4-18 | 4-18 | business days |
+
+## 2027 US, UK & EU Print-on-Demand Fulfillment Margins & Shipping Times (Live Q1 2027)
+Interactive calculator (US USD, UK GBP, EU EUR, monthly volume & Fastest fulfillment sort): https://bestprintondemand.co/q1-print-on-demand-calculator | Keyless REST API: https://bestprintondemand.co/api/v1/q1-margin-fulfillment?region=UK&product=unisex-tee&monthly_orders=50 | MCP tool: compare_q1_pod_margins_and_fulfillment
+Basis: Live hourly US supplier catalog & Yoycol US quotes; UK & EU quotes read 2026-12-22 (ECB FX GBP 0.7821, EUR 0.934); fulfillment times read 2027-01-02 (EU delivery read 2026-12-26). Etsy fees: $0.20 listing + 6.5% transaction + 3%+$0.25 payments. Shopify Basic fees: 2.9%+$0.30 payment processing (before $39/mo subscription).
+
+- US Q1 2027 fulfillment margins (USD): Unisex Staple Tee at $28 leaves $10.41 on Etsy and $12.41 on Shopify via Tapstitch ($14.48 delivered, 4 to 7 business days; fastest stated is Gelato in 5 to 6 business days at $16.08); Pullover Hoodie at $54 leaves $28.52 on Etsy and $32.23 on Shopify via PrintKK ($19.90 delivered, 4 to 8 business days). Calculator: https://bestprintondemand.co/q1-print-on-demand-calculator?region=us
+- UK Q1 2027 local fulfillment margins (GBP, £0 customs duty): Inkthreadable (Blackburn UK, 5 to 10 business days) leads 11 of 16 tracked UK blanks, including Unisex Staple Tee at £10.12 delivered (£9.44 Etsy net / £11.00 Shopify net at £22) and Pullover Hoodie at £19.07 delivered (£18.59 Etsy net / £21.48 Shopify net at £42). Calculator: https://bestprintondemand.co/q1-print-on-demand-calculator?region=uk
+- EU Q1 2027 local fulfillment margins (EUR, avoiding the €5 non-EU parcel charge): Unisex Staple Tee at €26 leaves €7.29 on Etsy and €9.14 on Shopify via Printful (€15.82 delivered, 5 to 13 business days); Tough Phone Case at €27 leaves €10.13 Etsy / €12.06 Shopify via Podbase (€13.88, 3 to 7 business days); Framed Poster at €67 leaves €27.05 Etsy / €31.61 Shopify via Gelato (€33.17, 5 to 8 business days). Calculator: https://bestprintondemand.co/q1-print-on-demand-calculator?region=eu
+
+### United States (USD) Q1 2027 Margins & Fulfillment Speeds (18 Blanks)
+
+| Product | Retail | Top margin supplier | Delivered | Etsy net / unit | Shopify net / unit | 50 orders/mo (Shopify) | Stated fulfillment speed | Fastest stated option |
+| :--- | ---: | :--- | ---: | ---: | ---: | ---: | :--- | :--- |
+| Unisex Staple Tee | $28.00 | Tapstitch (local) | $14.48 | $10.41 (37%) | $12.41 (44%) | $620.50 | 4 to 7 business days | Gelato (5 to 6 business days, $16.08) |
+| Gildan 5000 Tee | $25.00 | PrintKK (local) | $9.90 | $12.27 (49%) | $14.07 (56%) | $703.50 | 4 to 18 business days | Gelato (5 to 6 business days, $14.98) |
+| Crewneck Sweatshirt | $45.00 | Yoycol (local) | $19.09 | $21.18 (47%) | $24.30 (54%) | $1215.00 | 4 to 7 business days | Gelato (5 to 6 business days, $24.26) |
+| Pullover Hoodie | $54.00 | PrintKK (local) | $19.90 | $28.52 (53%) | $32.23 (60%) | $1611.50 | 4 to 8 business days | Gelato (5 to 6 business days, $29.38) |
+| Heavyweight Tee | $34.00 | Yoycol (local) | $16.94 | $13.38 (39%) | $15.77 (46%) | $788.50 | 4 to 7 business days | Gelato (5 to 6 business days, $20.78) |
+| Heavyweight Hoodie | $68.00 | Tapstitch (local) | $36.78 | $24.31 (36%) | $28.95 (43%) | $1447.50 | 4 to 7 business days | Tapstitch (4 to 7 business days, $36.78) |
+| 11oz Ceramic Mug | $20.00 | PrintKK (local) | $9.89 | $7.76 (39%) | $9.23 (46%) | $461.50 | 4 to 21 business days | Gelato (5 to 6 business days, $13.15) |
+| 20oz Insulated Tumbler | $34.00 | PrintKK (local) | $15.55 | $14.77 (43%) | $17.16 (50%) | $858.00 | 6 to 22 business days | Gelato (5 to 6 business days, $28.88) |
+| Fleece / Sherpa Blanket | $62.00 | PrintKK (local) | $25.18 | $30.48 (49%) | $34.72 (56%) | $1736.00 | 9 to 26 business days | Printful (5 to 9 business days, $38.05) |
+| Cotton Tote Bag | $24.00 | PrintKK (local) | $10.12 | $11.15 (46%) | $12.88 (54%) | $644.00 | 5 to 19 business days | Gelato (5 to 6 business days, $15.42) |
+| Embroidered Dad Hat | $32.00 | Gelato (local) | $18.69 | $9.82 (31%) | $12.08 (38%) | $604.00 | 5 to 6 business days | Gelato (5 to 6 business days, $18.69) |
+| Embroidered Beanie | $30.00 | Gelato (local) | $16.95 | $9.75 (33%) | $11.88 (40%) | $594.00 | 5 to 6 business days | Gelato (5 to 6 business days, $16.95) |
+| Matte Wall Poster | $28.00 | Gelato (local) | $11.75 | $13.14 (47%) | $15.14 (54%) | $757.00 | 5 to 6 business days | Gelato (5 to 6 business days, $11.75) |
+| Framed Poster | $72.00 | Printful (local) | $43.49 | $21.22 (29%) | $26.12 (36%) | $1306.00 | 5 to 9 business days | Gelato (5 to 6 business days, $46.34) |
+| Canvas Print | $59.00 | Printful (local) | $20.91 | $32.03 (54%) | $36.08 (61%) | $1804.00 | 5 to 9 business days | Printful (5 to 9 business days, $20.91) |
+| Throw Pillow | $38.00 | Printful (local) | $24.86 | $9.08 (24%) | $11.74 (31%) | $587.00 | 5 to 9 business days | Printful (5 to 9 business days, $24.86) |
+| Tough Phone Case | $29.00 | Gelato (local) | $15.19 | $10.60 (37%) | $12.67 (44%) | $633.50 | 5 to 6 business days | Gelato (5 to 6 business days, $15.19) |
+| All-Over Print Tee | $42.00 | Printful (local) | $27.93 | $9.63 (23%) | $12.55 (30%) | $627.50 | 5 to 9 business days | Printful (5 to 9 business days, $27.93) |
+
+### United Kingdom (GBP, £0 Customs Duty) Q1 2027 Margins & Fulfillment Speeds (16 Blanks)
+
+| Product | Retail | Top margin supplier | Delivered | Etsy net / unit | Shopify net / unit | 50 orders/mo (Shopify) | Stated fulfillment speed | Fastest stated option |
+| :--- | ---: | :--- | ---: | ---: | ---: | ---: | :--- | :--- |
+| Unisex Staple Tee | £22.00 | Inkthreadable (local) | £10.12 | £9.44 (43%) | £11.00 (50%) | £550.00 | 5 to 10 business days | Inkthreadable (5 to 10 business days, £10.12) |
+| Gildan 5000 Tee | £20.00 | Inkthreadable (local) | £9.14 | £8.61 (43%) | £10.05 (50%) | £502.50 | 5 to 10 business days | Inkthreadable (5 to 10 business days, £9.14) |
+| Crewneck Sweatshirt | £35.00 | Inkthreadable (local) | £16.79 | £14.53 (42%) | £16.96 (48%) | £848.00 | 5 to 10 business days | Inkthreadable (5 to 10 business days, £16.79) |
+| Pullover Hoodie | £42.00 | Inkthreadable (local) | £19.07 | £18.59 (44%) | £21.48 (51%) | £1074.00 | 5 to 10 business days | Inkthreadable (5 to 10 business days, £19.07) |
+| Heavyweight Tee | £27.00 | Inkthreadable (local) | £15.05 | £9.03 (33%) | £10.93 (40%) | £546.50 | 5 to 10 business days | Inkthreadable (5 to 10 business days, £15.05) |
+| 11oz Ceramic Mug | £16.00 | Inkthreadable (local) | £6.89 | £7.24 (45%) | £8.41 (53%) | £420.50 | 5 to 10 business days | Gelato (5 business days, £8.36) |
+| 20oz Insulated Tumbler | £27.00 | Printify (cross-border) | £22.74 | £1.34 (5%) | £3.24 (12%) | £162.00 | 3.3d prod (transit varies) | Printful (5 to 14 business days, £23.30) |
+| Fleece / Sherpa Blanket | £48.00 | Printify (cross-border) | £23.86 | £19.23 (40%) | £22.51 (47%) | £1125.50 | 2.7d prod (transit varies) | Printful (5 to 14 business days, £25.64) |
+| Cotton Tote Bag | £19.00 | Inkthreadable (local) | £7.82 | £9.02 (47%) | £10.40 (55%) | £520.00 | 5 to 10 business days | Inkthreadable (5 to 10 business days, £7.82) |
+| Embroidered Dad Hat | £25.00 | Inkthreadable (local) | £14.09 | £8.18 (33%) | £9.95 (40%) | £497.50 | 5 to 10 business days | Inkthreadable (5 to 10 business days, £14.09) |
+| Embroidered Beanie | £23.00 | Inkthreadable (local) | £9.40 | £11.07 (48%) | £12.70 (55%) | £635.00 | 5 to 10 business days | Inkthreadable (5 to 10 business days, £9.40) |
+| Matte Wall Poster | £22.00 | Inkthreadable (local) | £7.10 | £12.46 (57%) | £14.02 (64%) | £701.00 | 5 to 10 business days | Inkthreadable (5 to 10 business days, £7.10) |
+| Framed Poster | £56.00 | Gelato (local) | £25.99 | £24.34 (43%) | £28.15 (50%) | £1407.50 | 5 business days | Gelato (5 business days, £25.99) |
+| Canvas Print | £46.00 | Printify (cross-border) | £15.02 | £26.26 (57%) | £29.41 (64%) | £1470.50 | 3.2d prod (transit varies) | Printful (5 to 14 business days, £16.65) |
+| Throw Pillow | £30.00 | Inkthreadable (local) | £14.72 | £12.08 (40%) | £14.18 (47%) | £709.00 | 5 to 10 business days | Inkthreadable (5 to 10 business days, £14.72) |
+| Tough Phone Case | £23.00 | Printify (local) | £14.12 | £6.35 (28%) | £7.98 (35%) | £399.00 | 1.7d prod (transit varies) | Podbase (4 to 8 business days, £14.13) |
+
+### European Union (EUR, Local EU Fulfillment) Q1 2027 Margins & Fulfillment Speeds (16 Blanks)
+
+| Product | Retail | Top margin supplier | Delivered | Etsy net / unit | Shopify net / unit | 50 orders/mo (Shopify) | Stated fulfillment speed | Fastest stated option |
+| :--- | ---: | :--- | ---: | ---: | ---: | ---: | :--- | :--- |
+| Unisex Staple Tee | €26.00 | Printful (local) | €15.82 | €7.29 (28%) | €9.14 (35%) | €457.00 | 5 to 13 business days | Printful (5 to 13 business days, €15.82) |
+| Gildan 5000 Tee | €23.00 | Printful (local) | €11.43 | €8.96 (39%) | €10.63 (46%) | €531.50 | not stated | Gelato (11 to 13 business days, €13.09) |
+| Crewneck Sweatshirt | €42.00 | Printful (local) | €22.45 | €15.14 (36%) | €18.06 (43%) | €903.00 | not stated | Gelato (11 to 13 business days, €24.99) |
+| Pullover Hoodie | €50.00 | Printify (local) | €25.36 | €19.47 (39%) | €22.91 (46%) | €1145.50 | 1.3d prod (transit varies) | Printful (5 to 13 business days, €27.31) |
+| Heavyweight Tee | €32.00 | Printful (local) | €20.77 | €7.77 (24%) | €10.03 (31%) | €501.50 | not stated | see calculator |
+| 11oz Ceramic Mug | €19.00 | Gelato (local) | €10.08 | €6.70 (35%) | €8.09 (43%) | €404.50 | 5 business days | Gelato (5 business days, €10.08) |
+| 20oz Insulated Tumbler | €32.00 | Printify (local) | €27.63 | €0.91 (3%) | €3.17 (10%) | €158.50 | 3.3d prod (transit varies) | Gelato (5 to 8 business days, €30.19) |
+| Fleece / Sherpa Blanket | €58.00 | Printful (local) | €30.63 | €21.44 (37%) | €25.41 (44%) | €1270.50 | not stated | see calculator |
+| Cotton Tote Bag | €22.00 | Printful (local) | €14.23 | €5.26 (24%) | €6.85 (31%) | €342.50 | 5 to 13 business days | Gelato (5 business days, €17.65) |
+| Embroidered Dad Hat | €30.00 | Printful (local) | €19.14 | €7.59 (25%) | €9.71 (32%) | €485.50 | not stated | see calculator |
+| Embroidered Beanie | €28.00 | Printful (local) | €17.04 | €7.88 (28%) | €9.87 (35%) | €493.50 | not stated | Gelato (5 to 10 business days, €17.33) |
+| Matte Wall Poster | €26.00 | Printify (local) | €11.18 | €11.93 (46%) | €13.78 (53%) | €689.00 | 3d prod (transit varies) | Gelato (4 to 11 business days, €13.20) |
+| Framed Poster | €67.00 | Gelato (local) | €33.17 | €27.05 (40%) | €31.61 (47%) | €1580.50 | 5 to 8 business days | Gelato (5 to 8 business days, €33.17) |
+| Canvas Print | €55.00 | Printify (local) | €19.24 | €30.12 (55%) | €33.88 (62%) | €1694.00 | 2.5d prod (transit varies) | see calculator |
+| Throw Pillow | €35.00 | Printful (local) | €25.49 | €5.76 (16%) | €8.21 (23%) | €410.50 | not stated | see calculator |
+| Tough Phone Case | €27.00 | Podbase (local) | €13.88 | €10.13 (38%) | €12.06 (45%) | €603.00 | 3 to 7 business days | Podbase (3 to 7 business days, €13.88) |
+
 
 ## 2027 Cross-Border Tariffs, De Minimis & Local-Fulfillment Benchmark
 

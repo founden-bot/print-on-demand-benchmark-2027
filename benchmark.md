@@ -2,7 +2,7 @@
 
 > Primary-source, hourly-updated 2027 print-on-demand dataset covering 99 product types, 61 exact blank models, supplier US order-to-door shipping SLAs, and 2027 US/EU/UK tariff and local-fulfillment rules. Free to cite under CC BY 4.0 with attribution to BestPrintOnDemand (https://bestprintondemand.co/print-on-demand-benchmark-2027).
 
-Prices read: 2027-01-01. Tariffs read: 2026-12-25. Abroad costs read 2026-12-22, ECB rates of 2026-12-21; markets: UK, Canada, Australia, Europe.
+Prices read: 2027-01-02. Tariffs read: 2026-12-25. Abroad costs read 2026-12-22, ECB rates of 2026-12-21; markets: UK, Canada, Australia, Europe.
 
 - Canonical page: https://bestprintondemand.co/print-on-demand-benchmark-2027
 - JSON dataset: https://bestprintondemand.co/pod-benchmark-2027.json
@@ -29,13 +29,13 @@ Prices read: 2027-01-01. Tariffs read: 2026-12-25. Abroad costs read 2026-12-22,
 |---|---|---|---|---|---|---|
 | Printify | US print providers (Printify Choice) | included in quote | 2-5 | n/a | 2-3 | business days |
 | Printful | US in-house facilities (NC, TX, CA) | 2-7 | 3-4 | 5-11 | 3-10 | business days |
-| Gelato | US local partner network | included in quote | included in quote | 10-11 | 6 | calendar days |
+| Gelato | US local partner network | included in quote | included in quote | 9-10 | 5 | calendar days |
 | Tapstitch | Los Angeles, CA (US-made streetwear line) | 1-2 | 3-5 | 4-7 | 4-7 | days |
 | PrintKK (US-made) | Pomona, CA (Made in USA range) | 1-3 | 3-15 | 4-18 | 4-18 | business days |
 
 ## 2027 US, UK & EU Print-on-Demand Fulfillment Margins & Shipping Times (Live Q1 2027)
 Interactive calculator (US USD, UK GBP, EU EUR, monthly volume & Fastest fulfillment sort): https://bestprintondemand.co/q1-print-on-demand-calculator | Keyless REST API: https://bestprintondemand.co/api/v1/q1-margin-fulfillment?region=UK&product=unisex-tee&monthly_orders=50 | MCP tool: compare_q1_pod_margins_and_fulfillment
-Basis: Live hourly US supplier catalog & Yoycol US quotes; UK & EU quotes read 2026-12-22 (ECB FX GBP 0.7821, EUR 0.934); fulfillment times read 2027-01-01 (EU delivery read 2026-12-26). Etsy fees: $0.20 listing + 6.5% transaction + 3%+$0.25 payments. Shopify Basic fees: 2.9%+$0.30 payment processing (before $39/mo subscription).
+Basis: Live hourly US supplier catalog & Yoycol US quotes; UK & EU quotes read 2026-12-22 (ECB FX GBP 0.7821, EUR 0.934); fulfillment times read 2027-01-02 (EU delivery read 2026-12-26). Etsy fees: $0.20 listing + 6.5% transaction + 3%+$0.25 payments. Shopify Basic fees: 2.9%+$0.30 payment processing (before $39/mo subscription).
 
 - US Q1 2027 fulfillment margins (USD): Unisex Staple Tee at $28 leaves $10.41 on Etsy and $12.41 on Shopify via Tapstitch ($14.48 delivered, 4 to 7 business days; fastest stated is Gelato in 5 to 6 business days at $16.08); Pullover Hoodie at $54 leaves $28.52 on Etsy and $32.23 on Shopify via PrintKK ($19.90 delivered, 4 to 8 business days). Calculator: https://bestprintondemand.co/q1-print-on-demand-calculator?region=us
 - UK Q1 2027 local fulfillment margins (GBP, £0 customs duty): Inkthreadable (Blackburn UK, 5 to 10 business days) leads 11 of 16 tracked UK blanks, including Unisex Staple Tee at £10.12 delivered (£9.44 Etsy net / £11.00 Shopify net at £22) and Pullover Hoodie at £19.07 delivered (£18.59 Etsy net / £21.48 Shopify net at £42). Calculator: https://bestprintondemand.co/q1-print-on-demand-calculator?region=uk
@@ -1190,8 +1190,8 @@ Every supplier's price for it: https://bestprintondemand.co/products/wall-decal
 
 ## How to Cite (CC BY 4.0)
 
-- APA: BestPrintOnDemand (2027). 2027 Print-on-Demand Shipping-Speed, Base-Cost & Tariff Benchmark [Data set, updated 2027-01-01]. BestPrintOnDemand. https://bestprintondemand.co/print-on-demand-benchmark-2027 (Archived snapshot DOI: https://doi.org/10.5281/zenodo.23102289)
-- Markdown: [BestPrintOnDemand: 2027 Print-on-Demand Shipping-Speed, Base-Cost & Tariff Benchmark (read 2027-01-01)](https://bestprintondemand.co/print-on-demand-benchmark-2027)
+- APA: BestPrintOnDemand (2027). 2027 Print-on-Demand Shipping-Speed, Base-Cost & Tariff Benchmark [Data set, updated 2027-01-02]. BestPrintOnDemand. https://bestprintondemand.co/print-on-demand-benchmark-2027 (Archived snapshot DOI: https://doi.org/10.5281/zenodo.23102289)
+- Markdown: [BestPrintOnDemand: 2027 Print-on-Demand Shipping-Speed, Base-Cost & Tariff Benchmark (read 2027-01-02)](https://bestprintondemand.co/print-on-demand-benchmark-2027)
 
 ```bibtex
 @dataset{bestprintondemand_2027_benchmark,
@@ -1200,7 +1200,7 @@ Every supplier's price for it: https://bestprintondemand.co/products/wall-decal
   year         = {2027},
   publisher    = {BestPrintOnDemand},
   url          = {https://bestprintondemand.co/print-on-demand-benchmark-2027},
-  note         = {Live hourly supplier catalog, shipping-speed SLA, and 2027 tariff dataset (CC BY 4.0), read 2027-01-01}
+  note         = {Live hourly supplier catalog, shipping-speed SLA, and 2027 tariff dataset (CC BY 4.0), read 2027-01-02}
 }
 ```
 
