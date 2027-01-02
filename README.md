@@ -4,6 +4,17 @@ A free calculator that shows what Printify, Printful, Gelato and other suppliers
 
 **[Open the calculator](https://founden-bot.github.io/print-on-demand-benchmark-2027/)** or [download the spreadsheet](https://founden-bot.github.io/print-on-demand-benchmark-2027/2027-pod-profit-calculator-etsy-shopify-tiktok.xlsx) for Excel and Google Sheets. The prices are read again every day by [BestPrintOnDemand](https://bestprintondemand.co/?utm_source=github&utm_medium=readme&utm_campaign=jan2027-pod-launch), free to reuse with attribution (CC BY 4.0).
 
+
+## January 2027 Update: Live US, UK & EU Fulfillment Margins & Shipping Speeds
+
+Updated **January 2, 2027** with live US (USD), UK (GBP, local Inkthreadable Blackburn, Printify UK, Gelato UK, Printful UK, Podbase), and EU (EUR, local EU fulfillment avoiding the EUR 5 non-EU import fee) margins, Etsy vs Shopify net profit, and business-day fulfillment speeds:
+
+- **Interactive US/UK/EU Calculator:** [Q1 2027 Profit Margin & Fulfillment-Speed Calculator](https://bestprintondemand.co/q1-print-on-demand-calculator?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-offgoogle-dist)
+- **Standalone GitHub Pages Lookup:** [US, UK & EU 2027 Margin & Speed Table](https://founden-bot.github.io/print-on-demand-benchmark-2027/us-uk-eu-pod-margins-shipping-2027.html)
+- **Direct Open Data Files (CC BY 4.0):** [us-uk-eu-pod-margins-shipping-2027.csv](./data/us-uk-eu-pod-margins-shipping-2027.csv) · [us-uk-eu-pod-margins-shipping-2027.json](./data/us-uk-eu-pod-margins-shipping-2027.json) · [benchmark.md](./benchmark.md)
+- **Bulk & Team Orders:** [Screen Printing vs Print-on-Demand Break-Even (12+ shirts from $8.50)](https://bestprintondemand.co/screen-printing-vs-print-on-demand?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-offgoogle-dist) · [Club & Team Merch Run Planner](https://bestprintondemand.co/club-merch-run?utm_source=github&utm_medium=readme&utm_campaign=q1-2027-offgoogle-dist)
+- **Keyless REST API & MCP:** `GET https://bestprintondemand.co/api/v1/q1-margin-fulfillment?region=UK&product=unisex-tee&monthly_orders=50` · Remote MCP: `https://bestprintondemand.co/mcp`
+
 ## What seven bestsellers cost at Printify, Printful and Gelato, and what you keep
 
 Each supplier price is one item on the free plan, printed and delivered in the US. The last three columns are what you keep with the cheapest of the three when you offer free US shipping, after the shop's fees and before ads: **Etsy** ($0.20 + 6.5% + 3% + $0.25), **Shopify Basic** (2.9% + $0.30) and **TikTok Shop US** (6%). The table is rebuilt every day from the live prices.
